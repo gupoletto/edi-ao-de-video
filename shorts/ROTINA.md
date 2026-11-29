@@ -26,6 +26,9 @@ com movimento desde o 1º quadro, voltou à faixa de ~900 views.
 7. **Final com recompensa** (número grande, revelação, confete) e depois a pergunta do Quark (≤ 9 palavras).
 8. 25–40 s; trilha pelo tom (`core.MUSICA`); fatos conferidos na docstring.
 9. Prefira temas de objeto conhecido/divertido com procura alta ("how X is made"), que foi o que funcionou.
+10. **Retenção (medida em 29/11):** todos perdiam 20–35 pts entre 4 e 7 s. Agora: vídeos de ~20–28 s, cena 1 com
+    no máximo ~3,5 s, payoff do gancho antes de 4 s, e a cena 2 abre com nova revelação visual, não com contexto.
+11. Evite: história/desastre, "what if" com o Quark e química/perigo (fósforo, sabão) — renderam pouco em nov/2026.
 
 # A PARTIR DE 20/11/2026: STORYTELLING ANIMADO (decisão do usuário em 20/11; GTA 6 pausado)
 
