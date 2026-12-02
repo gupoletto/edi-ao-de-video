@@ -870,9 +870,9 @@
     "semantic_hash": ""
   },
   "shorts/historico.md": {
-    "mtime": 1796115223.296855,
-    "seen": 1796115228.806535,
-    "ast_hash": "2776ec24a3315da1e08ee7add4ae2405",
+    "mtime": 1796201630.4474175,
+    "seen": 1796201636.3895793,
+    "ast_hash": "56012c471d4f77ea43412d1059200b7a",
     "semantic_hash": ""
   },
   "shorts/pipeline/README.md": {
@@ -1335,6 +1335,30 @@
     "mtime": 1796115223.3013647,
     "seen": 1796115228.8065772,
     "ast_hash": "54a645986494932e3399c85aee4a952d",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/story_chiclete.py": {
+    "mtime": 1796201553.3607004,
+    "seen": 1796201636.3894587,
+    "ast_hash": "19150d106f535989bd6d6cf94540d70c",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/story_choc_quente.py": {
+    "mtime": 1796201426.9573777,
+    "seen": 1796201636.3894625,
+    "ast_hash": "6dc467d21b14a45aff67a87b0f5bd886",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/story_pirulito.py": {
+    "mtime": 1796201498.7497342,
+    "seen": 1796201636.3895133,
+    "ast_hash": "d1efaf02e168417904b7e617f843a942",
+    "semantic_hash": ""
+  },
+  "shorts/tendencias/2026-12-02.md": {
+    "mtime": 1796201630.4527745,
+    "seen": 1796201636.3896244,
+    "ast_hash": "0441c84b7c5f48f5c9627cdd3b283e55",
     "semantic_hash": ""
   },
   "shorts/cartoon/package-lock.json": {
