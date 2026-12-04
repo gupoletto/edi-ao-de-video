@@ -85,7 +85,7 @@ def d_gancho(ctx, t, s):
     m1 = s.mark(1) if len(s.items) > 1 else 99
     entra = ease(t / 0.5)
     balde(ctx, 540, 980 + 250 * (1 - entra), 1.15)
-    anim.texto_pop(ctx, t - 0.3, ["EVERY", "KERNEL", "IS", "A..."], 540, 480, size=86, cor=WHITE, intervalo=0.14)
+    anim.texto_pop(ctx, t - 0.3, ["EVERY", "KERNEL", "IS", "A..."], 540, 480, size=74, cor=WHITE, intervalo=0.14)
     if t > m1:
         anim.texto_pop(ctx, t - m1, ["TINY", "BOMB"], 540, 610, size=100, cor=(1, 0.85, 0.2))
         anim.estouro(ctx, t - m1, 540, 760, cor=(1, 0.85, 0.2), r0=80, r1=240)
@@ -146,7 +146,7 @@ def d_antigo(ctx, t, s):
 
 
 SEGMENTS = [
-    Seg(["Every popcorn kernel", "is a tiny bomb."], d_gancho, {"title": "HOW DOES POPCORN POP?"}, tail=0.2),
+    Seg(["Every popcorn kernel", "is a tiny bomb."], d_gancho, {"title": "HOW POPCORN POPS"}, tail=0.2),
     Seg(["Inside each one there's a tiny drop of water.", "Farmers dry it to just fourteen percent."], d_agua,
         {"big": "WATER", "color": AGUA}, tail=0.2),
     Seg(["Heat it up, the water turns to steam,", "and the pressure climbs to nine times the air around you."], d_pressao,
