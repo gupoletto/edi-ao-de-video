@@ -75,7 +75,7 @@ def d_gancho(ctx, t, s):
     m1 = s.mark(1) if len(s.items) > 1 else 99
     entra = ease(t / 0.5)
     pote(ctx, 540, 960 + 250 * (1 - entra), 1.0, t=t)
-    anim.texto_pop(ctx, t - 0.3, ["MADE", "SOUR", "BY..."], 540, 480, size=96, cor=WHITE, intervalo=0.16)
+    anim.texto_pop(ctx, t - 0.3, ["MADE", "SOUR", "BY..."], 540, 480, size=80, cor=WHITE, intervalo=0.16)
     if t > m1:
         anim.texto_pop(ctx, t - m1, ["BACTERIA"], 540, 610, size=110, cor=BACT)
         for i in range(6):
@@ -144,7 +144,7 @@ def d_pote(ctx, t, s):
 
 
 SEGMENTS = [
-    Seg(["Pickles get their sour taste", "from bacteria."], d_gancho, {"title": "HOW ARE PICKLES MADE?"}, tail=0.2),
+    Seg(["Pickles get their sour taste", "from bacteria."], d_gancho, {"title": "HOW PICKLES ARE MADE"}, tail=0.2),
     Seg(["Fresh cucumbers are dropped into tanks of salty water."], d_salmoura, {"big": "BRINE", "color": SALMOURA}, tail=0.2),
     Seg(["Tiny good bacteria eat the cucumber's sugar and turn it into sour acid."], d_bacterias,
         {"big": "FERMENT", "color": BACT}, tail=0.2),
