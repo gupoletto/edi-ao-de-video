@@ -1,8 +1,30 @@
 # Top 10 tópicos em alta + agenda da semana
 
 > Arquivo vivo: a rotina diária o atualiza (ranking completo todo domingo; troca no meio da semana se um tópico despencar).
-> Última atualização: **22/11/2026** (agenda storytelling 23–29/11). Anterior: **15/11/2026** (ranking remedido e agenda 16–22/11). Anterior: **08/11/2026**: ranking remedido e agenda de 09–15/11 (fim do teste de 2/dia; comparação em
+> Última atualização: **06/12/2026** (agenda 07–13/12, abaixo). Anterior: **22/11/2026** (agenda storytelling 23–29/11). Anterior: **15/11/2026** (ranking remedido e agenda 16–22/11). Anterior: **08/11/2026**: ranking remedido e agenda de 09–15/11 (fim do teste de 2/dia; comparação em
 > `tendencias/2026-11-08.md`). Nicho estreitado em 31/10.
+
+## Agenda 07–13/12/2026 (definida no domingo 06/12)
+
+"How it's made" de comida conhecida segue sendo o formato do momento (ver `tendencias/2026-12-06.md`). Gancho sempre
+com um fato-surpresa sobre a própria comida, nunca sobre a máquina ou a data. Fila medida (mediana, 30 dias):
+
+| # | Tópico | Mediana |
+|---:|---|---:|
+| 1 | how oreos are made | 171k |
+| 2 | how pancakes are made | 70–116k |
+| 3 | how tortillas are made | 62k |
+| 4 | how maple syrup is made | 55k |
+| 5 | how pretzels are made | 52k |
+| 6 | how croissants are made | 51k |
+| 7 | how gingerbread is made | 39k (Natal) |
+| 8 | how gummy bears are made | 38k |
+| 9 | how waffles are made | 30k |
+| 10 | how cheetos are made | 25k |
+
+Medir de novo a cada dia e preferir candidatos novos acima de 150k. Proposta pendente para o usuário: 1 vídeo por dia
+de um formato antigo forte (geografia, comparação de tamanho ou simulação de física, medianas de 1.200–1.300 no
+histórico), junto com 2 de "como é feito".
 
 ## Ampliação de 20/11/2026: storytelling
 
