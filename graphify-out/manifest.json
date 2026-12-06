@@ -858,9 +858,9 @@
     "semantic_hash": ""
   },
   "shorts/TOPICOS.md": {
-    "mtime": 1795596493.6894386,
-    "seen": 1795596938.740603,
-    "ast_hash": "171cd605b4d8a79b1ec441604871dca9",
+    "mtime": 1796547129.8214283,
+    "seen": 1796547233.5275025,
+    "ast_hash": "e8658f1b8bdc0820c9161f97af81c1f6",
     "semantic_hash": ""
   },
   "shorts/gta6/permissoes.md": {
@@ -870,9 +870,9 @@
     "semantic_hash": ""
   },
   "shorts/historico.md": {
-    "mtime": 1796460662.8649092,
-    "seen": 1796460799.7495484,
-    "ast_hash": "fcc4e78b40309c166ce5033a0a516160",
+    "mtime": 1796547120.3378937,
+    "seen": 1796547233.5275054,
+    "ast_hash": "eaea93528c386021d1240bb6ca7ef376",
     "semantic_hash": ""
   },
   "shorts/pipeline/README.md": {
@@ -1431,6 +1431,30 @@
     "mtime": 1796460793.7480044,
     "seen": 1796460799.7495902,
     "ast_hash": "ba8c5aaafb090af2c8d382ac6f5590d0",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/story_nutella.py": {
+    "mtime": 1796547096.2647688,
+    "seen": 1796547233.5274467,
+    "ast_hash": "11caf0c84aa686c995ce40c7d4debc5f",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/story_refri.py": {
+    "mtime": 1796547096.2655985,
+    "seen": 1796547233.5274572,
+    "ast_hash": "f4164f54c30b0eb109067ddfaf179825",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/story_sorvete2.py": {
+    "mtime": 1796547172.8912303,
+    "seen": 1796547233.5274603,
+    "ast_hash": "f3e9c2e225b7de8178a10b479e483d9b",
+    "semantic_hash": ""
+  },
+  "shorts/tendencias/2026-12-06.md": {
+    "mtime": 1796547227.1527314,
+    "seen": 1796547233.527543,
+    "ast_hash": "f3dae942ffbd8dcc18af42f5597d992d",
     "semantic_hash": ""
   },
   "shorts/cartoon/package-lock.json": {

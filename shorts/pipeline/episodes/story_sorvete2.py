@@ -165,7 +165,7 @@ def d_cristal(ctx, t, s):
 
 
 SEGMENTS = [
-    Seg(["Up to half of a tub of ice cream", "is just air."], d_gancho, {"title": "HOW IS ICE CREAM MADE?"}, tail=0.2),
+    Seg(["Up to half of a tub of ice cream", "is just air."], d_gancho, {"title": "MAKING ICE CREAM"}, tail=0.2),
     Seg(["Milk, cream and sugar are mixed, heated to kill germs, and chilled for hours."], d_mistura,
         {"big": "MIX", "color": CREME}, tail=0.2),
     Seg(["Then a machine freezes it while whipping in air.", "Cheap ice cream can double in size."], d_batedor,
