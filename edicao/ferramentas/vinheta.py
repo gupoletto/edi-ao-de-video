@@ -51,8 +51,25 @@ def ret(ctx, x, y, w, h, r):
     ctx.close_path()
 
 
+FONTE_TITULO = "Source Serif 4"  # o tema troca (gerar)
+
+
+def granulado(ctx, t, W, H, u, cores):
+    """Tema de doces: granulados coloridos caindo devagar e girando atrás de tudo."""
+    for i in range(70):
+        x = (i * 397.3) % W
+        y = ((i * 211.7) + t * (60 + (i % 5) * 25) * u) % (H + 60) - 30
+        ctx.save()
+        ctx.translate(x, y)
+        ctx.rotate(i * 1.7 + t * (0.6 + (i % 3) * 0.4))
+        ctx.set_source_rgba(*cores[i % len(cores)], 0.55)
+        ret(ctx, -16 * u, -5 * u, 32 * u, 10 * u, 5 * u)
+        ctx.fill()
+        ctx.restore()
+
+
 def fonte(ctx, tam, serif=False, italico=False):
-    ctx.select_font_face("Source Serif 4" if serif else "Poppins",
+    ctx.select_font_face(FONTE_TITULO if serif else "Poppins",
                          cairo.FONT_SLANT_ITALIC if italico else cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
     ctx.set_font_size(tam)
 
@@ -138,6 +155,8 @@ def quadro(ctx, st, t, W, H, a):
     ctx.close_path()
     ctx.set_source_rgb(*fundo)
     ctx.fill()
+    if st.get("granulado"):
+        granulado(ctx, t, W, H, u, [destaque, suave, tinta])
     if t > 0.45:  # textura: pontinhos em grade que respiram
         for i in range(0, W, int(60 * u)):
             for j in range(0, H, int(60 * u)):
@@ -325,7 +344,10 @@ def audio(caminho):
 
 def gerar(a):
     preparar()
+    global FONTE_TITULO
     st = dict(ESTILOS["editorial"], **TEMAS.get(a.tema or "", {}))
+    if a.tema:
+        FONTE_TITULO = st["titulo"][0]
     W, H = (1920, 1080) if a.formato == "horizontal" else (1080, 1920)
     tmp = tempfile.mkdtemp()
     wav = os.path.join(tmp, "a.wav")

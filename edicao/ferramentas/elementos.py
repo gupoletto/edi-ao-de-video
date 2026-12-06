@@ -67,6 +67,11 @@ TEMAS = {
                 "suave": hexrgb("#3EE8FF"), "destaque": hexrgb("#FF3EA5"), "ok": hexrgb("#3EE8FF"),
                 "nao": hexrgb("#FF3EA5"), "titulo": ("Audiowide", False), "corpo": ("Poppins SemiBold", False),
                 "pixel": "Press Start 2P", "neon": True},
+    # azedinho (degustação de doces, 06/12/2026): uva escura, verde-limão ácido e rosa chiclete, título Lilita One
+    "azedinho": {"fundo": hexrgb("#2B0B4A"), "cartao": hexrgb("#44156E"), "tinta": hexrgb("#FFF6E8"),
+                 "suave": hexrgb("#FF5FB0"), "destaque": hexrgb("#C8FF3C"), "ok": hexrgb("#C8FF3C"),
+                 "nao": hexrgb("#FF5FB0"), "titulo": ("Lilita One", False), "corpo": ("Poppins ExtraBold", False),
+                 "granulado": True},
 }
 
 

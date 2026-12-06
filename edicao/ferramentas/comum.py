@@ -23,6 +23,8 @@ FONT_URLS = {  # todas com licença OFL
     "Audiowide-Regular.ttf": "https://raw.githubusercontent.com/google/fonts/main/ofl/audiowide/Audiowide-Regular.ttf",
     "PressStart2P-Regular.ttf": "https://raw.githubusercontent.com/google/fonts/main/ofl/pressstart2p/PressStart2P-Regular.ttf",
     "Monoton-Regular.ttf": "https://raw.githubusercontent.com/google/fonts/main/ofl/monoton/Monoton-Regular.ttf",
+    # tema "azedinho" (doces / degustação)
+    "LilitaOne-Regular.ttf": "https://raw.githubusercontent.com/google/fonts/main/ofl/lilitaone/LilitaOne-Regular.ttf",
 }
 
 
