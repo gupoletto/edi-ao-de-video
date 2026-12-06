@@ -232,6 +232,16 @@ def efeitos(plano, total, caminho):
             for k in range(len(itens)):
                 por(p, a + inicio_item(e, k, 0.15 + k * passo))
                 n += 1
+        elif e["tipo"] == "nota":  # placa de jurado: pop ao subir e "ding" quando para
+            for k in range(len(itens)):
+                ini = a + inicio_item(e, k, 0.2 + k * 0.8)
+                por(p, ini)
+                por(sons.EFEITOS["ding"]() * 0.7, ini + 0.35)
+                n += 2
+        elif e["tipo"] == "azedometro":  # tique subindo e "boing" quando estoura o topo
+            por(sons.EFEITOS["tique"]() * 0.6, a + 0.2)
+            por(sons.EFEITOS["boing"](), a + 0.2 + e.get("subida", 2.2))
+            n += 2
         elif e["tipo"] == "lista":
             passo = max(0.35, min(1.2, (dur * 0.6) / max(1, len(itens))))
             for k in range(len(itens)):

@@ -537,9 +537,128 @@ def d_barras(ctx, st, e, t, W, H):
         ctx.show_text(r)
 
 
+def _mola(x):
+    """0 -> 1 passando do ponto e voltando (placa pulando)."""
+    x = min(1.0, max(0.0, x))
+    return 1 - math.cos(x * math.pi * 2.5) * math.exp(-x * 5)
+
+
+def d_nota(ctx, st, e, t, W, H):
+    """Placas de jurado: cada item {"quem", "nota", "x"} sobe de baixo num palito, perto de quem deu a nota, no
+    instante falado ("tempos"). A placa é redonda, com a nota grande e "QUEM DEU" em cima."""
+    itens = e.get("itens", [])
+    R = H * 0.1
+    for i, it in enumerate(itens):
+        ini = inicio_item(e, i, 0.2 + i * 0.8)
+        k = _mola((t - ini) / 0.7)
+        if t < ini:
+            continue
+        x = W * it.get("x", 0.3 + 0.4 * i)
+        y = H * 0.74 + (1 - k) * H * 0.5
+        ctx.save()
+        ctx.translate(x, y)
+        ctx.rotate(0.06 * math.sin((t - ini) * 3 + i) * min(1.0, (t - ini) / 0.3))
+        ctx.set_source_rgb(*st["tinta"])  # palito
+        ctx.rectangle(-R * 0.07, R * 0.8, R * 0.14, H * 0.4)
+        ctx.fill()
+        ctx.arc(R * 0.06, R * 0.08, R * 1.02, 0, 2 * math.pi)  # sombra
+        ctx.set_source_rgba(0, 0, 0, 0.25)
+        ctx.fill()
+        ctx.arc(0, 0, R, 0, 2 * math.pi)
+        ctx.set_source_rgb(*(st["destaque"] if i % 2 == 0 else st["suave"]))
+        ctx.fill()
+        ctx.arc(0, 0, R * 0.86, 0, 2 * math.pi)
+        ctx.set_source_rgb(*st["fundo"])
+        ctx.fill()
+        fonte(ctx, *st["titulo"], R * 1.0)
+        n = str(it["nota"])
+        ex = ctx.text_extents(n)
+        ctx.set_source_rgb(*st["tinta"])
+        ctx.move_to(-ex.x_bearing - ex.width / 2, R * 0.36)
+        ctx.show_text(n)
+        fonte(ctx, *st["corpo"], R * 0.2)
+        q = it.get("quem", "").upper()
+        ex = ctx.text_extents(q)
+        pw = ex.x_advance + R * 0.4
+        rr(ctx, -pw / 2, -R * 1.32, pw, R * 0.36, R * 0.18)
+        ctx.set_source_rgb(*st["tinta"])
+        ctx.fill()
+        ctx.set_source_rgb(*st["fundo"])
+        ctx.move_to(-ex.x_advance / 2, -R * 1.07)
+        ctx.show_text(q)
+        ctx.restore()
+
+
+def d_azedometro(ctx, st, e, t, W, H):
+    """Termômetro do azedo no canto direito: enche até "nivel" (0–1) com "marcas" de texto ao lado; acima de 0,8
+    treme e solta bolhas; "texto" (o veredito) aparece em cima quando chega ao topo."""
+    nivel = e.get("nivel", 1.0)
+    k = ease((t - 0.2) / max(0.8, e.get("subida", 2.2)))
+    v = nivel * k
+    x, y0, y1, lw = W * 0.955, H * 0.80, H * 0.24, H * 0.05
+    treme = H * 0.006 * math.sin(t * 60) if v > 0.8 else 0
+    ctx.save()
+    ctx.translate(treme, 0)
+    entrada = ease(t / 0.35)
+    ctx.translate((1 - entrada) * W * 0.08, 0)
+    rr(ctx, x - lw / 2 - 6, y1 - 6, lw + 12, y0 - y1 + 12 + lw * 0.6, lw / 2 + 6)  # tubo
+    ctx.set_source_rgb(*st["fundo"])
+    ctx.fill()
+    ctx.arc(x, y0 + lw * 0.5, lw * 0.95, 0, 2 * math.pi)  # bulbo
+    ctx.fill()
+    ctx.arc(x, y0 + lw * 0.5, lw * 0.78, 0, 2 * math.pi)
+    ctx.set_source_rgb(*st["destaque"])
+    ctx.fill()
+    topo = y0 - (y0 - y1) * v
+    g = cairo.LinearGradient(0, y0, 0, y1)
+    g.add_color_stop_rgb(0, *st["destaque"])
+    g.add_color_stop_rgb(1, *st["suave"])
+    rr(ctx, x - lw * 0.32, topo, lw * 0.64, y0 - topo + lw * 0.5, lw * 0.3)
+    ctx.set_source(g)
+    ctx.fill()
+    fonte(ctx, *st["corpo"], H * 0.02)
+    for j, m in enumerate(e.get("marcas", ["DOCINHO", "AZEDINHO", "ARDIDO", "SOCORRO"])):
+        yy = y0 - (y0 - y1) * (j + 0.5) / 4
+        ctx.set_source_rgba(*st["tinta"], 0.9 if v >= (j + 0.5) / 4 else 0.35)
+        ctx.rectangle(x - lw * 0.75, yy - 1, lw * 0.3, 3)
+        ctx.fill()
+        ext = ctx.text_extents(m)
+        ctx.move_to(x - lw * 0.95 - ext.x_advance, yy + H * 0.007)
+        ctx.show_text(m)
+    if v > 0.8:  # bolhas saindo do topo
+        for b in range(6):
+            f = (t * 1.3 + b / 6) % 1
+            ctx.arc(x + math.sin(b * 2 + t * 4) * lw * 0.5, y1 - f * H * 0.12, lw * 0.13 * (1 - f), 0, 2 * math.pi)
+            ctx.set_source_rgba(*st["suave"], 1 - f)
+            ctx.fill()
+    fonte(ctx, *st["titulo"], H * 0.028)
+    s = "AZEDÔMETRO"
+    ext = ctx.text_extents(s)
+    ctx.set_source_rgb(*st["tinta"])
+    ctx.move_to(x - ext.x_advance + lw * 0.6, y0 + lw * 2.1)
+    ctx.show_text(s)
+    if e.get("texto") and k >= 1:
+        q = _mola((t - 0.2 - e.get("subida", 2.2)) / 0.6)
+        fonte(ctx, *st["titulo"], H * 0.05)
+        s = e["texto"].upper()
+        ext = ctx.text_extents(s)
+        ctx.save()
+        ctx.translate(x - ext.x_advance / 2 - lw * 0.2, y1 - H * 0.06)
+        ctx.scale(max(q, 0.01), max(q, 0.01))
+        ctx.rotate(-0.08)
+        rr(ctx, -ext.x_advance / 2 - H * 0.02, -H * 0.05, ext.x_advance + H * 0.04, H * 0.07, H * 0.02)
+        ctx.set_source_rgb(*st["suave"])
+        ctx.fill()
+        ctx.set_source_rgb(*st["fundo"])
+        ctx.move_to(-ext.x_advance / 2, H * 0.003)
+        ctx.show_text(s)
+        ctx.restore()
+    ctx.restore()
+
+
 TIPOS = {"titulo": d_titulo, "barras": d_barras, "lista": d_lista, "letreiro": d_letreiro, "numero": d_numero,
          "sumario": d_sumario, "dividido": d_dividido, "progresso": d_progresso, "selo": d_selo,
-         "transicao": transicoes.desenhar}
+         "transicao": transicoes.desenhar, "nota": d_nota, "azedometro": d_azedometro}
 TELA_CHEIA = {"titulo", "lista", "numero", "sumario", "dividido", "progresso", "barras"}
 SO_MONTAR = {"tela", "foco", "popup", "vertical"}  # não geram clipe: o montar.py faz com o próprio vídeo
 FADE = 0.4

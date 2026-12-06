@@ -241,6 +241,7 @@ EFEITOS = {"moeda": moeda, "varredura": varredura, "impressora": impressora, "me
 # som de cada transição: [(efeito, segundos em relação ao corte)]
 DA_TRANSICAO = {
     "arcade": [("blips", -0.4), ("moeda", 0.05)],
+    "embalagem": [("whoosh", -0.45), ("rasgo", -0.05), ("pop", 0.1)],
     "horizonte": [("varredura", -1.0), ("whoosh", -0.2)],
     "roda": [("whoosh", -0.3), ("campainha", -0.45)],
     "rota": [("whoosh", -0.3), ("pop", 0.35), ("ding", 0.55)],

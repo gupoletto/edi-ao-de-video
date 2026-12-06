@@ -12,15 +12,15 @@
     "semantic_hash": ""
   },
   "edicao/ferramentas/comum.py": {
-    "mtime": 1795596493.6795425,
-    "seen": 1795596938.7404275,
-    "ast_hash": "fbc2c36d905bc61c3c7969a728e10949",
+    "mtime": 1796529255.271009,
+    "seen": 1796530266.4974134,
+    "ast_hash": "0110e561ad837ee5112729778121e6c8",
     "semantic_hash": ""
   },
   "edicao/ferramentas/elementos.py": {
-    "mtime": 1795596493.6796453,
-    "seen": 1795596938.7404299,
-    "ast_hash": "fb3059e27fd7410adcfe645a85634f77",
+    "mtime": 1796530242.4877198,
+    "seen": 1796530266.4974163,
+    "ast_hash": "d1a730545004c9ce8a3189e6da63e635",
     "semantic_hash": ""
   },
   "edicao/ferramentas/exportar.py": {
@@ -36,15 +36,15 @@
     "semantic_hash": ""
   },
   "edicao/ferramentas/montar.py": {
-    "mtime": 1795596493.6796453,
-    "seen": 1795596938.740437,
-    "ast_hash": "8c0c2b0e9d589abd7c1a1a9cebc0818f",
+    "mtime": 1796530128.8798606,
+    "seen": 1796530266.497421,
+    "ast_hash": "081a98293035209dc6bec2aa73649843",
     "semantic_hash": ""
   },
   "edicao/ferramentas/planejar.py": {
-    "mtime": 1795596493.6796453,
-    "seen": 1795596938.7404387,
-    "ast_hash": "60c1affdb24ba0a9bcb2a059b061127f",
+    "mtime": 1796530201.475073,
+    "seen": 1796530266.4974227,
+    "ast_hash": "10d66f60dfba9e42e60ace6f860aea8a",
     "semantic_hash": ""
   },
   "edicao/ferramentas/publicar.py": {
@@ -54,9 +54,9 @@
     "semantic_hash": ""
   },
   "edicao/ferramentas/sons.py": {
-    "mtime": 1795596493.6796453,
-    "seen": 1795596938.7404413,
-    "ast_hash": "b5162693f5e1d543f34d6cd7b4208a42",
+    "mtime": 1796530102.054707,
+    "seen": 1796530266.4974256,
+    "ast_hash": "4e24ec97ebac1fd1c56059c4ac952335",
     "semantic_hash": ""
   },
   "edicao/ferramentas/tapas.py": {
@@ -132,15 +132,15 @@
     "semantic_hash": ""
   },
   "edicao/ferramentas/transicoes.py": {
-    "mtime": 1795596493.6796453,
-    "seen": 1795596938.7404573,
-    "ast_hash": "a80740a1cd0a8269d3adb5a5494c20ba",
+    "mtime": 1796530242.487084,
+    "seen": 1796530266.497442,
+    "ast_hash": "792b9446b3ce9f250dd73f28a93b282d",
     "semantic_hash": ""
   },
   "edicao/ferramentas/vinheta.py": {
-    "mtime": 1795596493.6796453,
-    "seen": 1795596938.740458,
-    "ast_hash": "7a88bd0a7ca89bf78c63180d7fe56058",
+    "mtime": 1796529302.0208385,
+    "seen": 1796530266.4974427,
+    "ast_hash": "2afc8c8b01b5d1f871644882c0812411",
     "semantic_hash": ""
   },
   "shorts/gta6/cortar.py": {

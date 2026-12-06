@@ -21,6 +21,7 @@ Cada uma cobre a tela inteira no instante do corte (assim o corte some) e conta 
   vapor    vapor de comida quente cobre e se desfaz, com "texto"
   rebobinar fita VHS rebobinando: "de_hora" -> "para_hora", "rotulo", "texto"
   arcade   tela de fliperama: pixels fecham, "STAGE CLEAR"/"texto" em letra de pixel, "fase" e "pontos" contando
+  embalagem papel de bala torcido nas pontas atravessa a tela com o "texto" (nome da rodada) e rasga ao meio
   horizonte  pôr do sol synthwave: sol listrado e grade neon em perspectiva sobem e cobrem a tela, "texto" em neon
 No plano: {"tipo": "transicao", "estilo": "...", "em": <s no bruto do 1º quadro da cena nova>, ...}.
 "antes"/"depois" (s) mudam quanto dura de cada lado do corte; o padrão depende do estilo.
@@ -35,7 +36,7 @@ DURACAO = {"roda": (0.63, 0.63), "rota": (0.56, 1.26), "relogio": (0.63, 0.77), 
            "papel": (0.49, 0.63), "iris": (0.56, 0.63), "persiana": (0.49, 0.56), "filme": (1.26, 0.35),
            "celular": (0.7, 1.4), "polaroid": (0.63, 1.12), "cronometro": (0.63, 1.54), "cupom": (0.63, 1.96),
            "anilhas": (0.56, 0.98), "vapor": (0.56, 0.98), "rebobinar": (0.98, 0.7),
-           "arcade": (0.6, 1.3), "horizonte": (0.8, 1.2)}
+           "arcade": (0.6, 1.3), "horizonte": (0.8, 1.2), "embalagem": (0.65, 0.95)}
 
 
 def ease(x):
@@ -1098,10 +1099,114 @@ def horizonte(ctx, st, e, t, W, H, c):
     ctx.restore()
 
 
+# ---------- embalagem (degustação de doces, 06/12/2026) ----------
+
+def _papel_bala(ctx, st, cx, cy, w, h, giro):
+    """Papel de bala: corpo arredondado com listras diagonais e as duas pontas torcidas (leque)."""
+    cor1, cor2 = st["destaque"], st["suave"]
+    for lado in (-1, 1):  # pontas torcidas: leque com pregas
+        bx = cx + lado * w / 2
+        ctx.move_to(bx, cy - h * 0.18)
+        for k in range(7):
+            yy = cy - h * 0.62 + k * h * 1.24 / 6
+            ctx.line_to(bx + lado * h * (0.55 + 0.12 * (k % 2)) * (1 + 0.08 * math.sin(giro * 9 + k)), yy)
+        ctx.line_to(bx, cy + h * 0.18)
+        ctx.close_path()
+        ctx.set_source_rgb(*cor2)
+        ctx.fill_preserve()
+        ctx.set_source_rgba(0, 0, 0, 0.18)
+        ctx.set_line_width(h * 0.02)
+        ctx.stroke()
+    _ret(ctx, cx - w / 2, cy - h / 2, w, h, h * 0.42)
+    ctx.save()
+    ctx.clip_preserve()
+    ctx.set_source_rgb(*st["cartao"])  # "cartao", não "fundo": o efeito vidro deixaria o papel transparente
+    ctx.fill()
+    passo = h * 0.5  # listras diagonais que correm
+    off = (giro * h * 2) % (passo * 2)
+    for i in range(-8, int(w / passo) + 8):
+        x0 = cx - w / 2 + i * passo * 2 + off
+        ctx.move_to(x0, cy - h / 2)
+        ctx.line_to(x0 + passo, cy - h / 2)
+        ctx.line_to(x0 + passo - h, cy + h / 2)
+        ctx.line_to(x0 - h, cy + h / 2)
+        ctx.close_path()
+    ctx.set_source_rgba(*cor1, 0.22)
+    ctx.fill()
+    brilho = cairo.LinearGradient(0, cy - h / 2, 0, cy + h / 2)  # reflexo do plástico
+    brilho.add_color_stop_rgba(0, 1, 1, 1, 0.0)
+    brilho.add_color_stop_rgba(0.18, 1, 1, 1, 0.28)
+    brilho.add_color_stop_rgba(0.32, 1, 1, 1, 0.0)
+    ctx.rectangle(cx - w / 2, cy - h / 2, w, h)
+    ctx.set_source(brilho)
+    ctx.fill()
+    ctx.restore()
+
+
+def embalagem(ctx, st, e, t, W, H, c):
+    """Papel de bala entra girando da direita e cresce até cobrir a tela com o "texto" (rodada / nome do doce)
+    num rótulo; no corte ele rasga ao meio (borda serrilhada) e as metades voam para os lados."""
+    dur = e["ate"] - e["de"]
+    texto = e.get("texto", "")
+    if t <= c:
+        k = ease_out(t / c)
+        w = W * (0.35 + 1.45 * k)
+        h = H * (0.22 + 1.05 * k)
+        cx = W * (1.25 - 0.75 * k)
+        ctx.save()
+        ctx.translate(cx, H / 2)
+        ctx.rotate(-0.35 * (1 - k))
+        _papel_bala(ctx, st, 0, 0, w, h, t)
+        ctx.restore()
+        a = ease((t - c * 0.55) / (c * 0.45))
+    else:
+        r = ease((t - c) / (dur - c))
+        w, h = W * 1.8, H * 1.27
+        for lado in (-1, 1):  # as duas metades com o rasgo em zigue-zague
+            ctx.save()
+            ctx.translate(lado * W * 0.75 * r, (0.08 * lado) * H * r)
+            ctx.rotate(lado * 0.12 * r)
+            ctx.new_path()
+            if lado < 0:
+                ctx.rectangle(-W, -H, W * 1.5 + 0.0, H * 3)
+            else:
+                ctx.rectangle(W / 2, -H, W * 1.5, H * 3)
+            n = 18
+            ctx.new_path()
+            xs = W / 2
+            ctx.move_to(xs - lado * W * 2, -H)
+            for i in range(n + 1):
+                ctx.line_to(xs + (W * 0.03 if i % 2 else -W * 0.03), -H * 0.1 + i * H * 1.2 / n)
+            ctx.line_to(xs - lado * W * 2, H * 1.2)
+            ctx.close_path()
+            ctx.clip()
+            _papel_bala(ctx, st, W / 2, H / 2, w, h, t)
+            ctx.restore()
+        a = 1 - ease((t - c) / ((dur - c) * 0.4))
+    if texto and a > 0:  # rótulo central com o nome
+        _fonte(ctx, st, H * 0.115, corpo=False)
+        ext = ctx.text_extents(texto)
+        pw, ph = ext.x_advance + H * 0.12, H * 0.2
+        ctx.save()
+        ctx.translate(W / 2, H / 2)
+        ctx.rotate(-0.04)
+        ctx.push_group()
+        _ret(ctx, -pw / 2, -ph / 2, pw, ph, ph * 0.3)
+        ctx.set_source_rgb(*st["tinta"])
+        ctx.fill()
+        _centro(ctx, texto, 0, H * 0.04, st["fundo"])
+        if e.get("sub"):
+            _fonte(ctx, st, H * 0.032)
+            _centro(ctx, e["sub"].upper(), 0, ph / 2 + H * 0.06, st["destaque"])
+        ctx.pop_group_to_source()
+        ctx.paint_with_alpha(a)
+        ctx.restore()
+
+
 ESTILOS = {"roda": roda, "rota": rota, "relogio": relogio, "cortina": cortina, "flash": flash, "blocos": blocos,
            "tinta": tinta, "glitch": glitch, "papel": papel, "iris": iris, "persiana": persiana, "filme": filme,
            "celular": celular, "polaroid": polaroid, "cronometro": cronometro, "cupom": cupom, "anilhas": anilhas,
-           "vapor": vapor, "rebobinar": rebobinar, "arcade": arcade, "horizonte": horizonte}
+           "vapor": vapor, "rebobinar": rebobinar, "arcade": arcade, "horizonte": horizonte, "embalagem": embalagem}
 
 
 def desenhar(ctx, st, e, t, W, H):
