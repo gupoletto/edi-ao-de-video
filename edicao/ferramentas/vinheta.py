@@ -25,7 +25,7 @@ import soundfile as sf
 
 import sons
 from comum import ESTILO, preparar
-from elementos import ESTILOS
+from elementos import ESTILOS, TEMAS
 
 FPS, DUR = 30, 14.0
 FIM_INTERATIVA = 7.5
@@ -325,12 +325,12 @@ def audio(caminho):
 
 def gerar(a):
     preparar()
-    st = ESTILOS["editorial"]
+    st = dict(ESTILOS["editorial"], **TEMAS.get(a.tema or "", {}))
     W, H = (1920, 1080) if a.formato == "horizontal" else (1080, 1920)
     tmp = tempfile.mkdtemp()
     wav = os.path.join(tmp, "a.wav")
     audio(wav)
-    out = os.path.join(ESTILO, f"vinheta_{a.formato}.mkv")
+    out = os.path.join(ESTILO, f"vinheta_{a.formato}{'_' + a.tema if a.tema else ''}.mkv")
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}",
                             "-r", str(FPS), "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "slow", "-crf", "12",
                             "-pix_fmt", "yuv420p", "-color_primaries", "bt709", "-color_trc", "bt709",
@@ -356,4 +356,5 @@ if __name__ == "__main__":
     ap.add_argument("--pergunta", default="O que você quer ver nos próximos vídeos?")
     ap.add_argument("--final", default="Assiste o próximo!")
     ap.add_argument("--serie", default="Melhorando minha vida em 30 dias")
+    ap.add_argument("--tema", default="", help="tema de elementos.TEMAS (cores da vinheta); gera vinheta_<formato>_<tema>.mkv")
     gerar(ap.parse_args())

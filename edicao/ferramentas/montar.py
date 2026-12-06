@@ -289,7 +289,10 @@ def montar(fonte, previa=False, trecho=None, crf=18, k4=False):
     els = plano["elementos"]
     vinheta = None
     if plano.get("vinheta"):  # vinheta de fim (vinheta.py), emendada depois do vídeo
-        vinheta = os.path.join(RAIZ, "estilo", f"vinheta_{'vertical' if H > W else 'horizontal'}.mkv")
+        tema = f"_{plano['tema']}" if plano.get("tema") else ""
+        vinheta = os.path.join(RAIZ, "estilo", f"vinheta_{'vertical' if H > W else 'horizontal'}{tema}.mkv")
+        if tema and not os.path.exists(vinheta):  # tema sem vinheta própria: usa a padrão
+            vinheta = os.path.join(RAIZ, "estilo", f"vinheta_{'vertical' if H > W else 'horizontal'}.mkv")
         if not os.path.exists(vinheta):
             raise SystemExit(f"falta {vinheta}: rode vinheta.py antes")
         total += sonda(vinheta)["dur"]
