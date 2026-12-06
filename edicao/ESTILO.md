@@ -278,3 +278,27 @@ preencha `elementos`.
    O `montar.py` já aplica isso sozinho; confira na lista "tirado ... (tapa na câmera)" que ele imprime.
 5. Final para YouTube: 1920×1080 (ou 1080×1920 vertical), fps do original, H.264 + AAC, −14 LUFS.
 6. Quer o último ajuste à mão? `exportar.py` gera um EDL para abrir no Premiere, DaVinci ou Final Cut (A e C fazem isso).
+
+## 3k. Degustação de doces (vídeo v5243, 06/12/2026): tema "azedinho"
+
+Pedido do usuário: "com cortes e um novo estilo e cores de vinheta, seja bem criativo".
+- **Tema `azedinho`** (`"tema": "azedinho"` no plano):
+  - cores: fundo roxo-uva `#2B0B4A`, cartão `#44156E`, destaque verde-limão `#C8FF3C`, secundária rosa-chiclete
+    `#FF5FB0`, texto `#FFF6E8`;
+  - títulos em Lilita One;
+  - granulado caindo na vinheta.
+- **Vinheta temática:** `vinheta.py --tema azedinho` gera `vinheta_<formato>_azedinho.mkv`, que o `montar.py` usa
+  sozinho quando o plano tem esse tema. Ela pega a fonte e as cores do tema.
+- **Peças novas:**
+  - transição `embalagem`: papel de bala torcido com o nome da rodada, que rasga ao meio;
+  - elemento `nota`: placas de jurado com "quem" e "nota", no instante falado;
+  - elemento `azedometro`: termômetro que enche até "nivel" e estoura com o "texto".
+  Servem para qualquer vídeo de degustação, ranking ou reação.
+- **Degustação:** as caretas sem fala são o conteúdo. Na rodada mais forte, deixe ~2–3 s de cada pausa longa em vez
+  de cortar tudo. Conversa fora do assunto (o que passava na TV) sai.
+- **Ordem das notas:** confira num quadro quem dá cada nota. Aqui ela leu as notas dele enquanto ele mostrava os
+  dedos.
+- **`correcoes`:** a chave é a palavra **sem pontuação** e em minúsculas (`"porra": "boca"`, não `"porra."`).
+- **Importar vídeo longo em 4K HDR:** o tonemapping leva mais de 1 h para 14 min de vídeo. Rode em segundo plano com
+  o tempo máximo. Se for interrompido perto do fim, codifique só o pedaço que faltou e junte com
+  `concat -c copy` (cortando a parte 1 num quadro-chave).
