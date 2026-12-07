@@ -822,9 +822,9 @@
     "semantic_hash": ""
   },
   "edicao/ESTILO.md": {
-    "mtime": 1795596493.6794062,
-    "seen": 1795596938.7405968,
-    "ast_hash": "defe55cd39b7235e219514c670921bda",
+    "mtime": 1796567620.1155832,
+    "seen": 1796633611.488408,
+    "ast_hash": "f4053eb227b247109e803cf1282ff796",
     "semantic_hash": ""
   },
   "edicao/README.md": {
@@ -870,9 +870,9 @@
     "semantic_hash": ""
   },
   "shorts/historico.md": {
-    "mtime": 1796547120.3378937,
-    "seen": 1796547233.5275054,
-    "ast_hash": "eaea93528c386021d1240bb6ca7ef376",
+    "mtime": 1796633467.180458,
+    "seen": 1796633611.4884193,
+    "ast_hash": "54af33ec8ff092416ac81300502639d2",
     "semantic_hash": ""
   },
   "shorts/pipeline/README.md": {
@@ -1455,6 +1455,30 @@
     "mtime": 1796547227.1527314,
     "seen": 1796547233.527543,
     "ast_hash": "f3dae942ffbd8dcc18af42f5597d992d",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/story_gengibre.py": {
+    "mtime": 1796633446.8665245,
+    "seen": 1796633611.488315,
+    "ast_hash": "450c3e2b21bc7d2fb3500a6691c8e755",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/story_oreo.py": {
+    "mtime": 1796633429.5303643,
+    "seen": 1796633611.4883368,
+    "ast_hash": "17260ae94e870510ac4b1dd7b987d53d",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/story_pimenta.py": {
+    "mtime": 1796633538.4723527,
+    "seen": 1796633611.4883444,
+    "ast_hash": "668c00345f1d3818ffbc51f90551b324",
+    "semantic_hash": ""
+  },
+  "shorts/tendencias/2026-12-07.md": {
+    "mtime": 1796633605.1069834,
+    "seen": 1796633611.4884756,
+    "ast_hash": "7123efbfe6722d5d1292de2f05a6a74c",
     "semantic_hash": ""
   },
   "shorts/cartoon/package-lock.json": {

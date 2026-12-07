@@ -89,7 +89,7 @@ def d_gancho(ctx, t, s):
     entra = ease(t / 0.5)
     pimenta(ctx, 420, 950 + 250 * (1 - entra), 1.6, ang=-0.3)
     passaro(ctx, 720, 960 + 250 * (1 - entra), t)
-    anim.texto_pop(ctx, t - 0.3, ["BIRDS", "DON'T", "FEEL..."], 540, 480, size=90, cor=WHITE, intervalo=0.16)
+    anim.texto_pop(ctx, t - 0.3, ["BIRDS", "DON'T", "FEEL..."], 540, 480, size=78, cor=WHITE, intervalo=0.16)
     if t > m1:
         anim.texto_pop(ctx, t - m1, ["THE", "BURN"], 540, 610, size=110, cor=(1, 0.9, 0.3))
 
@@ -167,7 +167,7 @@ def d_scoville(ctx, t, s):
 
 SEGMENTS = [
     Seg(["Birds can eat the hottest chili peppers", "and not feel the burn."], d_gancho,
-        {"title": "HOW IS HOT SAUCE MADE?"}, tail=0.2),
+        {"title": "MAKING HOT SAUCE"}, tail=0.2),
     Seg(["Peppers want birds to eat them,", "because birds spread the seeds."], d_sementes,
         {"big": "WHY", "color": WHITE}, tail=0.2),
     Seg(["For hot sauce, ripe red peppers are mashed up with salt."], d_amassa,
