@@ -67,7 +67,7 @@ def d_gancho(ctx, t, s):
     m1 = s.mark(1) if len(s.items) > 1 else 99
     entra = ease(t / 0.5)
     tablete(ctx, 540, 960 + 250 * (1 - entra), 1.1)
-    anim.texto_pop(ctx, t - 0.3, ["WHIPPED", "CREAM..."], 540, 480, size=92, cor=WHITE, intervalo=0.16)
+    anim.texto_pop(ctx, t - 0.3, ["WHIPPED", "CREAM..."], 540, 480, size=80, cor=WHITE, intervalo=0.16)
     if t > m1:
         anim.texto_pop(ctx, t - m1, ["GONE", "TOO", "FAR"], 540, 610, size=100, cor=(1, 1, 0.6), intervalo=0.12)
 
