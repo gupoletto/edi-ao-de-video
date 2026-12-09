@@ -88,7 +88,7 @@ def d_gancho(ctx, t, s):
     xicara(ctx, 750, 980 + 250 * (1 - entra), CHA_P, 1.0, t)
     if t > m1:
         folha(ctx, 540, 760, 1.2 * min(1.0, anim.mola(t - m1, 0.5) + 0.001), ang=0.3)
-    anim.texto_pop(ctx, t - 0.3, ["GREEN", "&", "BLACK", "TEA"], 540, 470, size=86, cor=WHITE, intervalo=0.12)
+    anim.texto_pop(ctx, t - 0.3, ["GREEN", "&", "BLACK", "TEA"], 540, 470, size=72, cor=WHITE, intervalo=0.12)
     if t > m1:
         anim.texto_pop(ctx, t - m1, ["SAME", "PLANT"], 540, 600, size=100, cor=(1, 0.9, 0.4))
 

@@ -60,7 +60,7 @@ def d_gancho(ctx, t, s):
         for i in range(6):   # melaço pingando no monte
             f = ((t - m1) * 1.4 + i / 6) % 1.0
             anim.esfera(ctx, 470 + i * 28, 700 + f * 200, 12, MELACO)
-    anim.texto_pop(ctx, t - 0.3, ["BROWN", "SUGAR", "IS..."], 540, 480, size=92, cor=WHITE, intervalo=0.14)
+    anim.texto_pop(ctx, t - 0.3, ["BROWN", "SUGAR", "IS..."], 540, 480, size=76, cor=WHITE, intervalo=0.14)
     if t > m1:
         anim.texto_pop(ctx, t - m1, ["WHITE", "+", "MOLASSES"], 540, 610, size=80, cor=(1, 0.85, 0.5),
                        intervalo=0.12)
