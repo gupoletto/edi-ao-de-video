@@ -84,7 +84,7 @@ def d_gancho(ctx, t, s):
         ctx.move_to(900 - 240 * k, 1150 - 150 * k)
         ctx.line_to(660 - 240 * k + 240, 1000 - 150 * k + 50)
         ctx.stroke()
-    anim.texto_pop(ctx, t - 0.3, ["EVERY", "FLOWER", "IS..."], 540, 470, size=88, cor=WHITE, intervalo=0.14)
+    anim.texto_pop(ctx, t - 0.3, ["EVERY", "FLOWER", "IS..."], 540, 470, size=74, cor=WHITE, intervalo=0.14)
     if t > m1:
         anim.texto_pop(ctx, t - m1, ["HAND", "POLLINATED"], 540, 590, size=84, cor=(1, 0.95, 0.6))
 
