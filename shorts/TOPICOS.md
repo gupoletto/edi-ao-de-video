@@ -1,8 +1,27 @@
 # Top 10 tópicos em alta + agenda da semana
 
 > Arquivo vivo: a rotina diária o atualiza (ranking completo todo domingo; troca no meio da semana se um tópico despencar).
-> Última atualização: **06/12/2026** (agenda 07–13/12, abaixo). Anterior: **22/11/2026** (agenda storytelling 23–29/11). Anterior: **15/11/2026** (ranking remedido e agenda 16–22/11). Anterior: **08/11/2026**: ranking remedido e agenda de 09–15/11 (fim do teste de 2/dia; comparação em
+> Última atualização: **13/12/2026** (agenda 14–20/12, abaixo). Anterior: **06/12/2026** (agenda 07–13/12). Anterior: **22/11/2026** (agenda storytelling 23–29/11). Anterior: **15/11/2026** (ranking remedido e agenda 16–22/11). Anterior: **08/11/2026**: ranking remedido e agenda de 09–15/11 (fim do teste de 2/dia; comparação em
 > `tendencias/2026-11-08.md`). Nicho estreitado em 31/10.
+
+## Agenda 14–20/12/2026 (definida no domingo 13/12)
+
+A mediana caiu de 525 para 138 com comida três vezes por dia (ver `tendencias/2026-12-13.md`). Nesta semana,
+alternar **objetos do dia a dia** e **comida**, sempre com gancho que contraria o óbvio. Fila medida (mediana, 30 dias):
+
+| # | Tópico | Mediana | Tipo |
+|---:|---|---:|---|
+| 1 | how candles are made | 156k | objeto |
+| 2 | how peanuts are made | 124k | comida (sem repetir o fato da pasta) |
+| 3 | how pretzels are made | 77k | comida |
+| 4 | how pancakes are made | 76k | comida |
+| 5 | how cheesecake is made | 67k | comida |
+| 6 | how sneakers are made | 57k | objeto |
+| 7 | how bubble wrap is made | 32k | objeto |
+| 8 | how mirrors are made | 29k | objeto |
+
+Medir também novos objetos (guarda-chuva, escova de dentes, lâmpada, garrafa PET, papel higiênico) e preferir os
+acima de 150k. Proposta ainda pendente para o usuário: 1 vídeo por dia de formato antigo forte.
 
 ## Agenda 07–13/12/2026 (definida no domingo 06/12)
 
