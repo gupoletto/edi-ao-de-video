@@ -858,9 +858,9 @@
     "semantic_hash": ""
   },
   "shorts/TOPICOS.md": {
-    "mtime": 1796547129.8214283,
-    "seen": 1796547233.5275025,
-    "ast_hash": "e8658f1b8bdc0820c9161f97af81c1f6",
+    "mtime": 1797151905.300734,
+    "seen": 1797151985.5656037,
+    "ast_hash": "a5ec58ba3efd47aab7014f6e36a4969f",
     "semantic_hash": ""
   },
   "shorts/gta6/permissoes.md": {
@@ -870,9 +870,9 @@
     "semantic_hash": ""
   },
   "shorts/historico.md": {
-    "mtime": 1797065475.2134604,
-    "seen": 1797065605.6701076,
-    "ast_hash": "cf1a1e33bdce727a2b19d898e1bb7252",
+    "mtime": 1797151924.0761197,
+    "seen": 1797151985.5656295,
+    "ast_hash": "fd98b409e917ccd73f4967a9e7d74c91",
     "semantic_hash": ""
   },
   "shorts/pipeline/README.md": {
@@ -1599,6 +1599,30 @@
     "mtime": 1797065598.630857,
     "seen": 1797065605.670153,
     "ast_hash": "7f9e729a774016ed5fe58d9358df67f1",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/story_balao.py": {
+    "mtime": 1797151875.3335204,
+    "seen": 1797151985.5654786,
+    "ast_hash": "bd49f1559ad11202e38357cc0333d30a",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/story_elastico.py": {
+    "mtime": 1797151875.3340166,
+    "seen": 1797151985.565503,
+    "ast_hash": "8a88cbe8a676491700e59b4a76c89a68",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/story_meia.py": {
+    "mtime": 1797151875.334664,
+    "seen": 1797151985.5655262,
+    "ast_hash": "fe443cbc4a357a0fa13188084669fb38",
+    "semantic_hash": ""
+  },
+  "shorts/tendencias/2026-12-13.md": {
+    "mtime": 1797151977.0416598,
+    "seen": 1797151985.5656981,
+    "ast_hash": "a8f60386f763243c9aeac17dec842579",
     "semantic_hash": ""
   },
   "shorts/cartoon/package-lock.json": {
