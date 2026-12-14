@@ -143,7 +143,7 @@ def d_casaco(ctx, t, s):
 
 
 SEGMENTS = [
-    Seg(["Every plastic bottle you've ever held", "started out this tiny."], d_gancho, {"title": "HOW ARE BOTTLES MADE?"}, tail=0.2),
+    Seg(["Every plastic bottle you've ever held", "started out this tiny."], d_gancho, {"title": "MAKING BOTTLES"}, tail=0.2),
     Seg(["It's called a preform, a little plastic tube.", "The screw top is already finished."], d_preforma,
         {"big": "STEP 1", "color": WHITE}, tail=0.2),
     Seg(["It's heated, dropped in a mold, and blasted with air.", "It inflates in a blink."], d_sopra,
