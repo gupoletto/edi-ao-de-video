@@ -76,7 +76,7 @@ def d_gancho(ctx, t, s):
     m1 = s.mark(1) if len(s.items) > 1 else 99
     entra = ease(t / 0.5)
     vela(ctx, 540, 1180 + 250 * (1 - entra), 1.0, t=t)
-    anim.texto_pop(ctx, t - 0.3, ["IT", "DOESN'T", "BURN..."], 540, 470, size=88, cor=WHITE, intervalo=0.14)
+    anim.texto_pop(ctx, t - 0.3, ["IT", "DOESN'T", "BURN..."], 540, 470, size=76, cor=WHITE, intervalo=0.14)
     if t > m1:
         anim.texto_pop(ctx, t - m1, ["THE", "WICK"], 540, 600, size=110, cor=CHAMA)
 
@@ -149,7 +149,7 @@ def d_acende(ctx, t, s):
 
 
 SEGMENTS = [
-    Seg(["Believe it or not, a candle flame", "doesn't burn the wick."], d_gancho, {"title": "HOW ARE CANDLES MADE?"}, tail=0.2),
+    Seg(["Believe it or not, a candle flame", "doesn't burn the wick."], d_gancho, {"title": "MAKING CANDLES"}, tail=0.2),
     Seg(["The heat melts the wax, the wick sucks it up,", "and the wax turns into a gas. That's what burns."],
         d_vapor, {"big": "SCIENCE", "color": CHAMA}, tail=0.2),
     Seg(["Old school candles are dipped in hot wax,", "over and over, one layer at a time."], d_mergulho,

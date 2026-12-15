@@ -70,9 +70,9 @@ def d_gancho(ctx, t, s):
     m1 = s.mark(1) if len(s.items) > 1 else 99
     entra = ease(t / 0.5)
     pilha(ctx, 540, 1100 + 250 * (1 - entra), 6, t)
-    anim.texto_pop(ctx, t - 0.3, ["ONE", "PANCAKE", "WEIGHED..."], 540, 470, size=70, cor=WHITE, intervalo=0.14)
+    anim.texto_pop(ctx, t - 0.3, ["ONE", "PANCAKE", "WEIGHED..."], 540, 470, size=58, cor=WHITE, intervalo=0.14)
     if t > m1:
-        anim.contador(ctx, t - m1, 540, 610, 3, dur=0.5, fmt="{:.0f}", sufixo=" TONS", size=110, cor=(1, 0.95, 0.6),
+        anim.contador(ctx, t - m1, 540, 620, 3, dur=0.5, fmt="{:.0f}", sufixo=" TONS", size=110, cor=(1, 0.95, 0.6),
                       som=None)
 
 

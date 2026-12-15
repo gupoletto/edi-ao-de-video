@@ -153,7 +153,7 @@ def d_polir(ctx, t, s):
 
 
 SEGMENTS = [
-    Seg(["A lot of buttons used to be cut", "straight out of seashells."], d_gancho, {"title": "HOW ARE BUTTONS MADE?"}, tail=0.2),
+    Seg(["A lot of buttons used to be cut", "straight out of seashells."], d_gancho, {"title": "MAKING BUTTONS"}, tail=0.2),
     Seg(["Around nineteen hundred, a river town in Iowa", "turned river mussel shells into buttons."], d_rio,
         {"big": "SHELLS", "color": (1, 0.95, 0.75)}, tail=0.2),
     Seg(["Workers drilled round discs right out of the shell.", "Over a billion buttons a year."], d_fura,
