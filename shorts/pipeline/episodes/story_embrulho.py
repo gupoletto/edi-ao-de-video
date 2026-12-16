@@ -86,7 +86,7 @@ def d_gancho(ctx, t, s):
     m1 = s.mark(1) if len(s.items) > 1 else 99
     entra = ease(t / 0.5)
     presente(ctx, 540, 960 + 250 * (1 - entra), 1.2, t=t)
-    anim.texto_pop(ctx, t - 0.3, ["A", "STORE", "RAN", "OUT..."], 540, 470, size=86, cor=WHITE, intervalo=0.12)
+    anim.texto_pop(ctx, t - 0.3, ["A", "STORE", "RAN", "OUT..."], 540, 470, size=74, cor=WHITE, intervalo=0.12)
     if t > m1:
         anim.texto_pop(ctx, t - m1, ["OF", "TISSUE", "PAPER"], 540, 600, size=86, cor=OURO, intervalo=0.12)
 
@@ -159,7 +159,7 @@ def d_amassa(ctx, t, s):
 
 SEGMENTS = [
     Seg(["Wrapping paper took off because a store", "ran out of tissue paper."], d_gancho,
-        {"title": "HOW IS WRAPPING PAPER MADE?"}, tail=0.2),
+        {"title": "WRAPPING PAPER"}, tail=0.2),
     Seg(["The story goes, in nineteen seventeen they sold fancy envelope paper instead.", "It sold out."],
         d_1917, {"big": "THE STORY", "color": WHITE}, tail=0.2),
     Seg(["Today, giant rolls race through printers,", "one roller for every color."], d_rolos,
