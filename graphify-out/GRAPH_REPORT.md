@@ -1,17 +1,17 @@
-# Graph Report - edi-ao-de-video  (2026-12-16)
+# Graph Report - edi-ao-de-video  (2026-12-17)
 
 ## Corpus Check
-- 281 files · ~306,901 words
+- 285 files · ~309,941 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 5 file(s) not represented in the graph (top: (none) 5)
 
 ## Summary
-- 3161 nodes · 9829 edges · 188 communities (159 shown, 29 thin omitted)
+- 3198 nodes · 9974 edges · 199 communities (170 shown, 29 thin omitted)
 - Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 276 edges (avg confidence: 0.86)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `e96abfb0`
+- Built from commit: `d7acf5bb`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -19,7 +19,7 @@
 - thumb.py
 - numpy
 - story_lapis.py
-- evento_som
+- story_pao.py
 - transicoes.py
 - Estratégia aprendida de canais que viralizaram (referências de 31/10/2026)
 - illusions.py
@@ -43,7 +43,7 @@
 - illusions_impossible.py
 - story.ts
 - personagem.py
-- text_center
+- render
 - Guia de estilo da edição pessoal
 - montar.py
 - quark_sun_vanished.py
@@ -54,7 +54,7 @@
 - Pose
 - Rotina diária de produção (instruções para a sessão agendada)
 - quark_flat_earth.py
-- quark
+- Pose
 - illusions_eye_tricks.py
 - tres_batida.py
 - story_muralha.py
@@ -62,7 +62,7 @@
 - sys
 - sat_nature_patterns.py
 - build.ts
-- quark_planet_jump.py
+- text_center
 - math
 - toon.ts
 - quark_giant_earth.py
@@ -73,9 +73,9 @@
 - earth_which_deeper.py
 - esfera
 - .update
-- space_biggest_stars.py
+- Seg
 - quark_earth_stops.py
-- story_casquinha.py
+- grade.ts
 - world.ts
 - panel
 - tres_domino.py
@@ -90,7 +90,7 @@
 - seg_pergunta
 - tres_asteroide.py
 - tres_descarga.py
-- story_titanic.py
+- render.mjs
 - tres_raio.py
 - story_elastico.py
 - package.json
@@ -135,31 +135,31 @@
 - 2026-11-19.md
 - earth_fastest_winds.py
 - story_gude.py
-- story_donut.py
-- story_fritas.py
+- three
+- text_center
 - trilha
-- story_meia.py
+- story_chips.py
 - 24/11/2026
 - lensblur.ts
 - 28/11/2026
 - physics_fastest_made.py
-- story_fosforo.py
+- ink.ts
 - story_papel.py
 - 25/11/2026
 - tres_ames.py
 - tres_submarino.py
 - previa.py
 - anim.py
-- story_oreo.py
+- story_pizza.py
 - cartoon/README.md
 - story_chocolate.py
-- story_algodao2.py
+- fundo_vivo
 - story_lego.py
 - 26/11/2026
 - space_coldest.py
 - tres_turbina.py
 - 15/12/2026
-- story_arroz.py
+- story_baunilha.py
 - 06/12/2026 (domingo, revisão semanal)
 - physics_tunnel.py
 - 01/12/2026
@@ -180,38 +180,49 @@
 - tres_tsunami.py
 - 05/12/2026
 - story_manteiga.py
-- story_algodao.py
+- anim.py
 - 12/12/2026
 - story_azeite.py
 - 07/12/2026
 - story_panqueca.py
 - story_enfeite.py
 - 11/12/2026
-- story_pimenta.py
+- story_botao.py
 - texto_pop
 - story_arvore.py
 - story_canela.py
 - story_iogurte.py
 - say
 - 09/12/2026
-- 23/11/2026
+- story_cha.py
 - 08/12/2026
 - 13/12/2026 (domingo, revisão semanal)
 - 16/12/2026
 - story_nuggets.py
 - Edição dos seus vídeos pessoais
 - Strand
+- story_nutella.py
+- story_garrafa.py
+- story_gengibre.py
+- story_globo.py
+- story_massa.py
 - 14/12/2026
+- story_pasta_dente.py
+- story_refri.py
+- tres_motor.py
+- story_bubbletea.py
+- Root.tsx
+- 17/12/2026
 
 ## God Nodes (most connected - your core abstractions)
-1. `fundo_vivo()` - 356 edges
-2. `texto_pop()` - 324 edges
+1. `fundo_vivo()` - 372 edges
+2. `texto_pop()` - 340 edges
 3. `text_center()` - 260 edges
-4. `Seg` - 165 edges
-5. `render()` - 147 edges
-6. `esfera()` - 131 edges
-7. `sombra_chao()` - 116 edges
-8. `contador()` - 116 edges
+4. `Seg` - 168 edges
+5. `render()` - 150 edges
+6. `esfera()` - 135 edges
+7. `sombra_chao()` - 120 edges
+8. `contador()` - 118 edges
 9. `ramp()` - 114 edges
 10. `round_rect()` - 98 edges
 
@@ -222,15 +233,15 @@
   shorts/ESTRATEGIA.md → shorts/pipeline/personagem.py
 - `Pipeline de produção` --references--> `Seg`  [INFERRED]
   shorts/pipeline/README.md → shorts/pipeline/core.py
-- `3f. Trilha e vinheta (pedido do usuário, 29/10/2026)` --references--> `pop()`  [INFERRED]
-  edicao/ESTILO.md → edicao/ferramentas/sons.py
-- `Ajustes no plano (`trabalho/<nome>/plano.json`)` --references--> `trilha()`  [INFERRED]
-  edicao/README.md → edicao/ferramentas/sons.py
+- `PADRÃO "CAPRICHADO" (pedido do usuário em 23/11/2026: qualidade das animações e gatilhos de atenção)` --references--> `bloco_3d()`  [INFERRED]
+  shorts/ROTINA.md → shorts/pipeline/anim.py
+- `PADRÃO "CAPRICHADO" (pedido do usuário em 23/11/2026: qualidade das animações e gatilhos de atenção)` --references--> `render()`  [INFERRED]
+  shorts/ROTINA.md → shorts/pipeline/core.py
 
 ## Import Cycles
 - None detected.
 
-## Communities (188 total, 29 thin omitted)
+## Communities (199 total, 29 thin omitted)
 
 ### Community 0 - "thumb.py"
 Cohesion: 0.08
@@ -241,12 +252,12 @@ Cohesion: 0.24
 Nodes (26): bipe_filme(), blips(), boing(), _bumbo(), campainha(), chiado(), clique(), ding() (+18 more)
 
 ### Community 2 - "story_lapis.py"
-Cohesion: 0.29
-Nodes (14): round_rect(), d(), d(), caixa(), d(), d_final(), d_forno(), d_gancho() (+6 more)
+Cohesion: 0.34
+Nodes (11): caixa(), d(), d_final(), d_forno(), d_gancho(), d_mistura(), d_nome(), d_sanduiche() (+3 more)
 
-### Community 3 - "evento_som"
-Cohesion: 0.06
-Nodes (44): anel_destaque(), seta(), evento_som(), mola(), d_ingredientes(), copo(), d_bolinhas(), d_gancho() (+36 more)
+### Community 3 - "story_pao.py"
+Cohesion: 0.29
+Nodes (8): d_fatia(), d_fermenta(), d_forno(), d_gancho(), d_guerra(), d_massa(), ease(), pao_forma()
 
 ### Community 4 - "transicoes.py"
 Cohesion: 0.07
@@ -258,23 +269,23 @@ Nodes (16): 10. Mecânica de postagem (C), 11. Conclusão das 4 referências, 12
 
 ### Community 6 - "illusions.py"
 Cohesion: 0.08
-Nodes (25): font(), d1(), d2(), d3(), d4(), d5(), d_intro(), d_outro() (+17 more)
+Nodes (23): d1(), d2(), d3(), d4(), d5(), d_intro(), d_outro(), verdict() (+15 more)
 
 ### Community 7 - "contador"
-Cohesion: 0.14
-Nodes (24): contador(), casinha(), d_cola(), d_gancho(), d_grimm(), d_massa(), d_recorde(), ease() (+16 more)
+Cohesion: 0.09
+Nodes (31): contador(), cookie(), d_creme(), d_fabrica(), d_forno(), d_gancho(), d_gotas(), ease() (+23 more)
 
 ### Community 8 - "ramp"
-Cohesion: 0.12
-Nodes (31): pill(), ramp(), base(), d_fit(), d_intro(), d_outro(), d_sizes(), d_slide() (+23 more)
+Cohesion: 0.13
+Nodes (29): pill(), ramp(), base(), d_fit(), d_intro(), d_outro(), d_sizes(), d_slide() (+21 more)
 
 ### Community 9 - "geo.py"
-Cohesion: 0.06
-Nodes (24): true_area(), d_intro(), d_outro(), preparar(), rodada(), draw(), tela(), azimutal() (+16 more)
+Cohesion: 0.07
+Nodes (22): true_area(), preparar(), rodada(), draw(), tela(), azimutal(), circulo_minimo(), continent() (+14 more)
 
 ### Community 10 - "render"
-Cohesion: 0.07
-Nodes (35): bloco_3d(), render(), d_densidade(), d_caixa(), d_gancho(), d_molde(), d_sai(), ease() (+27 more)
+Cohesion: 0.08
+Nodes (33): bloco_3d(), _clarear(), d_densidade(), bloco_queijo(), cheesecake(), d_base(), d_creme(), d_forno() (+25 more)
 
 ### Community 11 - "vinheta.py"
 Cohesion: 0.23
@@ -286,31 +297,31 @@ Nodes (29): cartao_rect(), contando(), d_azedometro(), d_barras(), d_dividido(),
 
 ### Community 13 - "cast.ts"
 Cohesion: 0.06
-Nodes (67): BARE, blank, blob(), BODY, CamInfo, CARD, CHEER, column() (+59 more)
+Nodes (69): BARE, blank, blob(), BODY, CamInfo, CARD, CHEER, column() (+61 more)
 
 ### Community 14 - "text_center"
-Cohesion: 0.11
-Nodes (29): contador(), d_intro(), d_jupiter(), d_outro(), d_sol_jupiter(), d_sol_largura(), d_sol_volume(), enchendo() (+21 more)
+Cohesion: 0.10
+Nodes (30): contador(), d_intro(), d_jupiter(), d_outro(), d_sol_jupiter(), d_sol_largura(), d_sol_volume(), enchendo() (+22 more)
 
 ### Community 15 - "core.py"
 Cohesion: 0.12
-Nodes (14): desenhar_quadro(), draw_captions(), draw_header(), _hat(), _kick(), loudnorm(), lufs(), music() (+6 more)
+Nodes (15): desenhar_quadro(), draw_captions(), draw_header(), font(), _hat(), _kick(), loudnorm(), lufs() (+7 more)
 
 ### Community 16 - "quark_oobleck.py"
 Cohesion: 0.16
 Nodes (14): cobre(), corrida(), d_afunda(), d_corre(), d_devagar(), d_gancho(), d_prova(), d_soco() (+6 more)
 
 ### Community 17 - "boca_da_voz"
-Cohesion: 0.29
-Nodes (11): ceu(), d_calor(), d_densidade(), d_flutua(), d_fuga(), d_gancho(), d_queda(), ease() (+3 more)
+Cohesion: 0.17
+Nodes (18): d_conta(), d_espiral(), d_explica(), d_mao(), d_olha(), espiral(), fundo_neutro(), ceu() (+10 more)
 
 ### Community 18 - "montar.py"
 Cohesion: 0.09
 Nodes (22): hexrgb(), no_editado(), ass_cor(), ass_tempo(), audio_trechos(), conferir_sincronia(), sonda(), efeitos() (+14 more)
 
 ### Community 19 - ".renderizar"
-Cohesion: 0.18
-Nodes (7): preparo(), preparo(), preparo(), preparo(), preparo(), preparo(), Filme
+Cohesion: 0.17
+Nodes (8): preparo(), preparo(), preparo(), preparo(), preparo(), preparo(), preparo(), Filme
 
 ### Community 20 - "cairo"
 Cohesion: 0.14
@@ -337,12 +348,12 @@ Cohesion: 0.06
 Nodes (72): amp(), boots(), Cam, camAt(), CAMS, COUNT, CRANE, Crowd (+64 more)
 
 ### Community 27 - "personagem.py"
-Cohesion: 0.09
-Nodes (22): d_forno(), d_gancho(), d_moer(), d_tripa(), ease(), hotdog(), salsicha(), d_1857() (+14 more)
+Cohesion: 0.19
+Nodes (10): _boca(), _corpo(), _luva(), _mangueira(), _oculos(), _olho(), piscada_auto(), quark() (+2 more)
 
-### Community 28 - "text_center"
-Cohesion: 0.11
-Nodes (22): text_center(), bengala(), d_calda(), d_corda(), d_gancho(), d_lenda(), d_puxar(), ease() (+14 more)
+### Community 28 - "render"
+Cohesion: 0.16
+Nodes (15): render(), bengala(), d_calda(), d_corda(), d_gancho(), d_lenda(), d_puxar(), ease() (+7 more)
 
 ### Community 29 - "Guia de estilo da edição pessoal"
 Cohesion: 0.12
@@ -353,20 +364,20 @@ Cohesion: 0.11
 Nodes (22): gravar(), hms(), ler(), pasta_trabalho(), preparar(), sonda(), ajustar(), exportar() (+14 more)
 
 ### Community 31 - "quark_sun_vanished.py"
-Cohesion: 0.27
-Nodes (10): caixa(), d_escuro(), d_espera(), d_frio(), d_gancho(), d_orbita(), ease(), lua() (+2 more)
+Cohesion: 0.22
+Nodes (11): caixa(), d_escuro(), d_espera(), d_frio(), d_gancho(), d_oceano(), d_orbita(), ease() (+3 more)
 
 ### Community 32 - "story_burj.py"
 Cohesion: 0.35
 Nodes (13): caixa(), ceu(), d_agulha(), d_andares(), d_areia(), d_atrito(), d_concreto(), d_estacas() (+5 more)
 
 ### Community 33 - "story_doces.py"
-Cohesion: 0.33
-Nodes (11): caramelo(), d_caramelo(), d_etapa(), d_fudge(), d_gancho(), d_pirulito(), d_queima(), ease() (+3 more)
+Cohesion: 0.18
+Nodes (19): cone(), d_chapa(), d_enrola(), d_fabrica(), d_feira(), d_gancho(), ease(), waffle_plano() (+11 more)
 
 ### Community 34 - "Bridge.tsx"
-Cohesion: 0.05
-Nodes (40): remotion, Root(), BRIDGE_FRAMES, BridgeShort(), dprOverride(), fpt, fwd, Inner() (+32 more)
+Cohesion: 0.16
+Nodes (17): BridgeShort(), dprOverride(), fpt, fwd, Inner(), makeBloom(), PostToggles, ShotView() (+9 more)
 
 ### Community 35 - "satisfying.py"
 Cohesion: 0.14
@@ -377,16 +388,16 @@ Cohesion: 0.44
 Nodes (9): buraco(), caixa(), d_amigo(), d_dentro(), d_estica(), d_gancho(), d_grande(), ease() (+1 more)
 
 ### Community 37 - "Rotina diária de produção (instruções para a sessão agendada)"
-Cohesion: 0.12
-Nodes (14): d_intro(), capacidade(), draw_fill(), fill_sim(), parede(), 0. Preparação, 1. Pendências, 2. Pipeline (+6 more)
+Cohesion: 0.13
+Nodes (12): capacidade(), fill_sim(), parede(), 0. Preparação, 1. Pendências, 2. Pipeline, 3. Tendências, 4. Escolha dos vídeos de amanhã (+4 more)
 
 ### Community 38 - "quark_flat_earth.py"
 Cohesion: 0.30
 Nodes (11): caixa(), ceu(), chao_inclinado(), d_anda(), d_bola(), d_escorrega(), d_gancho(), d_oceano() (+3 more)
 
-### Community 39 - "quark"
-Cohesion: 0.18
-Nodes (19): cenario(), d_boia(), d_calor(), d_gancho(), d_mel(), d_roupa(), ease(), lago() (+11 more)
+### Community 39 - "Pose"
+Cohesion: 0.42
+Nodes (8): cenario(), d_boia(), d_gancho(), d_mel(), d_roupa(), ease(), lago(), Pose
 
 ### Community 40 - "illusions_eye_tricks.py"
 Cohesion: 0.24
@@ -397,16 +408,16 @@ Cohesion: 0.28
 Nodes (11): airbag(), amassado(), boneco(), centro(), ease(), estado(), mistura(), seg() (+3 more)
 
 ### Community 42 - "story_muralha.py"
-Cohesion: 0.18
-Nodes (21): d_colheita(), d_enrola(), d_gancho(), d_oxida(), d_saquinho(), ease(), folha(), xicara() (+13 more)
+Cohesion: 0.33
+Nodes (13): caixa(), ceu(), d_arroz(), d_espaco(), d_gancho(), d_gente(), d_muitas(), d_sinais() (+5 more)
 
 ### Community 43 - "tres_trem.py"
 Cohesion: 0.26
 Nodes (10): ease(), estado(), luzes(), mistura(), seg(), seg_de(), t_toque(), tela() (+2 more)
 
 ### Community 44 - "sys"
-Cohesion: 0.05
-Nodes (48): erro(), canal(), enviar(), main(), thumbnail(), token(), analytics(), duracao_s() (+40 more)
+Cohesion: 0.06
+Nodes (50): erro(), canal(), enviar(), main(), thumbnail(), token(), analytics(), duracao_s() (+42 more)
 
 ### Community 45 - "sat_nature_patterns.py"
 Cohesion: 0.25
@@ -414,27 +425,27 @@ Nodes (10): basalto(), cena(), draw(), ease(), favo(), floco(), girassol(), pain
 
 ### Community 46 - "build.ts"
 Cohesion: 0.08
-Nodes (56): addVeg(), BANNER_COL, bannerGeo(), bannerProp(), bannerTex(), barkMat(), Batch, boxes (+48 more)
+Nodes (51): addVeg(), BANNER_COL, bannerGeo(), bannerProp(), bannerTex(), barkMat(), boxes, boxGeo() (+43 more)
 
-### Community 47 - "quark_planet_jump.py"
-Cohesion: 0.38
-Nodes (7): altura(), cenario(), d_jupiter(), leitura(), no_ar(), pulo(), draw()
+### Community 47 - "text_center"
+Cohesion: 0.13
+Nodes (22): text_center(), altura(), cenario(), d_jupiter(), leitura(), no_ar(), pulo(), draw() (+14 more)
 
 ### Community 48 - "math"
-Cohesion: 0.09
-Nodes (36): d_gancho(), d_moer(), d_pote(), d_terra(), d_torra(), ease(), pote(), vagem() (+28 more)
+Cohesion: 0.08
+Nodes (41): d_cana(), d_centrifuga(), d_gancho(), d_prensa(), ease(), monte(), d_gancho(), d_moer() (+33 more)
 
 ### Community 49 - "toon.ts"
 Cohesion: 0.07
-Nodes (70): creakFx(), flotsam(), shakoAlone(), Arms, Blob, blobPts(), bodyFront(), bodySide() (+62 more)
+Nodes (68): flotsam(), shakoAlone(), Arms, Blob, blobPts(), bodyFront(), bodySide(), Build (+60 more)
 
 ### Community 50 - "quark_giant_earth.py"
 Cohesion: 0.36
 Nodes (11): caixa(), chao_terra(), d_foguete(), d_gancho(), d_largo(), d_pesado(), d_piloto(), d_volta() (+3 more)
 
 ### Community 51 - "paint.ts"
-Cohesion: 0.11
-Nodes (51): flagTex(), beam(), beamHD(), bed(), blotch(), brick(), brickCol(), cache (+43 more)
+Cohesion: 0.13
+Nodes (42): beamHD(), bed(), blotch(), brick(), brickCol(), cache, chainHD(), chainTex() (+34 more)
 
 ### Community 52 - "quark_penny.py"
 Cohesion: 0.14
@@ -454,27 +465,27 @@ Nodes (9): barra(), d_intro(), ease(), fmt(), icone(), painel(), resultado(), ro
 
 ### Community 56 - "esfera"
 Cohesion: 0.08
-Nodes (39): esfera(), d_cana(), d_centrifuga(), d_gancho(), d_prensa(), ease(), monte(), d_arvore() (+31 more)
+Nodes (36): esfera(), cereja(), d_colheita(), d_gancho(), d_torra(), d_verde(), ease(), grao() (+28 more)
 
 ### Community 57 - ".update"
-Cohesion: 0.07
-Nodes (24): blobMaterial(), CARD_K, cardShade(), GRAD_K, GRAD_KB, TINT_K, Actor, Fx (+16 more)
+Cohesion: 0.09
+Nodes (20): blobMaterial(), cardShade(), Actor, Fx, makeEntry(), Pool, snapFx(), splashFx() (+12 more)
 
-### Community 58 - "space_biggest_stars.py"
-Cohesion: 0.33
-Nodes (7): cena(), draw(), ceu(), d_intro(), ease(), estrela(), orbita()
+### Community 58 - "Seg"
+Cohesion: 0.14
+Nodes (12): Seg, d_intro(), pergunta(), rodada(), draw(), d_intro(), d_outro(), ball() (+4 more)
 
 ### Community 59 - "quark_earth_stops.py"
 Cohesion: 0.42
 Nodes (10): caixa(), d_ano(), d_gancho(), d_mapa(), d_rapido(), d_ufa(), d_voa(), ease() (+2 more)
 
-### Community 60 - "story_casquinha.py"
-Cohesion: 0.44
-Nodes (8): cone(), d_chapa(), d_enrola(), d_fabrica(), d_feira(), d_gancho(), ease(), waffle_plano()
+### Community 60 - "grade.ts"
+Cohesion: 0.15
+Nodes (13): E_CB, E_CR, GRADE_DAY, GRADE_DAY2, GRADE_GOLDEN, GRADE_GOLDEN2, GRADE_STRENGTH, GradeEffect (+5 more)
 
 ### Community 61 - "world.ts"
-Cohesion: 0.08
-Nodes (29): SIGN_AT, Stage, SU_SWING, C3, LightPreset, LIGHTS, LOOK, WorldLook (+21 more)
+Cohesion: 0.07
+Nodes (38): Batch, flagTex(), kitClone(), Ray, toLambert(), SIGN_AT, Stage, SU_SWING (+30 more)
 
 ### Community 62 - "panel"
 Cohesion: 0.19
@@ -493,12 +504,12 @@ Cohesion: 0.17
 Nodes (8): fracao(), importar(), sondar(), carimbo(), ciclocomputador(), fundo(), montar(), preparar()
 
 ### Community 66 - "tres_abs.py"
-Cohesion: 0.27
-Nodes (9): corrida(), ease(), estado(), mistura(), preparo(), seg(), seg_de(), tela() (+1 more)
+Cohesion: 0.31
+Nodes (8): corrida(), ease(), estado(), mistura(), seg(), seg_de(), tela(), tempos()
 
 ### Community 67 - "round_rect"
-Cohesion: 0.31
-Nodes (12): pop_caixa(), bolhas(), caixa(), d_cofre(), d_farmacia(), d_gancho(), d_gas(), d_linha() (+4 more)
+Cohesion: 0.29
+Nodes (15): round_rect(), cena(), draw(), bolhas(), caixa(), d(), d_cofre(), d_farmacia() (+7 more)
 
 ### Community 68 - "ambiente.js"
 Cohesion: 0.33
@@ -506,31 +517,31 @@ Nodes (6): aleat(), arvore(), grama(), morros(), nuvem(), nuvens()
 
 ### Community 69 - "Seg"
 Cohesion: 0.11
-Nodes (27): Seg, d1(), d2(), d3(), d4(), d_intro(), d_outro(), d1() (+19 more)
+Nodes (25): d1(), d2(), d3(), d4(), d_intro(), d_outro(), d1(), d2() (+17 more)
 
 ### Community 70 - "quark_loop.py"
 Cohesion: 0.21
 Nodes (11): bola(), caminho(), cena_trilho(), tela(), corrida(), draw(), d_gancho(), d_regra() (+3 more)
 
 ### Community 71 - "physics.py"
-Cohesion: 0.08
-Nodes (25): d1(), d2(), d3(), d4(), d5(), d_intro(), d_outro(), d_intro() (+17 more)
+Cohesion: 0.10
+Nodes (19): d1(), d2(), d3(), d4(), d5(), d_intro(), d_outro(), hexagon() (+11 more)
 
 ### Community 72 - "seg_pergunta"
 Cohesion: 0.12
-Nodes (14): seg_pergunta(), 1. Identidade, 2. Situação e meta, 3. Catálogo de formatos, 4. Agenda e cadência, 5. Publicação, 6. Métricas e decisões, 7. Regras para monetizar (e continuar monetizando) (+6 more)
+Nodes (15): seg_pergunta(), draw(), 1. Identidade, 2. Situação e meta, 3. Catálogo de formatos, 4. Agenda e cadência, 5. Publicação, 6. Métricas e decisões (+7 more)
 
 ### Community 73 - "tres_asteroide.py"
 Cohesion: 0.33
 Nodes (7): ease(), estado(), mistura(), preparo(), seg(), seg_de(), tela()
 
 ### Community 74 - "tres_descarga.py"
-Cohesion: 0.33
+Cohesion: 0.29
 Nodes (7): ease(), estado(), mistura(), preparo(), seg(), seg_de(), tela()
 
-### Community 75 - "story_titanic.py"
-Cohesion: 0.31
-Nodes (13): caixa(), ceu(), compartimentos(), d_alaga(), d_bandeja(), d_botes(), d_comp(), d_fim() (+5 more)
+### Community 75 - "render.mjs"
+Cohesion: 0.15
+Nodes (12): @remotion/bundler, @remotion/renderer, @remotion/bundler@^4.0.546, @remotion/renderer@^4.0.546, c, chrome, [comp, saida, faixa, escala = "1"], t0 (+4 more)
 
 ### Community 76 - "tres_raio.py"
 Cohesion: 0.33
@@ -541,16 +552,16 @@ Cohesion: 0.40
 Nodes (8): anel(), d_cura(), d_extrusao(), d_fatia(), d_gancho(), d_perry(), ease(), tubo()
 
 ### Community 78 - "package.json"
-Cohesion: 0.07
-Nodes (37): postprocessing, react, react-dom, @react-three/fiber, @react-three/postprocessing, @remotion/bundler, @remotion/cli, @remotion/renderer (+29 more)
+Cohesion: 0.12
+Nodes (22): postprocessing, react, react-dom, @react-three/fiber, @react-three/postprocessing, @remotion/cli, @remotion/three, typescript (+14 more)
 
 ### Community 79 - "tres_pendulos.py"
 Cohesion: 0.36
 Nodes (5): estado(), preparo(), seg(), solta(), tela()
 
 ### Community 80 - "text_center"
-Cohesion: 0.15
-Nodes (20): text_center(), cena(), draw(), cenario(), contador(), d_intro(), eiffel(), predio() (+12 more)
+Cohesion: 0.22
+Nodes (12): cena(), draw(), colisor(), d_intro(), ease(), fmt(), fundo(), raio() (+4 more)
 
 ### Community 81 - "Fun Stuff → cortes de GTA 6 (a partir de 19/11/2026)"
 Cohesion: 0.33
@@ -609,32 +620,32 @@ Cohesion: 0.19
 Nodes (8): anemometro(), cena(), draw(), ease(), furacao(), medidor(), tornado(), vento()
 
 ### Community 120 - "story_gude.py"
-Cohesion: 0.31
-Nodes (11): caixa(), d_cor(), d_forno(), d_gancho(), d_pilha(), d_rolos(), d_tesoura(), ease() (+3 more)
+Cohesion: 0.17
+Nodes (17): pop_caixa(), caixa(), d(), d_cor(), d_forno(), d_gancho(), d_pilha(), d_rolos() (+9 more)
 
-### Community 121 - "story_donut.py"
-Cohesion: 0.42
-Nodes (7): d_cru(), d_frita(), d_gancho(), d_glace(), d_massa(), donut(), ease()
+### Community 121 - "three"
+Cohesion: 0.21
+Nodes (11): three, three@^0.169.0, CARD_K, GRAD_K, GRAD_KB, TINT_K, CHAR, LFB (+3 more)
 
-### Community 122 - "story_fritas.py"
-Cohesion: 0.39
-Nodes (7): batata(), caixa_fritas(), d_duas(), d_faca(), d_gancho(), d_vapor(), ease()
+### Community 122 - "text_center"
+Cohesion: 0.16
+Nodes (14): text_center(), batata(), caixa_fritas(), d_duas(), d_faca(), d_gancho(), d_vapor(), ease() (+6 more)
 
 ### Community 123 - "trilha"
 Cohesion: 0.21
 Nodes (10): _acorde(), _caixa(), _chimbal(), _env(), _hz(), _nota(), _passa_baixa(), _passa_baixa_st() (+2 more)
 
-### Community 124 - "story_meia.py"
-Cohesion: 0.44
-Nodes (7): d_calcanhar(), d_costura(), d_egito(), d_gancho(), d_maquina(), ease(), meia()
+### Community 124 - "story_chips.py"
+Cohesion: 0.33
+Nodes (10): batata(), chip(), d_ensaca(), d_fatiar(), d_fritar(), d_gancho(), d_laser(), d_lenda() (+2 more)
 
 ### Community 125 - "24/11/2026"
 Cohesion: 0.40
 Nodes (4): 24/11/2026, Buscas (mediana, 30 dias), Métricas (metricas.py --desde 2026-11-21), Publicados
 
 ### Community 126 - "lensblur.ts"
-Cohesion: 0.17
-Nodes (5): LensBlur, LensBlurEffect, MAIN, PRE, Stage
+Cohesion: 0.12
+Nodes (6): GrainEffect, LensBlur, LensBlurEffect, MAIN, PRE, Stage
 
 ### Community 127 - "28/11/2026"
 Cohesion: 0.40
@@ -644,9 +655,9 @@ Nodes (4): 28/11/2026, Buscas (mediana, 30 dias), Métricas (metricas.py --desde
 Cohesion: 0.20
 Nodes (4): cena(), draw(), ease(), fundo()
 
-### Community 129 - "story_fosforo.py"
-Cohesion: 0.33
-Nodes (9): chama(), d_banho(), d_cabeca(), d_caixa(), d_fosforo_branco(), d_gancho(), d_toras(), ease() (+1 more)
+### Community 129 - "ink.ts"
+Cohesion: 0.18
+Nodes (5): DEF, InkOptions, InkPass, NOINK, noInkFallback()
 
 ### Community 130 - "story_papel.py"
 Cohesion: 0.36
@@ -657,7 +668,7 @@ Cohesion: 0.40
 Nodes (4): 25/11/2026, Buscas (mediana, 30 dias), Métricas (metricas.py --desde 2026-11-22), Publicados
 
 ### Community 132 - "tres_ames.py"
-Cohesion: 0.29
+Cohesion: 0.33
 Nodes (7): ease(), estado(), mistura(), preparo(), seg(), seg_de(), tela()
 
 ### Community 133 - "tres_submarino.py"
@@ -670,19 +681,19 @@ Nodes (4): background(), preparar(), setup(), main()
 
 ### Community 135 - "anim.py"
 Cohesion: 0.06
-Nodes (51): brilho(), _clarear(), confete(), ease(), _escurecer(), estouro(), faiscas(), fumaca() (+43 more)
+Nodes (56): anel_destaque(), brilho(), ease(), estouro(), faiscas(), seta(), tremor(), evento_som() (+48 more)
 
-### Community 136 - "story_oreo.py"
-Cohesion: 0.36
-Nodes (7): biscoito(), d_ano(), d_gancho(), d_molde(), d_monta(), ease(), wafer()
+### Community 136 - "story_pizza.py"
+Cohesion: 0.31
+Nodes (8): d_abrir(), d_cobertura(), d_fim(), d_gancho(), d_massa(), ease(), forno(), pizza()
 
 ### Community 138 - "story_chocolate.py"
 Cohesion: 0.40
 Nodes (11): caixa(), d_concha(), d_fermenta(), d_gancho(), d_moer(), d_tempera(), d_torra(), d_vagem() (+3 more)
 
-### Community 139 - "story_algodao2.py"
-Cohesion: 0.29
-Nodes (7): capulho(), d_colhe(), d_descaroca(), d_fardo(), d_gancho(), d_jeans(), ease()
+### Community 139 - "fundo_vivo"
+Cohesion: 0.08
+Nodes (37): fundo_vivo(), capulho(), d_colhe(), d_descaroca(), d_fardo(), d_gancho(), d_jeans(), ease() (+29 more)
 
 ### Community 140 - "story_lego.py"
 Cohesion: 0.40
@@ -704,9 +715,9 @@ Nodes (7): ease(), estado(), mistura(), orbita(), seg(), seg_de(), tela()
 Cohesion: 0.40
 Nodes (4): 15/12/2026, Buscas (mediana, 30 dias), Métricas (metricas.py --desde 2026-12-11), Publicados
 
-### Community 145 - "story_arroz.py"
-Cohesion: 0.40
-Nodes (8): d_campo(), d_casca(), d_gancho(), d_mundo(), d_polir(), ease(), grao(), tigela()
+### Community 145 - "story_baunilha.py"
+Cohesion: 0.38
+Nodes (8): d_caro(), d_cura(), d_gancho(), d_menino(), d_orquidea(), ease(), flor(), vagem()
 
 ### Community 146 - "06/12/2026 (domingo, revisão semanal)"
 Cohesion: 0.40
@@ -721,8 +732,8 @@ Cohesion: 0.40
 Nodes (4): 01/12/2026, Buscas (mediana, 30 dias), Métricas (metricas.py --desde 2026-11-28), Publicados
 
 ### Community 149 - "sombra_chao"
-Cohesion: 0.07
-Nodes (59): bolhas(), cilindro(), fundo_vivo(), sombra_chao(), d_ferve(), d_ferve(), d_colheita(), d_xicara() (+51 more)
+Cohesion: 0.08
+Nodes (45): bolhas(), cilindro(), sombra_chao(), d_ferve(), d_ferve(), d_xicara(), d_ferve(), d_cera() (+37 more)
 
 ### Community 150 - "size_smallest.py"
 Cohesion: 0.33
@@ -788,9 +799,9 @@ Nodes (4): 05/12/2026, Buscas (mediana, 30 dias), Métricas (metricas.py --desde
 Cohesion: 0.38
 Nodes (8): d_bate(), d_cor(), d_gancho(), d_leite(), d_soro(), ease(), tablete(), tigela()
 
-### Community 166 - "story_algodao.py"
-Cohesion: 0.40
-Nodes (7): d_enrola(), d_fim(), d_gancho(), d_maquina(), ease(), nuvem(), palito()
+### Community 166 - "anim.py"
+Cohesion: 0.13
+Nodes (19): confete(), _escurecer(), fumaca(), _rnd(), d_numero(), d_enrola(), d_fim(), d_gancho() (+11 more)
 
 ### Community 167 - "12/12/2026"
 Cohesion: 0.40
@@ -816,13 +827,13 @@ Nodes (7): bola(), d_gancho(), d_lauscha(), d_pintura(), d_prata(), d_sopro(), e
 Cohesion: 0.40
 Nodes (4): 11/12/2026, Buscas (mediana, 30 dias), Métricas (metricas.py --desde 2026-12-07), Publicados
 
-### Community 173 - "story_pimenta.py"
-Cohesion: 0.36
-Nodes (8): d_amassa(), d_barril(), d_gancho(), d_scoville(), d_sementes(), ease(), passaro(), pimenta()
+### Community 173 - "story_botao.py"
+Cohesion: 0.40
+Nodes (8): botao(), concha(), d_fura(), d_gancho(), d_polir(), d_resina(), d_rio(), ease()
 
 ### Community 174 - "texto_pop"
-Cohesion: 0.08
-Nodes (38): texto_pop(), balao(), d_faraday(), d_gancho(), d_molde(), d_seiva(), d_solta(), ease() (+30 more)
+Cohesion: 0.09
+Nodes (36): texto_pop(), d_campo(), d_casca(), d_gancho(), d_mundo(), d_polir(), ease(), grao() (+28 more)
 
 ### Community 175 - "story_arvore.py"
 Cohesion: 0.50
@@ -840,9 +851,9 @@ Nodes (7): bacteria(), copo(), d_cultura(), d_engrossa(), d_gancho(), d_grego(),
 Cohesion: 0.40
 Nodes (4): 09/12/2026, Buscas (mediana, 30 dias), Métricas (metricas.py --desde 2026-12-05), Publicados
 
-### Community 180 - "23/11/2026"
-Cohesion: 0.40
-Nodes (4): 23/11/2026, Buscas (mediana, 30 dias), Desempenho do storytelling (metricas.py --desde 2026-11-20), Publicados
+### Community 180 - "story_cha.py"
+Cohesion: 0.44
+Nodes (8): d_colheita(), d_enrola(), d_gancho(), d_oxida(), d_saquinho(), ease(), folha(), xicara()
 
 ### Community 181 - "08/12/2026"
 Cohesion: 0.40
@@ -864,9 +875,53 @@ Nodes (7): d_baker(), d_forma(), d_frita(), d_gancho(), ease(), nugget(), profes
 Cohesion: 0.17
 Nodes (10): 3f. Trilha e vinheta (pedido do usuário, 29/10/2026), pop(), audio(), Ajustes no plano (`trabalho/<nome>/plano.json`), Edição dos seus vídeos pessoais, Etapas (se quiser rodar à mão), Limites desta versão, Pastas (+2 more)
 
+### Community 187 - "story_nutella.py"
+Cohesion: 0.38
+Nodes (8): avela(), d_gancho(), d_guerra(), d_mundo(), d_rolos(), d_torra(), ease(), pote()
+
+### Community 188 - "story_garrafa.py"
+Cohesion: 0.39
+Nodes (6): d_casaco(), d_gancho(), d_linha(), d_preforma(), ease(), garrafa()
+
+### Community 189 - "story_gengibre.py"
+Cohesion: 0.50
+Nodes (7): casinha(), d_cola(), d_gancho(), d_grimm(), d_massa(), d_recorde(), ease()
+
+### Community 190 - "story_globo.py"
+Cohesion: 0.44
+Nodes (7): d_gancho(), d_lampada(), d_monta(), d_neve(), d_segredo(), ease(), globo()
+
+### Community 191 - "story_massa.py"
+Cohesion: 0.36
+Nodes (6): d_bronze(), d_gancho(), d_matrizes(), d_secagem(), ease(), tubo()
+
 ### Community 192 - "14/12/2026"
 Cohesion: 0.40
 Nodes (4): 14/12/2026, Buscas (mediana, 30 dias), Métricas (metricas.py --desde 2026-12-10), Publicados
+
+### Community 193 - "story_pasta_dente.py"
+Cohesion: 0.33
+Nodes (6): d_enche(), d_gancho(), d_listras(), d_receita(), ease(), tubo()
+
+### Community 194 - "story_refri.py"
+Cohesion: 0.39
+Nodes (7): d_abre(), d_gancho(), d_linha(), d_xarope(), ease(), lata(), pneu()
+
+### Community 195 - "tres_motor.py"
+Cohesion: 0.33
+Nodes (5): ease(), estado(), seg(), tela(), theta()
+
+### Community 196 - "story_bubbletea.py"
+Cohesion: 0.46
+Nodes (6): copo(), d_bolinhas(), d_gancho(), d_monta(), d_raiz(), ease()
+
+### Community 197 - "Root.tsx"
+Cohesion: 0.38
+Nodes (5): remotion, remotion@^4.0.546, Root(), BRIDGE_FRAMES, TOTAL
+
+### Community 198 - "17/12/2026"
+Cohesion: 0.40
+Nodes (4): 17/12/2026, Buscas (mediana, 30 dias), Métricas (metricas.py --desde 2026-12-13), Publicados
 
 ## Knowledge Gaps
 - **29 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
@@ -874,17 +929,17 @@ Nodes (4): 14/12/2026, Buscas (mediana, 30 dias), Métricas (metricas.py --desde
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `text_center()` connect `text_center` to `story_lapis.py`, `evento_som`, `contador`, `ramp`, `geo.py`, `render`, `text_center`, `core.py`, `quark_oobleck.py`, `boca_da_voz`, `size_biggest_animals.py`, `tres_elevador.py`, `math`, `illusions_impossible.py`, `personagem.py`, `montar.py`, `quark_sun_vanished.py`, `story_burj.py`, `story_doces.py`, `Pose`, `quark_flat_earth.py`, `quark`, `illusions_eye_tricks.py`, `tres_batida.py`, `story_muralha.py`, `tres_trem.py`, `sys`, `sat_nature_patterns.py`, `quark_planet_jump.py`, `math`, `quark_giant_earth.py`, `quark_penny.py`, `story_vidro.py`, `earth_which_deeper.py`, `esfera`, `space_biggest_stars.py`, `quark_earth_stops.py`, `story_casquinha.py`, `panel`, `tres_domino.py`, `tres_abs.py`, `round_rect`, `Seg`, `quark_loop.py`, `physics.py`, `tres_asteroide.py`, `story_titanic.py`, `tres_pendulos.py`, `story_chernobyl.py`, `earth_fastest_winds.py`, `story_gude.py`, `story_donut.py`, `physics_fastest_made.py`, `story_fosforo.py`, `story_papel.py`, `anim.py`, `story_oreo.py`, `story_chocolate.py`, `story_algodao2.py`, `story_lego.py`, `space_coldest.py`, `story_arroz.py`, `physics_tunnel.py`, `sombra_chao`, `size_smallest.py`, `tres_helicoptero.py`, `story_embrulho.py`, `story_leite.py`, `tres_terremoto.py`, `story_geleia.py`, `story_manteiga.py`, `story_algodao.py`, `story_azeite.py`, `story_panqueca.py`, `story_pimenta.py`, `texto_pop`, `story_arvore.py`, `story_canela.py`, `story_iogurte.py`, `story_nuggets.py`?**
-  _High betweenness centrality (0.041) - this node is a cross-community bridge._
+- **Why does `text_center()` connect `text_center` to `story_lapis.py`, `story_pao.py`, `contador`, `ramp`, `geo.py`, `render`, `text_center`, `core.py`, `quark_oobleck.py`, `boca_da_voz`, `size_biggest_animals.py`, `tres_elevador.py`, `math`, `illusions_impossible.py`, `render`, `montar.py`, `quark_sun_vanished.py`, `story_burj.py`, `story_doces.py`, `Pose`, `quark_flat_earth.py`, `Pose`, `illusions_eye_tricks.py`, `tres_batida.py`, `story_muralha.py`, `tres_trem.py`, `sys`, `sat_nature_patterns.py`, `math`, `quark_giant_earth.py`, `quark_penny.py`, `story_vidro.py`, `earth_which_deeper.py`, `esfera`, `Seg`, `quark_earth_stops.py`, `panel`, `tres_domino.py`, `tres_abs.py`, `round_rect`, `Seg`, `quark_loop.py`, `physics.py`, `tres_asteroide.py`, `tres_pendulos.py`, `text_center`, `story_chernobyl.py`, `earth_fastest_winds.py`, `story_gude.py`, `story_chips.py`, `physics_fastest_made.py`, `story_papel.py`, `anim.py`, `story_pizza.py`, `story_chocolate.py`, `fundo_vivo`, `story_lego.py`, `space_coldest.py`, `story_baunilha.py`, `physics_tunnel.py`, `sombra_chao`, `size_smallest.py`, `tres_helicoptero.py`, `story_embrulho.py`, `story_leite.py`, `tres_terremoto.py`, `story_geleia.py`, `story_manteiga.py`, `anim.py`, `story_azeite.py`, `story_panqueca.py`, `story_botao.py`, `texto_pop`, `story_arvore.py`, `story_canela.py`, `story_iogurte.py`, `story_cha.py`, `story_nuggets.py`, `story_garrafa.py`, `story_gengibre.py`, `story_globo.py`, `story_massa.py`, `story_pasta_dente.py`, `story_bubbletea.py`?**
+  _High betweenness centrality (0.034) - this node is a cross-community bridge._
 - **Should `thumb.py` be split into smaller, more focused modules?**
   _Cohesion score 0.08397271952259165 - nodes in this community are weakly interconnected._
-- **Why does `fundo_vivo()` connect `sombra_chao` to `story_fosforo.py`, `evento_som`, `anim.py`, `contador`, `story_oreo.py`, `render`, `story_algodao2.py`, `story_arroz.py`, `cairo`, `story_embrulho.py`, `text_center`, `personagem.py`, `story_leite.py`, `story_doces.py`, `story_geleia.py`, `story_manteiga.py`, `story_algodao.py`, `quark`, `story_azeite.py`, `story_muralha.py`, `story_enfeite.py`, `sys`, `story_panqueca.py`, `texto_pop`, `story_arvore.py`, `math`, `story_canela.py`, `story_iogurte.py`, `story_pimenta.py`, `esfera`, `story_nuggets.py`, `story_casquinha.py`, `story_elastico.py`, `story_donut.py`, `story_fritas.py`, `story_meia.py`?**
-  _High betweenness centrality (0.033) - this node is a cross-community bridge._
-- **Should `evento_som` be split into smaller, more focused modules?**
-  _Cohesion score 0.06345848757271286 - nodes in this community are weakly interconnected._
-- **Why does `Seg` connect `Seg` to `story_lapis.py`, `evento_som`, `illusions.py`, `contador`, `ramp`, `geo.py`, `render`, `text_center`, `core.py`, `quark_oobleck.py`, `boca_da_voz`, `size_biggest_animals.py`, `tres_elevador.py`, `math`, `illusions_impossible.py`, `personagem.py`, `text_center`, `quark_sun_vanished.py`, `story_burj.py`, `story_doces.py`, `satisfying.py`, `Pose`, `quark_flat_earth.py`, `quark`, `illusions_eye_tricks.py`, `tres_batida.py`, `story_muralha.py`, `tres_trem.py`, `sys`, `sat_nature_patterns.py`, `quark_planet_jump.py`, `math`, `quark_giant_earth.py`, `quark_penny.py`, `story_vidro.py`, `earth_which_deeper.py`, `esfera`, `space_biggest_stars.py`, `quark_earth_stops.py`, `story_casquinha.py`, `panel`, `tres_domino.py`, `tres_abs.py`, `round_rect`, `quark_loop.py`, `physics.py`, `seg_pergunta`, `tres_asteroide.py`, `tres_descarga.py`, `story_titanic.py`, `tres_raio.py`, `story_elastico.py`, `tres_pendulos.py`, `text_center`, `story_chernobyl.py`, `earth_fastest_winds.py`, `story_gude.py`, `story_donut.py`, `story_fritas.py`, `story_meia.py`, `physics_fastest_made.py`, `story_fosforo.py`, `story_papel.py`, `tres_ames.py`, `tres_submarino.py`, `anim.py`, `story_oreo.py`, `story_chocolate.py`, `story_algodao2.py`, `story_lego.py`, `space_coldest.py`, `tres_turbina.py`, `story_arroz.py`, `physics_tunnel.py`, `sombra_chao`, `size_smallest.py`, `tres_helicoptero.py`, `story_embrulho.py`, `story_leite.py`, `tres_terremoto.py`, `story_geleia.py`, `tres_tsunami.py`, `story_manteiga.py`, `story_algodao.py`, `story_azeite.py`, `story_panqueca.py`, `story_enfeite.py`, `story_pimenta.py`, `texto_pop`, `story_arvore.py`, `story_canela.py`, `story_iogurte.py`, `say`, `story_nuggets.py`?**
-  _High betweenness centrality (0.024) - this node is a cross-community bridge._
+- **Why does `Seg` connect `Seg` to `story_lapis.py`, `story_pao.py`, `illusions.py`, `contador`, `ramp`, `geo.py`, `render`, `text_center`, `core.py`, `quark_oobleck.py`, `boca_da_voz`, `size_biggest_animals.py`, `tres_elevador.py`, `math`, `illusions_impossible.py`, `personagem.py`, `render`, `quark_sun_vanished.py`, `story_burj.py`, `story_doces.py`, `satisfying.py`, `Pose`, `quark_flat_earth.py`, `Pose`, `illusions_eye_tricks.py`, `tres_batida.py`, `story_muralha.py`, `tres_trem.py`, `sys`, `sat_nature_patterns.py`, `text_center`, `math`, `quark_giant_earth.py`, `quark_penny.py`, `story_vidro.py`, `earth_which_deeper.py`, `esfera`, `quark_earth_stops.py`, `panel`, `tres_domino.py`, `tres_abs.py`, `round_rect`, `Seg`, `quark_loop.py`, `physics.py`, `seg_pergunta`, `tres_asteroide.py`, `tres_descarga.py`, `tres_raio.py`, `story_elastico.py`, `tres_pendulos.py`, `text_center`, `story_chernobyl.py`, `earth_fastest_winds.py`, `story_gude.py`, `text_center`, `story_chips.py`, `physics_fastest_made.py`, `story_papel.py`, `tres_ames.py`, `tres_submarino.py`, `anim.py`, `story_pizza.py`, `story_chocolate.py`, `fundo_vivo`, `story_lego.py`, `space_coldest.py`, `tres_turbina.py`, `story_baunilha.py`, `physics_tunnel.py`, `sombra_chao`, `size_smallest.py`, `tres_helicoptero.py`, `story_embrulho.py`, `story_leite.py`, `tres_terremoto.py`, `story_geleia.py`, `tres_tsunami.py`, `story_manteiga.py`, `anim.py`, `story_azeite.py`, `story_panqueca.py`, `story_enfeite.py`, `story_botao.py`, `texto_pop`, `story_arvore.py`, `story_canela.py`, `story_iogurte.py`, `say`, `story_cha.py`, `story_nuggets.py`, `story_nutella.py`, `story_garrafa.py`, `story_gengibre.py`, `story_globo.py`, `story_massa.py`, `story_pasta_dente.py`, `story_refri.py`, `tres_motor.py`, `story_bubbletea.py`?**
+  _High betweenness centrality (0.031) - this node is a cross-community bridge._
 - **Should `transicoes.py` be split into smaller, more focused modules?**
   _Cohesion score 0.06612021857923497 - nodes in this community are weakly interconnected._
+- **Why does `fundo_vivo()` connect `fundo_vivo` to `story_pao.py`, `anim.py`, `contador`, `story_pizza.py`, `render`, `story_baunilha.py`, `cairo`, `sombra_chao`, `story_embrulho.py`, `render`, `story_leite.py`, `story_doces.py`, `story_geleia.py`, `story_manteiga.py`, `anim.py`, `Pose`, `story_azeite.py`, `story_panqueca.py`, `story_enfeite.py`, `story_botao.py`, `texto_pop`, `story_arvore.py`, `math`, `story_canela.py`, `story_iogurte.py`, `story_cha.py`, `esfera`, `story_nuggets.py`, `story_nutella.py`, `story_garrafa.py`, `story_gengibre.py`, `story_globo.py`, `story_massa.py`, `story_pasta_dente.py`, `story_refri.py`, `story_bubbletea.py`, `story_elastico.py`, `text_center`, `story_chips.py`?**
+  _High betweenness centrality (0.031) - this node is a cross-community bridge._
 - **Should `Estratégia aprendida de canais que viralizaram (referências de 31/10/2026)` be split into smaller, more focused modules?**
   _Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected._
+- **Should `illusions.py` be split into smaller, more focused modules?**
+  _Cohesion score 0.08205128205128205 - nodes in this community are weakly interconnected._
