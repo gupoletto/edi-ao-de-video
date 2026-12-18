@@ -870,9 +870,9 @@
     "semantic_hash": ""
   },
   "shorts/historico.md": {
-    "mtime": 1797497912.205731,
-    "seen": 1797497918.9660897,
-    "ast_hash": "167d7d525212aba83bb35f6d4c0b294a",
+    "mtime": 1797583968.5397696,
+    "seen": 1797583975.8867464,
+    "ast_hash": "52fc2acc93b8279c930313ad51d521d1",
     "semantic_hash": ""
   },
   "shorts/pipeline/README.md": {
@@ -1719,6 +1719,30 @@
     "mtime": 1797497912.2097309,
     "seen": 1797497918.9661481,
     "ast_hash": "481cf4448f2b142c7bf047209d6f380d",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/story_caneta.py": {
+    "mtime": 1797583871.289307,
+    "seen": 1797583975.8865783,
+    "ast_hash": "9790cc65eff18559cd904af43ee01509",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/story_pretzel.py": {
+    "mtime": 1797583871.2899303,
+    "seen": 1797583975.886667,
+    "ast_hash": "7a0698b3dc6134d48ea5bc433e73c6a7",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/story_urso.py": {
+    "mtime": 1797583871.2897215,
+    "seen": 1797583975.886682,
+    "ast_hash": "71c74a57e035104296eca9370349df60",
+    "semantic_hash": ""
+  },
+  "shorts/tendencias/2026-12-18.md": {
+    "mtime": 1797583968.5416603,
+    "seen": 1797583975.886816,
+    "ast_hash": "579ef189be6d427b9541aba7c913fcc7",
     "semantic_hash": ""
   },
   "shorts/cartoon/package-lock.json": {
