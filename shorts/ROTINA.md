@@ -1,3 +1,25 @@
+# A PARTIR DE 19/12/2026: 3D STORYTELLING (decisão do usuário em 18/12; vale acima de tudo o que vem abaixo)
+
+O 2D "como é feito" parou de distribuir (mediana 180; o tênis teve 1 view). O usuário pediu: animação 3D, história de
+como as coisas funcionam, copiando do nosso jeito o que está bombando, meta de **mais de 1.000 views por vídeo**.
+
+1. **Mix diário:** 2 vídeos 3D (`pipeline/tres.py` + cena em `pipeline/cenas3d/`) + 1 ranking ou quiz. Fila e ângulos
+   em `TOPICOS.md` (agenda 19–25/12). Antes de escolher, meça a fila com `pesquisa.py` e prefira o que passa de 100 mil.
+2. **Referência do formato:** `pipeline/episodes/tres_porta.py` + `cenas3d/porta.js` (porta do avião). Estrutura:
+   - gancho em pergunta ("What happens if…" / "How do they…") com plano aberto cinematográfico que fecha no detalhe;
+   - 4 atos curtos, um fato por ato, câmera se movendo sempre;
+   - 1 número grande em contador 2D (toneladas, km/h);
+   - 1 corte/diagrama 2D quando o mecanismo está escondido;
+   - final com virada ("só no chão ela abre") + pergunta do Quark.
+3. **Enquadramento:**
+   - o objeto principal fica entre o cabeçalho e as legendas (y de 600 a 1.100);
+   - degradê escuro no topo (`topo_escuro`) para o cabeçalho ler sobre céu claro;
+   - cartões 2D acima do objeto (y de 420 a 700);
+   - confira os quadros com `teste3d.py` e a zona segura antes de publicar.
+4. **Título:** "What Happens If …? (3D)" ou "How Do They Build …? (3D)", com emoji. Duração de 20 a 28 s.
+5. **Tempo:** cada 3D renderiza em cerca de 2,5 min (SwiftShader). Para refazer só a parte 2D:
+   `TRES_PASTA=/tmp/tres_xxxx python3 episodes/<ep>.py <saída>`.
+
 # PADRÃO "CAPRICHADO" (pedido do usuário em 23/11/2026: qualidade das animações e gatilhos de atenção)
 
 Vale para todo vídeo a partir de 24/11. Referência completa: `pipeline/episodes/story_aco.py` (aço).

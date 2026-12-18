@@ -852,15 +852,15 @@
     "semantic_hash": ""
   },
   "shorts/ROTINA.md": {
-    "mtime": 1795942561.273954,
-    "seen": 1795942567.748498,
-    "ast_hash": "6a50564f407378584d1e0eeed2781d46",
+    "mtime": 1797606832.7931535,
+    "seen": 1797606838.8611906,
+    "ast_hash": "05b97a6f7b6199e267e65265382a2444",
     "semantic_hash": ""
   },
   "shorts/TOPICOS.md": {
-    "mtime": 1797151905.300734,
-    "seen": 1797151985.5656037,
-    "ast_hash": "a5ec58ba3efd47aab7014f6e36a4969f",
+    "mtime": 1797606832.7927945,
+    "seen": 1797606838.8611915,
+    "ast_hash": "eab2df68d63b4713c2e54bca2c293dca",
     "semantic_hash": ""
   },
   "shorts/gta6/permissoes.md": {
@@ -1740,9 +1740,21 @@
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-18.md": {
-    "mtime": 1797583968.5416603,
-    "seen": 1797583975.886816,
-    "ast_hash": "579ef189be6d427b9541aba7c913fcc7",
+    "mtime": 1797606832.7931535,
+    "seen": 1797606838.8612435,
+    "ast_hash": "66d235bf0c7c4ebd97590a377924ede9",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/porta.js": {
+    "mtime": 1797606415.4729836,
+    "seen": 1797606838.8609922,
+    "ast_hash": "0ea6e0ce422197f216f7031debe36796",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_porta.py": {
+    "mtime": 1797606722.5902333,
+    "seen": 1797606838.8611596,
+    "ast_hash": "7588a9120ab109418429cab60683aff7",
     "semantic_hash": ""
   },
   "shorts/cartoon/package-lock.json": {

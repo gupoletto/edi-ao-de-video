@@ -1,8 +1,34 @@
 # Top 10 tópicos em alta + agenda da semana
 
 > Arquivo vivo: a rotina diária o atualiza (ranking completo todo domingo; troca no meio da semana se um tópico despencar).
-> Última atualização: **13/12/2026** (agenda 14–20/12, abaixo). Anterior: **06/12/2026** (agenda 07–13/12). Anterior: **22/11/2026** (agenda storytelling 23–29/11). Anterior: **15/11/2026** (ranking remedido e agenda 16–22/11). Anterior: **08/11/2026**: ranking remedido e agenda de 09–15/11 (fim do teste de 2/dia; comparação em
+> Última atualização: **18/12/2026** (virada para 3D, agenda 19–25/12, abaixo). Anterior: **13/12/2026** (agenda 14–20/12). Anterior: **06/12/2026** (agenda 07–13/12). Anterior: **22/11/2026** (agenda storytelling 23–29/11). Anterior: **15/11/2026** (ranking remedido e agenda 16–22/11). Anterior: **08/11/2026**: ranking remedido e agenda de 09–15/11 (fim do teste de 2/dia; comparação em
 > `tendencias/2026-11-08.md`). Nicho estreitado em 31/10.
+
+## Agenda 19–25/12/2026: VOLTA DO 3D (pedido do usuário em 18/12)
+
+O usuário pediu vídeos que passem de **1.000 views**: animação 3D contando uma história de como as coisas funcionam,
+copiando o que está bombando, do nosso jeito. Os dados do canal confirmam (`tendencias/2026-12-18.md`): 2D
+"como é feito" teve mediana de 180 (82 vídeos); quiz 1.047, ranking 1.032, **3D "what happens if" 877 (máx. 1.405)**.
+
+**Todo dia: 2 vídeos 3D + 1 ranking ou quiz** (os dois formatos com mediana acima de 1.000). Nada de 2D "como é feito".
+
+Fila 3D medida em 18/12 (mediana de views, 30 dias). Megaobras de engenharia em 3D estão no topo:
+
+| # | Tópico 3D | Mediana | Ângulo (gancho que contraria o óbvio) |
+|---:|---|---:|---|
+| 1 | how bridges are built underwater | 729k | "they pump the river out": ensecadeira (cofferdam) / caixão pneumático |
+| 2 | how underwater tunnels are built | 149k | túnel imerso: blocos de concreto boiam até o lugar e afundam |
+| 3 | how an aircraft carrier launches planes | 69k | catapulta: 0 a ~250 km/h em ~2 s; cabo de parada no pouso |
+| 4 | how a dam works | 55k | a parede é mais grossa embaixo; turbinas no pé da represa |
+| 5 | how does an anchor hold a ship | 41k | quem segura é o peso da corrente no fundo, não a âncora |
+| 6 | what happens if your car falls into water | 40k | janela antes de afundar; porta só abre quando a pressão iguala |
+| 7 | how tunnel boring machines work | 36k | a máquina coloca o próprio túnel atrás de si |
+| 8 | what happens if you fall into quicksand | 27k | você não afunda inteiro: boia na altura da cintura |
+| 9 | how a plane toilet works | 23k | vácuo: a diferença de pressão suga tudo a ~200 km/h |
+
+Feito: what happens if you open a plane door mid-flight (piloto 3D, agendado para 19/12 15:00Z).
+Vídeo 3 do dia (ranking/quiz): reaproveitar os temas que passaram de 1.000 (países, planetas, tamanhos, ilusões, física)
+com subtema novo.
 
 ## Agenda 14–20/12/2026 (definida no domingo 13/12)
 
