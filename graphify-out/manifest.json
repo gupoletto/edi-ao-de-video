@@ -858,9 +858,9 @@
     "semantic_hash": ""
   },
   "shorts/TOPICOS.md": {
-    "mtime": 1797606832.7927945,
-    "seen": 1797606838.8611915,
-    "ast_hash": "eab2df68d63b4713c2e54bca2c293dca",
+    "mtime": 1797670584.8854527,
+    "seen": 1797670592.783166,
+    "ast_hash": "a6ecfc6bd2d9b4ee8b4edac2da74e94f",
     "semantic_hash": ""
   },
   "shorts/gta6/permissoes.md": {
@@ -870,9 +870,9 @@
     "semantic_hash": ""
   },
   "shorts/historico.md": {
-    "mtime": 1797583968.5397696,
-    "seen": 1797583975.8867464,
-    "ast_hash": "52fc2acc93b8279c930313ad51d521d1",
+    "mtime": 1797670584.8626032,
+    "seen": 1797670592.783169,
+    "ast_hash": "363d0df0885697047b12bf69ca5e9787",
     "semantic_hash": ""
   },
   "shorts/pipeline/README.md": {
@@ -1755,6 +1755,30 @@
     "mtime": 1797606722.5902333,
     "seen": 1797606838.8611596,
     "ast_hash": "7588a9120ab109418429cab60683aff7",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/ponte.js": {
+    "mtime": 1797670350.3236492,
+    "seen": 1797670592.782923,
+    "ast_hash": "975ea75b4d5723ba87f5161241f902ef",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/rank_buracos.py": {
+    "mtime": 1797670540.4186096,
+    "seen": 1797670592.7829676,
+    "ast_hash": "c7cd8c81fed833f715d2b029292fe32f",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_ponte.py": {
+    "mtime": 1797670350.3239863,
+    "seen": 1797670592.7831287,
+    "ast_hash": "ff3ddea26dd201bcaaee8cf954592fb1",
+    "semantic_hash": ""
+  },
+  "shorts/tendencias/2026-12-19.md": {
+    "mtime": 1797670584.8707721,
+    "seen": 1797670592.7832272,
+    "ast_hash": "d6630aa52b21f22f718c0b71289369de",
     "semantic_hash": ""
   },
   "shorts/cartoon/package-lock.json": {

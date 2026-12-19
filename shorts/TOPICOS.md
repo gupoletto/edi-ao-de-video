@@ -26,7 +26,7 @@ Fila 3D medida em 18/12 (mediana de views, 30 dias). Megaobras de engenharia em 
 | 8 | what happens if you fall into quicksand | 27k | você não afunda inteiro: boia na altura da cintura |
 | 9 | how a plane toilet works | 23k | vácuo: a diferença de pressão suga tudo a ~200 km/h |
 
-Feito: what happens if you open a plane door mid-flight (piloto 3D, agendado para 19/12 15:00Z).
+Feitos: plane door (piloto, 19/12 15:00Z) · #1 bridges underwater (19/12 19:00Z) · ranking dos buracos mais fundos (19/12 00:00Z).
 Vídeo 3 do dia (ranking/quiz): reaproveitar os temas que passaram de 1.000 (países, planetas, tamanhos, ilusões, física)
 com subtema novo.
 
