@@ -1,3 +1,17 @@
+# FORMATO CARTOON (pedido do usuário em 20/12/2026: "historinha" com personagens fofos de rosto claro)
+
+Personagens 2D chapados num mundo 3D com traço de tinta: `shorts/cartoon/` (Remotion + three.js, base MIT
+claude-animated-shorts). Piloto: `src/videos/wobbly/` + `pipeline/episodes/toon_wobbly.py` (a ponte que balançava).
+
+1. **Roteiro:** paradoxo na 1ª frase, ano/lugar/números, 3 a 6 batidas, "You see," + analogia, final irônico. 40 a 50 s.
+2. **Tempos:** `python3 episodes/toon_<ep>.py --tempos` gera o `timing.json` que o `story.ts` lê (uma cena por Seg).
+3. **Teste:** quadros com `node scripts/stills.mjs <Comp> <prefixo> <f1,f2,...> 0.5` (CHROME = headless shell).
+4. **Render:** `CONC=1 node scripts/render.mjs <Comp> <saida.mp4>`, ~1,5 s por quadro (~30 min para 43 s).
+   Depois extraia os JPEGs e rode `TOON_PASTA=<pasta> python3 episodes/toon_<ep>.py <saida>` (voz, legendas,
+   música e Quark).
+5. No máximo 1 por dia, no lugar de um dos vídeos do dia. Cada história nova pede cenário e animações próprios: reuse
+   o mundo da ponte (rio, cidade, parque) sempre que a história couber nele.
+
 # A PARTIR DE 19/12/2026: 3D STORYTELLING (decisão do usuário em 18/12; vale acima de tudo o que vem abaixo)
 
 O 2D "como é feito" parou de distribuir (mediana 180; o tênis teve 1 view). O usuário pediu: animação 3D, história de
