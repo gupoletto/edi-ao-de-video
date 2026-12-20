@@ -1,8 +1,31 @@
 # Top 10 tópicos em alta + agenda da semana
 
 > Arquivo vivo: a rotina diária o atualiza (ranking completo todo domingo; troca no meio da semana se um tópico despencar).
-> Última atualização: **18/12/2026** (virada para 3D, agenda 19–25/12, abaixo). Anterior: **13/12/2026** (agenda 14–20/12). Anterior: **06/12/2026** (agenda 07–13/12). Anterior: **22/11/2026** (agenda storytelling 23–29/11). Anterior: **15/11/2026** (ranking remedido e agenda 16–22/11). Anterior: **08/11/2026**: ranking remedido e agenda de 09–15/11 (fim do teste de 2/dia; comparação em
+> Última atualização: **20/12/2026** (revisão semanal; agenda 21–27/12, abaixo). Anterior: **18/12/2026** (virada para 3D, agenda 19–25/12). Anterior: **13/12/2026** (agenda 14–20/12). Anterior: **06/12/2026** (agenda 07–13/12). Anterior: **22/11/2026** (agenda storytelling 23–29/11). Anterior: **15/11/2026** (ranking remedido e agenda 16–22/11). Anterior: **08/11/2026**: ranking remedido e agenda de 09–15/11 (fim do teste de 2/dia; comparação em
 > `tendencias/2026-11-08.md`). Nicho estreitado em 31/10.
+
+## Agenda 21–27/12/2026 (definida no domingo 20/12)
+
+Primeiros dados do 3D: a ponte no rio (3D) fez **556 views em ~14 h**, a melhor da semana; a porta do avião, 186 em
+~18 h; o ranking dos buracos, 22 em ~9 h. **Megaobra em 3D** é a aposta principal. Mix mantido: 2 3D + 1 ranking/quiz
+por dia (rever no domingo 27/12 com 1 semana de dados; se o ranking seguir fraco, trocar por um 3º 3D).
+
+Fila 3D medida em 19–20/12 (mediana, 30 dias). Gancho sempre "pra fazer X, primeiro eles fazem Y (inesperado)":
+
+| # | Tópico 3D | Mediana | Ângulo |
+|---:|---|---:|---|
+| 1 | how roads are built | 509k | camadas: o asfalto é só a casca, por baixo há ~1 m de pedra compactada |
+| 2 | how railways are built | 93k | a brita existe para a água escorrer; a máquina troca dormentes andando |
+| 3 | how an aircraft carrier launches planes | 83k | catapulta: 0 a ~250 km/h em ~2 s; cabo de parada no pouso |
+| 4 | how airports are built | 80k | pista com até ~1 m de concreto, mais grossa que estrada |
+| 5 | how ships are built | 48k | o navio é montado em blocos gigantes, como LEGO, e depois soldado |
+| 6 | how islands are built | 43k | draga cospe areia do fundo do mar ("rainbowing") |
+| 7 | how does an anchor hold a ship | 41k | quem segura é o peso da corrente deitada no fundo |
+| 8 | what happens if your car falls into water | 40k | sair pela janela antes de afundar; a porta só abre quando a pressão iguala |
+| 9 | how tunnel boring machines work | 36k | a máquina coloca os anéis do túnel atrás de si |
+
+Feitos 19–20/12: porta do avião, ponte no rio, túnel submerso, represa (3D); buracos mais fundos e pontes mais longas
+(rankings). Ranking/quiz da semana: temas de escala de engenharia (navios, máquinas, aeroportos) ou quiz "qual é maior".
 
 ## Agenda 19–25/12/2026: VOLTA DO 3D (pedido do usuário em 18/12)
 

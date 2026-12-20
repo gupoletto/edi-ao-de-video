@@ -858,9 +858,9 @@
     "semantic_hash": ""
   },
   "shorts/TOPICOS.md": {
-    "mtime": 1797670584.8854527,
-    "seen": 1797670592.783166,
-    "ast_hash": "a6ecfc6bd2d9b4ee8b4edac2da74e94f",
+    "mtime": 1797757977.0487492,
+    "seen": 1797757985.2839618,
+    "ast_hash": "e588ed78e1e24c2dc24141c4e9e67549",
     "semantic_hash": ""
   },
   "shorts/gta6/permissoes.md": {
@@ -870,9 +870,9 @@
     "semantic_hash": ""
   },
   "shorts/historico.md": {
-    "mtime": 1797670584.8626032,
-    "seen": 1797670592.783169,
-    "ast_hash": "363d0df0885697047b12bf69ca5e9787",
+    "mtime": 1797757977.050313,
+    "seen": 1797757985.2839656,
+    "ast_hash": "10909b64ab155c28f839779786ed1f87",
     "semantic_hash": ""
   },
   "shorts/pipeline/README.md": {
@@ -1779,6 +1779,42 @@
     "mtime": 1797670584.8707721,
     "seen": 1797670592.7832272,
     "ast_hash": "d6630aa52b21f22f718c0b71289369de",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/represa.js": {
+    "mtime": 1797757664.0550516,
+    "seen": 1797757985.2837036,
+    "ast_hash": "56d7d5cf54aee7de73d69f8fa9cd86f5",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/tunel.js": {
+    "mtime": 1797756741.7181394,
+    "seen": 1797757985.2837098,
+    "ast_hash": "784d9735af09d62570552b52663df72d",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/rank_pontes.py": {
+    "mtime": 1797757900.8428617,
+    "seen": 1797757985.2837527,
+    "ast_hash": "f3188594eac65b6c1c54b2887c42c9b0",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_represa.py": {
+    "mtime": 1797757647.6391037,
+    "seen": 1797757985.2839224,
+    "ast_hash": "ed24da5d03ce4eae6dab7848af48fa9b",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_tunel.py": {
+    "mtime": 1797757344.561943,
+    "seen": 1797757985.2839284,
+    "ast_hash": "062e7446ae5973020f95c58b96add0ce",
+    "semantic_hash": ""
+  },
+  "shorts/tendencias/2026-12-20.md": {
+    "mtime": 1797757977.0549476,
+    "seen": 1797757985.2840328,
+    "ast_hash": "50ef23b60d686804db3e08e73db8799e",
     "semantic_hash": ""
   },
   "shorts/cartoon/package-lock.json": {
