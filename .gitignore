@@ -24,3 +24,5 @@ graphify-out/.graphify_labels.pending.json
 # render temporário do formato cartoon (logs e lista de partes)
 shorts/lote-cartoon/*.log
 shorts/lote-cartoon/lista.txt
+shorts/lote-cartoon/**/*.log
+shorts/lote-cartoon/**/lista.txt
