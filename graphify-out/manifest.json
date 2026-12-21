@@ -858,9 +858,9 @@
     "semantic_hash": ""
   },
   "shorts/TOPICOS.md": {
-    "mtime": 1797826343.3060074,
-    "seen": 1797826348.8854423,
-    "ast_hash": "7371d0481d85d3625976ae3d786255de",
+    "mtime": 1797844119.2730665,
+    "seen": 1797844129.2781591,
+    "ast_hash": "c8642cd1a5c0065a06532457a9c1f3eb",
     "semantic_hash": ""
   },
   "shorts/gta6/permissoes.md": {
@@ -870,9 +870,9 @@
     "semantic_hash": ""
   },
   "shorts/historico.md": {
-    "mtime": 1797826343.3000891,
-    "seen": 1797826348.885445,
-    "ast_hash": "af10d161fa3ee6ea2df4326bbd84be82",
+    "mtime": 1797844119.2683487,
+    "seen": 1797844129.278166,
+    "ast_hash": "2a46f44b6df9d118ef92aad630743ac3",
     "semantic_hash": ""
   },
   "shorts/pipeline/README.md": {
@@ -1932,9 +1932,9 @@
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-21.md": {
-    "mtime": 1797823976.4960046,
-    "seen": 1797823986.593348,
-    "ast_hash": "a1b469664007c49ca4fffd89a24f0122",
+    "mtime": 1797843898.5723357,
+    "seen": 1797844129.2782965,
+    "ast_hash": "897e472a74c5fd065ab06ad6ad2ede4f",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/onibus/Onibus.tsx": {
@@ -2025,6 +2025,42 @@
     "mtime": 1797824026.807858,
     "seen": 1797826348.885391,
     "ast_hash": "e90acb46c24f304e903207b4034a71cc",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/embreagem.js": {
+    "mtime": 1797843138.0940816,
+    "seen": 1797844129.277499,
+    "ast_hash": "e6487483a4a4a8effdd2e0d19df4ea9d",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/estrada.js": {
+    "mtime": 1797843376.6853893,
+    "seen": 1797844129.2775035,
+    "ast_hash": "6a478a189a4686d208b9e011ceac6139",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/portaavioes.js": {
+    "mtime": 1797843585.213256,
+    "seen": 1797844129.2775254,
+    "ast_hash": "9b5d3d48cdde3238f6777b462c8c976d",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_embreagem.py": {
+    "mtime": 1797843138.0944016,
+    "seen": 1797844129.2779984,
+    "ast_hash": "8e01392444d028147f7dd3f0c1e31655",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_estrada.py": {
+    "mtime": 1797843388.9209874,
+    "seen": 1797844129.2780108,
+    "ast_hash": "b03f8ae21d884053059aef76e2aa49da",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_portaavioes.py": {
+    "mtime": 1797843871.8536353,
+    "seen": 1797844129.2780757,
+    "ast_hash": "a8ce4127033afc6e4d64837f98733c8f",
     "semantic_hash": ""
   },
   "shorts/cartoon/package-lock.json": {
