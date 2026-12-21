@@ -33,7 +33,7 @@ Famílias em alta nos Shorts (mediana 30 dias): "what happens if animation" 3,7 
 |---|---|---|---|
 | seg 21/12 | 3D freios | cartoon Wobbly Bridge (feito) | 3D câmbio |
 | ter 22/12 | 3D embreagem | 3D estradas | 3D porta-aviões |
-| qua 23/12 | 3D navio boia | cartoon "o ônibus que pulou a Tower Bridge" (1952) | 3D carro na água |
+| qua 23/12 | 3D navio boia | ✅ cartoon ônibus Tower Bridge (agendado 20:00Z, nAlBUVkzBn0) | 3D carro na água |
 | qui 24/12 | 3D ferrovia | 3D trem: como freia | 3D airbag |
 | sex 25/12 | 3D cofre/fechadura | cartoon "The Great Stink" (Londres, 1858) | 3D motor de moto (partida a pedal) |
 | sáb 26/12 | 3D what if (a definir pela pesquisa do dia) | cartoon (história nova no mundo da cidade) | 3D mecanismo |

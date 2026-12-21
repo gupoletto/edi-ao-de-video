@@ -858,9 +858,9 @@
     "semantic_hash": ""
   },
   "shorts/TOPICOS.md": {
-    "mtime": 1797823495.1062047,
-    "seen": 1797823986.5932896,
-    "ast_hash": "50b842e15d84b178b232b391141afc1f",
+    "mtime": 1797826343.3060074,
+    "seen": 1797826348.8854423,
+    "ast_hash": "7371d0481d85d3625976ae3d786255de",
     "semantic_hash": ""
   },
   "shorts/gta6/permissoes.md": {
@@ -870,9 +870,9 @@
     "semantic_hash": ""
   },
   "shorts/historico.md": {
-    "mtime": 1797823976.4920046,
-    "seen": 1797823986.5932927,
-    "ast_hash": "6c999af851d73ee85cfa44b846b88c04",
+    "mtime": 1797826343.3000891,
+    "seen": 1797826348.885445,
+    "ast_hash": "af10d161fa3ee6ea2df4326bbd84be82",
     "semantic_hash": ""
   },
   "shorts/pipeline/README.md": {
@@ -1056,9 +1056,9 @@
     "semantic_hash": ""
   },
   "shorts/cartoon/src/Root.tsx": {
-    "mtime": 1797787790.6395988,
-    "seen": 1797823986.593017,
-    "ast_hash": "0540ad351dc46952bfc066024593cc46",
+    "mtime": 1797824222.214196,
+    "seen": 1797826348.8851452,
+    "ast_hash": "e7bcdbeea25f98a1d7cae12f96df0c10",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/index.ts": {
@@ -1935,6 +1935,96 @@
     "mtime": 1797823976.4960046,
     "seen": 1797823986.593348,
     "ast_hash": "a1b469664007c49ca4fffd89a24f0122",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/onibus/Onibus.tsx": {
+    "mtime": 1797824222.2033503,
+    "seen": 1797826348.88517,
+    "ast_hash": "75a6c38923566f88d3b3b8933f0dc374",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/onibus/build.ts": {
+    "mtime": 1797824026.8125424,
+    "seen": 1797826348.8851717,
+    "ast_hash": "e4bc17560c71fa50229e87313767b93d",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/onibus/cardshade.ts": {
+    "mtime": 1797824026.8126683,
+    "seen": 1797826348.885173,
+    "ast_hash": "67f34907558dea57540d3aae712cbc7c",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/onibus/cast.ts": {
+    "mtime": 1797824422.8464346,
+    "seen": 1797826348.885174,
+    "ast_hash": "1978e2641d8ea33a4650f3022f4be22d",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/onibus/grade.ts": {
+    "mtime": 1797824026.8126986,
+    "seen": 1797826348.885175,
+    "ast_hash": "02e3f7e9c7fd49e2fdce0b1ad2d13799",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/onibus/ink.ts": {
+    "mtime": 1797824026.8127155,
+    "seen": 1797826348.8851762,
+    "ast_hash": "4094eb732370b118e21406a8ba281bb2",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/onibus/lensblur.ts": {
+    "mtime": 1797824026.8127325,
+    "seen": 1797826348.8851774,
+    "ast_hash": "cd2910be8cb78070355ac907183ae4b0",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/onibus/lights.ts": {
+    "mtime": 1797824026.8127441,
+    "seen": 1797826348.8851783,
+    "ast_hash": "9b63c4ebe4a39b434fb0c2026b5964d4",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/onibus/paint.ts": {
+    "mtime": 1797824026.812758,
+    "seen": 1797826348.885179,
+    "ast_hash": "b497b5128fae1d3afd113fb24cd66112",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/onibus/shade.ts": {
+    "mtime": 1797824026.8128846,
+    "seen": 1797826348.88518,
+    "ast_hash": "84dfa610f5010eea30f85419b124a978",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/onibus/story.ts": {
+    "mtime": 1797824422.8468282,
+    "seen": 1797826348.885181,
+    "ast_hash": "23e137d78997491ac0d665d13e1b36cb",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/onibus/timing.json": {
+    "mtime": 1797824036.8336074,
+    "seen": 1797826348.8851817,
+    "ast_hash": "c1363fbf4f7b44f843fbdedfcdd8faa1",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/onibus/toon.ts": {
+    "mtime": 1797824026.8129213,
+    "seen": 1797826348.8851824,
+    "ast_hash": "9a0894343c126de5c8632ada03180ace",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/onibus/world.ts": {
+    "mtime": 1797824345.101668,
+    "seen": 1797826348.8851833,
+    "ast_hash": "74ad8ee8831713219072b6fd3f61dfa8",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/toon_onibus.py": {
+    "mtime": 1797824026.807858,
+    "seen": 1797826348.885391,
+    "ast_hash": "e90acb46c24f304e903207b4034a71cc",
     "semantic_hash": ""
   },
   "shorts/cartoon/package-lock.json": {
