@@ -852,15 +852,15 @@
     "semantic_hash": ""
   },
   "shorts/ROTINA.md": {
-    "mtime": 1797606832.7931535,
-    "seen": 1797606838.8611906,
-    "ast_hash": "05b97a6f7b6199e267e65265382a2444",
+    "mtime": 1797823495.106792,
+    "seen": 1797823986.5932887,
+    "ast_hash": "a5f334e2ba07af72ced82c6c664c0a36",
     "semantic_hash": ""
   },
   "shorts/TOPICOS.md": {
-    "mtime": 1797757977.0487492,
-    "seen": 1797757985.2839618,
-    "ast_hash": "e588ed78e1e24c2dc24141c4e9e67549",
+    "mtime": 1797823495.1062047,
+    "seen": 1797823986.5932896,
+    "ast_hash": "50b842e15d84b178b232b391141afc1f",
     "semantic_hash": ""
   },
   "shorts/gta6/permissoes.md": {
@@ -870,9 +870,9 @@
     "semantic_hash": ""
   },
   "shorts/historico.md": {
-    "mtime": 1797757977.050313,
-    "seen": 1797757985.2839656,
-    "ast_hash": "10909b64ab155c28f839779786ed1f87",
+    "mtime": 1797823976.4920046,
+    "seen": 1797823986.5932927,
+    "ast_hash": "6c999af851d73ee85cfa44b846b88c04",
     "semantic_hash": ""
   },
   "shorts/pipeline/README.md": {
@@ -1056,9 +1056,9 @@
     "semantic_hash": ""
   },
   "shorts/cartoon/src/Root.tsx": {
-    "mtime": 1795596493.6902146,
-    "seen": 1795596938.7404668,
-    "ast_hash": "ee303b802781e49f9f9f7ac6f445929e",
+    "mtime": 1797787790.6395988,
+    "seen": 1797823986.593017,
+    "ast_hash": "0540ad351dc46952bfc066024593cc46",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/index.ts": {
@@ -1817,9 +1817,129 @@
     "ast_hash": "50ef23b60d686804db3e08e73db8799e",
     "semantic_hash": ""
   },
+  "shorts/cartoon/src/videos/wobbly/Wobbly.tsx": {
+    "mtime": 1797789859.8363838,
+    "seen": 1797823986.593043,
+    "ast_hash": "37c181526bfa9fcabaa6ff19b2b5fb55",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/wobbly/build.ts": {
+    "mtime": 1797787608.4273567,
+    "seen": 1797823986.5930443,
+    "ast_hash": "e4bc17560c71fa50229e87313767b93d",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/wobbly/cardshade.ts": {
+    "mtime": 1797787608.4274766,
+    "seen": 1797823986.5930452,
+    "ast_hash": "67f34907558dea57540d3aae712cbc7c",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/wobbly/cast.ts": {
+    "mtime": 1797787822.7876863,
+    "seen": 1797823986.5930464,
+    "ast_hash": "4a9594898878f7e5c111f790e31f9249",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/wobbly/grade.ts": {
+    "mtime": 1797787608.4276612,
+    "seen": 1797823986.5930476,
+    "ast_hash": "02e3f7e9c7fd49e2fdce0b1ad2d13799",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/wobbly/ink.ts": {
+    "mtime": 1797787608.427764,
+    "seen": 1797823986.5930486,
+    "ast_hash": "4094eb732370b118e21406a8ba281bb2",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/wobbly/lensblur.ts": {
+    "mtime": 1797787608.4278486,
+    "seen": 1797823986.5930498,
+    "ast_hash": "cd2910be8cb78070355ac907183ae4b0",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/wobbly/lights.ts": {
+    "mtime": 1797787608.4279718,
+    "seen": 1797823986.5930505,
+    "ast_hash": "9b63c4ebe4a39b434fb0c2026b5964d4",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/wobbly/paint.ts": {
+    "mtime": 1797787608.4279926,
+    "seen": 1797823986.5930517,
+    "ast_hash": "b497b5128fae1d3afd113fb24cd66112",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/wobbly/shade.ts": {
+    "mtime": 1797787608.4280822,
+    "seen": 1797823986.593053,
+    "ast_hash": "84dfa610f5010eea30f85419b124a978",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/wobbly/story.ts": {
+    "mtime": 1797787711.9756007,
+    "seen": 1797823986.5930543,
+    "ast_hash": "70e676c1b93eebe10dd30967c945b678",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/wobbly/timing.json": {
+    "mtime": 1797787631.0206969,
+    "seen": 1797823986.5930555,
+    "ast_hash": "ec2796b52f93ae5dbfdbb4e03f84d7fa",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/wobbly/toon.ts": {
+    "mtime": 1797787608.4281507,
+    "seen": 1797823986.5930567,
+    "ast_hash": "9a0894343c126de5c8632ada03180ace",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/wobbly/world.ts": {
+    "mtime": 1797787948.9846323,
+    "seen": 1797823986.5930574,
+    "ast_hash": "d8072c904b1a2e8090e9489f2ae2cc33",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/cambio.js": {
+    "mtime": 1797823793.551882,
+    "seen": 1797823986.5930712,
+    "ast_hash": "d74d49e2317885925364c73fa7cbb7a0",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/freio.js": {
+    "mtime": 1797823553.9611535,
+    "seen": 1797823986.5930762,
+    "ast_hash": "81b62129ebe2fab3963cc0bcc8d4f530",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/toon_wobbly.py": {
+    "mtime": 1797787604.9915967,
+    "seen": 1797823986.5932395,
+    "ast_hash": "d4587f82101f06b7004b520e53ee47df",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_cambio.py": {
+    "mtime": 1797823821.1803882,
+    "seen": 1797823986.5932443,
+    "ast_hash": "8cb5ee877e8a75152738e15ded0ef9b3",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_freio.py": {
+    "mtime": 1797823625.5839765,
+    "seen": 1797823986.5932496,
+    "ast_hash": "4389e9470b37dbab4037567912b466bf",
+    "semantic_hash": ""
+  },
+  "shorts/tendencias/2026-12-21.md": {
+    "mtime": 1797823976.4960046,
+    "seen": 1797823986.593348,
+    "ast_hash": "a1b469664007c49ca4fffd89a24f0122",
+    "semantic_hash": ""
+  },
   "shorts/cartoon/package-lock.json": {
-    "mtime": 1795596493.689729,
-    "seen": 1795596938.740633,
+    "mtime": 1797782710.400871,
+    "seen": 1797823986.593349,
     "ast_hash": "4eedce5f532147e21f43d2d7046a3c68",
     "semantic_hash": ""
   }

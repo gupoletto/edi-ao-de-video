@@ -1,8 +1,46 @@
 # Top 10 tópicos em alta + agenda da semana
 
 > Arquivo vivo: a rotina diária o atualiza (ranking completo todo domingo; troca no meio da semana se um tópico despencar).
-> Última atualização: **20/12/2026** (revisão semanal; agenda 21–27/12, abaixo). Anterior: **18/12/2026** (virada para 3D, agenda 19–25/12). Anterior: **13/12/2026** (agenda 14–20/12). Anterior: **06/12/2026** (agenda 07–13/12). Anterior: **22/11/2026** (agenda storytelling 23–29/11). Anterior: **15/11/2026** (ranking remedido e agenda 16–22/11). Anterior: **08/11/2026**: ranking remedido e agenda de 09–15/11 (fim do teste de 2/dia; comparação em
+> Última atualização: **21/12/2026** (top 10 + cronograma 3D/cartoon, abaixo). Anterior: **20/12/2026** (revisão semanal). Anterior: **18/12/2026** (virada para 3D, agenda 19–25/12). Anterior: **13/12/2026** (agenda 14–20/12). Anterior: **06/12/2026** (agenda 07–13/12). Anterior: **22/11/2026** (agenda storytelling 23–29/11). Anterior: **15/11/2026** (ranking remedido e agenda 16–22/11). Anterior: **08/11/2026**: ranking remedido e agenda de 09–15/11 (fim do teste de 2/dia; comparação em
 > `tendencias/2026-11-08.md`). Nicho estreitado em 31/10.
+
+## TOP 10 e CRONOGRAMA 21–27/12/2026 (refeito em 21/12, autonomia total dada pelo usuário)
+
+Dados do canal (21/12): 3D ponte no rio **600**, porta do avião **440**, túnel 74 e represa 22 (< 1 dia);
+rankings 0–38 e 2D "como é feito" 32–72. **Ranking sai**; o mix passa a ser **3D + cartoon**.
+Famílias em alta nos Shorts (mediana 30 dias): "what happens if animation" 3,7 mi · "how it works animation" 2,3 mi ·
+"history story animation" 1,8 mi · "how cars work animation" 810 mil · "engineering explained animation" 740 mil ·
+"what happens inside your body animation" 542 mil.
+
+**Top 10 tópicos (mediana de views da busca, 30 dias):**
+
+| # | Tópico | Mediana | Formato | Gancho |
+|---:|---|---:|---|---|
+| 1 | how car brakes work | 740k | 3D mecanismo | seu pé para 2 t com um truque de líquido (hidráulica multiplica a força) |
+| 2 | how a gearbox works | 723k | 3D mecanismo | o motor sozinho não arranca o carro: a 1ª marcha troca velocidade por força |
+| 3 | how roads are built | 509k | 3D megaobra | o asfalto é só a casca; embaixo, ~1 m de pedra |
+| 4 | how a clutch works | 278k | 3D mecanismo | dois discos que se agarram por atrito; pisar = separar |
+| 5 | how ships work / float | 164k | 3D | um navio de aço boia porque empurra água mais pesada que ele |
+| 6 | how an aircraft carrier launches planes | 96k | 3D | 0 a ~250 km/h em ~2 s; cabo de parada no pouso |
+| 7 | how railways are built / trains work | 93k | 3D megaobra | a brita existe para a água escorrer |
+| 8 | what happens if your car falls into water | 42k | 3D what if | saia pela janela; a porta só abre quando a pressão iguala |
+| 9 | history story animation (família 1,8 mi) | — | cartoon | histórias reais absurdas no mundo da ponte/cidade/rio |
+| 10 | what happens inside your body (família 542k) | — | cartoon/3D | depois, com cenário de corpo |
+
+**Cronograma (3 por dia; horários: dia útil 17/20/00Z, fim de semana 15/19/00Z):**
+
+| Dia | Vídeo 1 | Vídeo 2 (nobre) | Vídeo 3 |
+|---|---|---|---|
+| seg 21/12 | 3D freios | cartoon Wobbly Bridge (feito) | 3D câmbio |
+| ter 22/12 | 3D embreagem | 3D estradas | 3D porta-aviões |
+| qua 23/12 | 3D navio boia | cartoon "o ônibus que pulou a Tower Bridge" (1952) | 3D carro na água |
+| qui 24/12 | 3D ferrovia | 3D trem: como freia | 3D airbag |
+| sex 25/12 | 3D cofre/fechadura | cartoon "The Great Stink" (Londres, 1858) | 3D motor de moto (partida a pedal) |
+| sáb 26/12 | 3D what if (a definir pela pesquisa do dia) | cartoon (história nova no mundo da cidade) | 3D mecanismo |
+| dom 27/12 | revisão semanal + 3 vídeos do formato que liderar |
+
+Regras: o cartoon só entra se renderizar a tempo (~1 h de render + montagem); senão, um 3D no lugar. Remedir a fila
+na quarta e no domingo. Histórias cartoon sempre reais e conferidas, sem tragédias com mortes como piada.
 
 ## Agenda 21–27/12/2026 (definida no domingo 20/12)
 

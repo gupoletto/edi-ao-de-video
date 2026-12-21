@@ -1,3 +1,6 @@
+# AUTONOMIA (usuário, 21/12/2026): "pode ir fazendo, não precisa me perguntar mais, não precisa pedir permissão"
+Siga o cronograma de `TOPICOS.md` sem pedir aprovação (inclusive cartoon). Mix: **3D + cartoon; ranking e 2D saíram.**
+
 # FORMATO CARTOON (pedido do usuário em 20/12/2026: "historinha" com personagens fofos de rosto claro)
 
 Personagens 2D chapados num mundo 3D com traço de tinta: `shorts/cartoon/` (Remotion + three.js, base MIT
