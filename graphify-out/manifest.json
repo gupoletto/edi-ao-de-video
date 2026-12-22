@@ -858,9 +858,9 @@
     "semantic_hash": ""
   },
   "shorts/TOPICOS.md": {
-    "mtime": 1797844119.2730665,
-    "seen": 1797844129.2781591,
-    "ast_hash": "c8642cd1a5c0065a06532457a9c1f3eb",
+    "mtime": 1797929917.9340234,
+    "seen": 1797929926.7501261,
+    "ast_hash": "2f640d1d367f737610bca4d674d69452",
     "semantic_hash": ""
   },
   "shorts/gta6/permissoes.md": {
@@ -870,9 +870,9 @@
     "semantic_hash": ""
   },
   "shorts/historico.md": {
-    "mtime": 1797844119.2683487,
-    "seen": 1797844129.278166,
-    "ast_hash": "2a46f44b6df9d118ef92aad630743ac3",
+    "mtime": 1797929917.914705,
+    "seen": 1797929926.750131,
+    "ast_hash": "19d41a05900925460c8e784038215510",
     "semantic_hash": ""
   },
   "shorts/pipeline/README.md": {
@@ -2061,6 +2061,36 @@
     "mtime": 1797843871.8536353,
     "seen": 1797844129.2780757,
     "ast_hash": "a8ce4127033afc6e4d64837f98733c8f",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/carroagua.js": {
+    "mtime": 1797929688.7650282,
+    "seen": 1797929926.74981,
+    "ast_hash": "163af5efdaa77496d343a9df9161f1fc",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/navio.js": {
+    "mtime": 1797929479.4828944,
+    "seen": 1797929926.749827,
+    "ast_hash": "493275dfdfd0307d2840c65423ded1f3",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_carroagua.py": {
+    "mtime": 1797929688.7654138,
+    "seen": 1797929926.7500563,
+    "ast_hash": "e370479d8b71401aa82f68a258e22632",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_navio.py": {
+    "mtime": 1797929479.483146,
+    "seen": 1797929926.7500706,
+    "ast_hash": "c97e612c769013334d99f98f9da27fce",
+    "semantic_hash": ""
+  },
+  "shorts/tendencias/2026-12-22.md": {
+    "mtime": 1797929917.914705,
+    "seen": 1797929926.7502089,
+    "ast_hash": "dd60796f0ec7f689b9baa1b61b2fac25",
     "semantic_hash": ""
   },
   "shorts/cartoon/package-lock.json": {
