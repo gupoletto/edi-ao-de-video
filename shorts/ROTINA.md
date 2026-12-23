@@ -12,7 +12,10 @@ claude-animated-shorts). Piloto: `src/videos/wobbly/` + `pipeline/episodes/toon_
 4. **Render:** `CONC=1 node scripts/render.mjs <Comp> <saida.mp4>`, ~1,5 s por quadro (~30 min para 43 s).
    Depois extraia os JPEGs e rode `TOON_PASTA=<pasta> python3 episodes/toon_<ep>.py <saida>` (voz, legendas,
    música e Quark).
-5. No máximo 1 por dia, no lugar de um dos vídeos do dia. Cada história nova pede cenário e animações próprios: reuse
+5. Os modelos Kenney (`public/bridge/kenney/*.glb`) não estão no checkout: objetos de cena (barracas etc.) devem ser
+   procedurais em `world.ts` (ver `gelo/`). Renderize por partes (`render_partes`) e refaça só a parte com problema.
+   Gente perto demais da lente: filtre por distância à câmera no `cast.ts` (ver `gelo/cast.ts`).
+6. No máximo 1 por dia, no lugar de um dos vídeos do dia. Cada história nova pede cenário e animações próprios: reuse
    o mundo da ponte (rio, cidade, parque) sempre que a história couber nele.
 
 # A PARTIR DE 19/12/2026: 3D STORYTELLING (decisão do usuário em 18/12; vale acima de tudo o que vem abaixo)

@@ -34,7 +34,7 @@ Famílias em alta nos Shorts (mediana 30 dias): "what happens if animation" 3,7 
 | seg 21/12 | 3D freios | cartoon Wobbly Bridge (feito) | 3D câmbio |
 | ter 22/12 | ✅ 3D embreagem (17:00Z) | ✅ 3D estradas (20:00Z) | ✅ 3D porta-aviões (23/12 00:00Z) |
 | qua 23/12 | ✅ 3D navio boia (17:00Z) | ✅ cartoon ônibus Tower Bridge (agendado 20:00Z, nAlBUVkzBn0) | ✅ 3D carro na água (24/12 00:00Z) |
-| qui 24/12 | 3D ferrovia | 3D trem: como freia | 3D airbag |
+| qui 24/12 | ✅ 3D trilhos sobre pedras (17:00Z, 437 mil) | ✅ cartoon Feira de Gelo do Tâmisa 1814 (20:00Z) | ✅ 3D airbag (25/12 00:00Z) |
 | sex 25/12 | 3D cofre/fechadura | cartoon "The Great Stink" (Londres, 1858) | 3D motor de moto (partida a pedal) |
 | sáb 26/12 | 3D what if (a definir pela pesquisa do dia) | cartoon (história nova no mundo da cidade) | 3D mecanismo |
 | dom 27/12 | revisão semanal + 3 vídeos do formato que liderar |

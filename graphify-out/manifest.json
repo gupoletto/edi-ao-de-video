@@ -852,15 +852,15 @@
     "semantic_hash": ""
   },
   "shorts/ROTINA.md": {
-    "mtime": 1797823495.106792,
-    "seen": 1797823986.5932887,
-    "ast_hash": "a5f334e2ba07af72ced82c6c664c0a36",
+    "mtime": 1798019257.328107,
+    "seen": 1798019267.4972537,
+    "ast_hash": "99c6def0a7f113b97004de7270e2c6a6",
     "semantic_hash": ""
   },
   "shorts/TOPICOS.md": {
-    "mtime": 1797929917.9340234,
-    "seen": 1797929926.7501261,
-    "ast_hash": "2f640d1d367f737610bca4d674d69452",
+    "mtime": 1798016562.5647044,
+    "seen": 1798019267.4972544,
+    "ast_hash": "1f6ea91ab3027251e467663de89d76b6",
     "semantic_hash": ""
   },
   "shorts/gta6/permissoes.md": {
@@ -870,9 +870,9 @@
     "semantic_hash": ""
   },
   "shorts/historico.md": {
-    "mtime": 1797929917.914705,
-    "seen": 1797929926.750131,
-    "ast_hash": "19d41a05900925460c8e784038215510",
+    "mtime": 1798016562.5534415,
+    "seen": 1798019267.4972577,
+    "ast_hash": "a411b18e86b05f3a37934398a11df03e",
     "semantic_hash": ""
   },
   "shorts/pipeline/README.md": {
@@ -1056,9 +1056,9 @@
     "semantic_hash": ""
   },
   "shorts/cartoon/src/Root.tsx": {
-    "mtime": 1797824222.214196,
-    "seen": 1797826348.8851452,
-    "ast_hash": "e7bcdbeea25f98a1d7cae12f96df0c10",
+    "mtime": 1798016125.3365984,
+    "seen": 1798019267.496946,
+    "ast_hash": "923051158cb79458a99a5ec284b1418a",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/index.ts": {
@@ -2091,6 +2091,126 @@
     "mtime": 1797929917.914705,
     "seen": 1797929926.7502089,
     "ast_hash": "dd60796f0ec7f689b9baa1b61b2fac25",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/gelo/Gelo.tsx": {
+    "mtime": 1798015948.3599427,
+    "seen": 1798019267.4969656,
+    "ast_hash": "2d0416e9ce2b93f43915602b153dc985",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/gelo/build.ts": {
+    "mtime": 1798015948.3564289,
+    "seen": 1798019267.4969666,
+    "ast_hash": "e4bc17560c71fa50229e87313767b93d",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/gelo/cardshade.ts": {
+    "mtime": 1798015948.3564522,
+    "seen": 1798019267.4969678,
+    "ast_hash": "67f34907558dea57540d3aae712cbc7c",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/gelo/cast.ts": {
+    "mtime": 1798018328.3903599,
+    "seen": 1798019267.4969685,
+    "ast_hash": "4b68392d10040ebfe1c093b90d78f7cc",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/gelo/grade.ts": {
+    "mtime": 1798015948.3564646,
+    "seen": 1798019267.4969695,
+    "ast_hash": "02e3f7e9c7fd49e2fdce0b1ad2d13799",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/gelo/ink.ts": {
+    "mtime": 1798015948.3564878,
+    "seen": 1798019267.496971,
+    "ast_hash": "4094eb732370b118e21406a8ba281bb2",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/gelo/lensblur.ts": {
+    "mtime": 1798015948.356502,
+    "seen": 1798019267.4969723,
+    "ast_hash": "cd2910be8cb78070355ac907183ae4b0",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/gelo/lights.ts": {
+    "mtime": 1798015948.3565114,
+    "seen": 1798019267.4969733,
+    "ast_hash": "9b63c4ebe4a39b434fb0c2026b5964d4",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/gelo/paint.ts": {
+    "mtime": 1798015948.356522,
+    "seen": 1798019267.4969747,
+    "ast_hash": "b497b5128fae1d3afd113fb24cd66112",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/gelo/shade.ts": {
+    "mtime": 1798015948.3565419,
+    "seen": 1798019267.496976,
+    "ast_hash": "84dfa610f5010eea30f85419b124a978",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/gelo/story.ts": {
+    "mtime": 1798018288.5889258,
+    "seen": 1798019267.4969769,
+    "ast_hash": "a32b49429e2c9cbc1664060d062ad4e8",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/gelo/timing.json": {
+    "mtime": 1798015981.0479515,
+    "seen": 1798019267.4969776,
+    "ast_hash": "ca425dc3b1cb6e808bc3061a770bf86f",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/gelo/toon.ts": {
+    "mtime": 1798016054.5688214,
+    "seen": 1798019267.496979,
+    "ast_hash": "60fbafe7904ee32baa8c7362290cc042",
+    "semantic_hash": ""
+  },
+  "shorts/cartoon/src/videos/gelo/world.ts": {
+    "mtime": 1798016293.4759498,
+    "seen": 1798019267.4969802,
+    "ast_hash": "11c45abd7b9113db55d36b5c87848e7b",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/airbag.js": {
+    "mtime": 1798016418.7299006,
+    "seen": 1798019267.4970279,
+    "ast_hash": "c0da9c168e2cf9850119e13082ca6fc9",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/ferrovia.js": {
+    "mtime": 1798015882.7200024,
+    "seen": 1798019267.4970412,
+    "ast_hash": "6733ac70fd347bb851085e7f0217b382",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/toon_gelo.py": {
+    "mtime": 1798015962.5111969,
+    "seen": 1798019267.4971974,
+    "ast_hash": "0d5ce40f763555a9b692b75ca591fe94",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_airbag.py": {
+    "mtime": 1798016418.7301178,
+    "seen": 1798019267.4972014,
+    "ast_hash": "1982c4094307587b03a691c9e9cca82f",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_ferrovia.py": {
+    "mtime": 1798015882.7208152,
+    "seen": 1798019267.497213,
+    "ast_hash": "7d1641b4479d5131adb2e2bd9cf37c7d",
+    "semantic_hash": ""
+  },
+  "shorts/tendencias/2026-12-23.md": {
+    "mtime": 1798016562.5534415,
+    "seen": 1798019267.4973106,
+    "ast_hash": "0e10db86ecf71f3b3c981fbe16aed065",
     "semantic_hash": ""
   },
   "shorts/cartoon/package-lock.json": {
