@@ -35,7 +35,7 @@ Famílias em alta nos Shorts (mediana 30 dias): "what happens if animation" 3,7 
 | ter 22/12 | ✅ 3D embreagem (17:00Z) | ✅ 3D estradas (20:00Z) | ✅ 3D porta-aviões (23/12 00:00Z) |
 | qua 23/12 | ✅ 3D navio boia (17:00Z) | ✅ cartoon ônibus Tower Bridge (agendado 20:00Z, nAlBUVkzBn0) | ✅ 3D carro na água (24/12 00:00Z) |
 | qui 24/12 | ✅ 3D trilhos sobre pedras (17:00Z, 437 mil) | ✅ cartoon Feira de Gelo do Tâmisa 1814 (20:00Z) | ✅ 3D airbag (25/12 00:00Z) |
-| sex 25/12 | 3D cofre/fechadura | cartoon "The Great Stink" (Londres, 1858) | 3D motor de moto (partida a pedal) |
+| sex 25/12 | ✅ 3D motor 4 cilindros (17:00Z, 915 mil) | ✅ 3D luzes de Natal: o shunt (20:00Z, Natal) | ✅ 3D moto: contra-esterço (26/12 00:00Z, 287 mil) |
 | sáb 26/12 | 3D what if (a definir pela pesquisa do dia) | cartoon (história nova no mundo da cidade) | 3D mecanismo |
 | dom 27/12 | revisão semanal + 3 vídeos do formato que liderar |
 
