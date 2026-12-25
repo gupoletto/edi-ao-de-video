@@ -36,7 +36,7 @@ Famílias em alta nos Shorts (mediana 30 dias): "what happens if animation" 3,7 
 | qua 23/12 | ✅ 3D navio boia (17:00Z) | ✅ cartoon ônibus Tower Bridge (agendado 20:00Z, nAlBUVkzBn0) | ✅ 3D carro na água (24/12 00:00Z) |
 | qui 24/12 | ✅ 3D trilhos sobre pedras (17:00Z, 437 mil) | ✅ cartoon Feira de Gelo do Tâmisa 1814 (20:00Z) | ✅ 3D airbag (25/12 00:00Z) |
 | sex 25/12 | ✅ 3D motor 4 cilindros (17:00Z, 915 mil) | ✅ 3D luzes de Natal: o shunt (20:00Z, Natal) | ✅ 3D moto: contra-esterço (26/12 00:00Z, 287 mil) |
-| sáb 26/12 | 3D what if (a definir pela pesquisa do dia) | cartoon (história nova no mundo da cidade) | 3D mecanismo |
+| sáb 26/12 | ✅ 3D suspensão (15:00Z, 157 mil) | ✅ 3D como o avião voa (19:00Z, 954 mil) | ✅ 3D tatuzão/túneis (27/12 00:00Z, 76 mil) |
 | dom 27/12 | revisão semanal + 3 vídeos do formato que liderar |
 
 **22/12:** o cartoon Wobbly fez 379 views em 12 h (melhor início do canal) e os 3D de mecanismo em estúdio (freio 62, câmbio 92) começaram fracos. A partir de 24/12, tentar **1 cartoon por dia** no horário nobre (história real nova) e, nos 3D, preferir what if/megaobra com cenário.

@@ -1,2263 +1,2311 @@
 {
   ".claude/settings.json": {
-    "mtime": 1795596493.678481,
-    "seen": 1795596938.7404146,
+    "mtime": 1798188485.8364496,
+    "seen": 1798189708.7029119,
     "ast_hash": "0a0ef578e59e2bb38c69f1dcb49a0e1a",
     "semantic_hash": ""
   },
   "anuncios/zonas.py": {
-    "mtime": 1795596493.6793404,
-    "seen": 1795596938.7404242,
+    "mtime": 1798188485.8375163,
+    "seen": 1798189708.702919,
     "ast_hash": "3075ab8e4c633bec7b46ed76412a8bc3",
     "semantic_hash": ""
   },
   "edicao/ferramentas/comum.py": {
-    "mtime": 1796529255.271009,
-    "seen": 1796530266.4974134,
+    "mtime": 1798188485.8377688,
+    "seen": 1798189708.7029226,
     "ast_hash": "0110e561ad837ee5112729778121e6c8",
     "semantic_hash": ""
   },
   "edicao/ferramentas/elementos.py": {
-    "mtime": 1796530242.4877198,
-    "seen": 1796530266.4974163,
+    "mtime": 1798188485.8379462,
+    "seen": 1798189708.702925,
     "ast_hash": "d1a730545004c9ce8a3189e6da63e635",
     "semantic_hash": ""
   },
   "edicao/ferramentas/exportar.py": {
-    "mtime": 1795596493.6796453,
-    "seen": 1795596938.7404327,
+    "mtime": 1798188485.8379462,
+    "seen": 1798189708.7029269,
     "ast_hash": "55f2267c72eee8b73afee23d3270b1a8",
     "semantic_hash": ""
   },
   "edicao/ferramentas/importar.py": {
-    "mtime": 1795596493.6796453,
-    "seen": 1795596938.740435,
+    "mtime": 1798188485.8379462,
+    "seen": 1798189708.7029285,
     "ast_hash": "e6a17ed845bf7ce0873ca5687b326649",
     "semantic_hash": ""
   },
   "edicao/ferramentas/montar.py": {
-    "mtime": 1796530128.8798606,
-    "seen": 1796530266.497421,
+    "mtime": 1798188485.8379462,
+    "seen": 1798189708.7029302,
     "ast_hash": "081a98293035209dc6bec2aa73649843",
     "semantic_hash": ""
   },
   "edicao/ferramentas/planejar.py": {
-    "mtime": 1796530201.475073,
-    "seen": 1796530266.4974227,
+    "mtime": 1798188485.8379462,
+    "seen": 1798189708.702932,
     "ast_hash": "10d66f60dfba9e42e60ace6f860aea8a",
     "semantic_hash": ""
   },
   "edicao/ferramentas/publicar.py": {
-    "mtime": 1795596493.6796453,
-    "seen": 1795596938.7404401,
+    "mtime": 1798188485.8379462,
+    "seen": 1798189708.702934,
     "ast_hash": "c485b7083b8af8a47f92f884f3bd34f1",
     "semantic_hash": ""
   },
   "edicao/ferramentas/sons.py": {
-    "mtime": 1796530102.054707,
-    "seen": 1796530266.4974256,
+    "mtime": 1798188485.8379462,
+    "seen": 1798189708.7029355,
     "ast_hash": "4e24ec97ebac1fd1c56059c4ac952335",
     "semantic_hash": ""
   },
   "edicao/ferramentas/tapas.py": {
-    "mtime": 1795596493.6796453,
-    "seen": 1795596938.7404425,
+    "mtime": 1798188485.8379462,
+    "seen": 1798189708.7029376,
     "ast_hash": "ccf60796af8cadfdc18a6a9c9dd41528",
     "semantic_hash": ""
   },
   "edicao/ferramentas/thumb.py": {
-    "mtime": 1795596493.6796453,
-    "seen": 1795596938.7404437,
+    "mtime": 1798188485.8379462,
+    "seen": 1798189708.7029397,
     "ast_hash": "cab18c535e8589cae8ae54d820edeab4",
     "semantic_hash": ""
   },
   "edicao/ferramentas/thumb_despertador.py": {
-    "mtime": 1795596493.6796453,
-    "seen": 1795596938.7404451,
+    "mtime": 1798188485.8379462,
+    "seen": 1798189708.7029412,
     "ast_hash": "6d107aac815b0561aa324508bbc7528e",
     "semantic_hash": ""
   },
   "edicao/ferramentas/thumb_ficha.py": {
-    "mtime": 1795596493.6796453,
-    "seen": 1795596938.7404459,
+    "mtime": 1798188485.8379462,
+    "seen": 1798189708.702943,
     "ast_hash": "8053f26327289854df343d9f7912725f",
     "semantic_hash": ""
   },
   "edicao/ferramentas/thumb_jogo.py": {
-    "mtime": 1795596493.6796453,
-    "seen": 1795596938.7404475,
+    "mtime": 1798188485.8379462,
+    "seen": 1798189708.7029445,
     "ast_hash": "3d2074277df676268da9ebdcc3686154",
     "semantic_hash": ""
   },
   "edicao/ferramentas/thumb_pedal.py": {
-    "mtime": 1795596493.6796453,
-    "seen": 1795596938.740449,
+    "mtime": 1798188485.8379462,
+    "seen": 1798189708.7029462,
     "ast_hash": "b744084fe660deca5dd5bf21b67c5023",
     "semantic_hash": ""
   },
   "edicao/ferramentas/thumb_pr.py": {
-    "mtime": 1795596493.6796453,
-    "seen": 1795596938.7404504,
+    "mtime": 1798188485.8379462,
+    "seen": 1798189708.7029479,
     "ast_hash": "6fb4c365a2cb852293dbcc0caa9efa32",
     "semantic_hash": ""
   },
   "edicao/ferramentas/thumb_redes.py": {
-    "mtime": 1795596493.6796453,
-    "seen": 1795596938.7404518,
+    "mtime": 1798188485.8379462,
+    "seen": 1798189708.7029495,
     "ast_hash": "a937652ccae358f09e2617fc2cec1ba3",
     "semantic_hash": ""
   },
   "edicao/ferramentas/thumb_relogio.py": {
-    "mtime": 1795596493.6796453,
-    "seen": 1795596938.7404528,
+    "mtime": 1798188485.8379462,
+    "seen": 1798189708.7029574,
     "ast_hash": "96a56846fd03cfa79afa72a7b0d87acc",
     "semantic_hash": ""
   },
   "edicao/ferramentas/thumb_retro.py": {
-    "mtime": 1795596493.6796453,
-    "seen": 1795596938.740454,
+    "mtime": 1798188485.8379462,
+    "seen": 1798189708.7029593,
     "ast_hash": "2f8c7e4368a76c55f5dc115b825a3adc",
     "semantic_hash": ""
   },
   "edicao/ferramentas/thumb_treino.py": {
-    "mtime": 1795596493.6796453,
-    "seen": 1795596938.7404552,
+    "mtime": 1798188485.8379462,
+    "seen": 1798189708.7029612,
     "ast_hash": "511852e7b30ce9f6ffffdb1cb5bad426",
     "semantic_hash": ""
   },
   "edicao/ferramentas/transcrever.py": {
-    "mtime": 1795596493.6796453,
-    "seen": 1795596938.740456,
+    "mtime": 1798188485.8379462,
+    "seen": 1798189708.7029626,
     "ast_hash": "2c7b09790ca0f355c13941d3a05f8d8a",
     "semantic_hash": ""
   },
   "edicao/ferramentas/transicoes.py": {
-    "mtime": 1796530242.487084,
-    "seen": 1796530266.497442,
+    "mtime": 1798188485.8379462,
+    "seen": 1798189708.7029645,
     "ast_hash": "792b9446b3ce9f250dd73f28a93b282d",
     "semantic_hash": ""
   },
   "edicao/ferramentas/vinheta.py": {
-    "mtime": 1796529302.0208385,
-    "seen": 1796530266.4974427,
+    "mtime": 1798188485.8379462,
+    "seen": 1798189708.702966,
     "ast_hash": "2afc8c8b01b5d1f871644882c0812411",
     "semantic_hash": ""
   },
   "shorts/gta6/cortar.py": {
-    "mtime": 1795596493.6903553,
-    "seen": 1795596938.7404861,
+    "mtime": 1798188485.8668091,
+    "seen": 1798189708.7030547,
     "ast_hash": "3d0df6fd668d97d51e752578764ed019",
     "semantic_hash": ""
   },
   "shorts/metricas.py": {
-    "mtime": 1795596494.3091557,
-    "seen": 1795596938.740487,
+    "mtime": 1798188486.3826077,
+    "seen": 1798189708.7030559,
     "ast_hash": "32845eafaf97c0ed7694b173dd1c362d",
     "semantic_hash": ""
   },
   "shorts/pesquisa.py": {
-    "mtime": 1795596494.3091557,
-    "seen": 1795596938.7404883,
+    "mtime": 1798188486.3826077,
+    "seen": 1798189708.703057,
     "ast_hash": "3b0f19d39a582d97cc89790d126826c7",
     "semantic_hash": ""
   },
   "shorts/pipeline/anim.py": {
-    "mtime": 1795596494.3092735,
-    "seen": 1795596938.7404888,
+    "mtime": 1798188486.3827806,
+    "seen": 1798189708.7030582,
     "ast_hash": "a7ff33b9f7e9699813d0bc9dec64f0b3",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/abs.js": {
-    "mtime": 1795596494.3092735,
-    "seen": 1795596938.7404897,
+    "mtime": 1798188486.3827806,
+    "seen": 1798189708.7030594,
     "ast_hash": "72d6f08400a8ae04653fe3e7a08a4191",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/ambiente.js": {
-    "mtime": 1795596494.3094091,
-    "seen": 1795596938.7404907,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.703062,
     "ast_hash": "289004551abfc72822bf737f51372258",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/ames.js": {
-    "mtime": 1795596494.3094091,
-    "seen": 1795596938.7404919,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.703063,
     "ast_hash": "aedeb2d8f20fde5490da8b4542b95027",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/asteroide.js": {
-    "mtime": 1795596494.3094091,
-    "seen": 1795596938.7404926,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7030666,
     "ast_hash": "53e27864e5c8323abd57e267f4099276",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/aviao.js": {
-    "mtime": 1795596494.3094091,
-    "seen": 1795596938.7404938,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.703068,
     "ast_hash": "9209182fbaa9cfd67fb074cbac71741b",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/banheiro.js": {
-    "mtime": 1795596494.3094091,
-    "seen": 1795596938.740495,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7030694,
     "ast_hash": "c81b523d69f1bdb4e98b0012cfb3f6b2",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/batida.js": {
-    "mtime": 1795596494.3094091,
-    "seen": 1795596938.740496,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7030706,
     "ast_hash": "9529ac457d4706599920653f9f59cef4",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/domino.js": {
-    "mtime": 1795596494.3094091,
-    "seen": 1795596938.7404966,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7030742,
     "ast_hash": "e4712e759bf808eac375752f8ed923f4",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/elevador.js": {
-    "mtime": 1795596494.3094091,
-    "seen": 1795596938.7404974,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.703076,
     "ast_hash": "246160bc5af684cdfe444b02328bb473",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/foguete.js": {
-    "mtime": 1795596494.3094091,
-    "seen": 1795596938.740498,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7030807,
     "ast_hash": "f817bdcfafb522131d887c5ddb8c987a",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/helicoptero.js": {
-    "mtime": 1795596494.3094091,
-    "seen": 1795596938.7404993,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7030833,
     "ast_hash": "8520d020a2ecc13147924770cde349ab",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/motor.js": {
-    "mtime": 1795596494.3094091,
-    "seen": 1795596938.7405002,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7030876,
     "ast_hash": "4b70b1ea384d26ea763877bec68d0dfe",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/pendulos.js": {
-    "mtime": 1795596494.3094091,
-    "seen": 1795596938.7405012,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7030919,
     "ast_hash": "7b0c6fd6a27b62a047d881c4bb4cbfba",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/raio.js": {
-    "mtime": 1795596494.3094091,
-    "seen": 1795596938.7405024,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7030976,
     "ast_hash": "1746be8d2689c0f176206c8b40004b80",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/submarino.js": {
-    "mtime": 1795596494.3094091,
-    "seen": 1795596938.7405033,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7031004,
     "ast_hash": "e4edf029433ab422a3f7797e5999caac",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/terremoto.js": {
-    "mtime": 1795596494.3094091,
-    "seen": 1795596938.7405043,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7031028,
     "ast_hash": "63b6733d14a20c585a14f110e97d3c80",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/tsunami.js": {
-    "mtime": 1795596494.3094091,
-    "seen": 1795596938.740505,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.703104,
     "ast_hash": "7d453b5f60320eebd0524ebe56b969a0",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/turbina.js": {
-    "mtime": 1795596494.3094091,
-    "seen": 1795596938.7405066,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7031076,
     "ast_hash": "69100f777010733fdbcc0bc699f53a5e",
     "semantic_hash": ""
   },
   "shorts/pipeline/core.py": {
-    "mtime": 1795596494.3094091,
-    "seen": 1795596938.7405074,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7031088,
     "ast_hash": "6688d7094ccaef5044ad2e518d7ab240",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/earth_fastest_winds.py": {
-    "mtime": 1795596494.3094091,
-    "seen": 1795596938.740508,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.70311,
     "ast_hash": "2f8006b6b80b074e42e3567881f421c4",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/earth_which_deeper.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405093,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.703111,
     "ast_hash": "72da5d6d93710409861c30e31acd287e",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/geo_greenland_true_size.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.74051,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031121,
     "ast_hash": "8015146701bc8e9141c80d32e34277fa",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/geo_guess_shape.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.740511,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031136,
     "ast_hash": "ca6f2d53b9142551d97cc867cc5cea89",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/geo_smallest_countries.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.740512,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031145,
     "ast_hash": "8714fae7b8b459d54d52e3cfb031cd96",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/how_mechanisms_ranking.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.740513,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.703116,
     "ast_hash": "a9045b3ab4d13e3f1ca1f575c0cbbda4",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/illusions_eye_tricks.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405138,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031174,
     "ast_hash": "690dfc3d5ba35f48f23161a8ab067879",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/illusions_impossible.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405148,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031183,
     "ast_hash": "1d364a25704bd7d3bda25a0e57117f40",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/illusions_ranking.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405155,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031195,
     "ast_hash": "b514fab3277e6b5894cb7875b6fdb62c",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/illusions_same_color.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405167,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.703121,
     "ast_hash": "345e83ddaaaf5a573574d4ed3d541ea9",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/illusions_which_bigger.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405174,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.703122,
     "ast_hash": "e22f3ae47a1f2be72d809b2336589907",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/physics_fastest_made.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.740518,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.703123,
     "ast_hash": "cefa9d39babc334e9f8e75dfaa4b9215",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/physics_impossible.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405188,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031243,
     "ast_hash": "0a57bbfdd1d99013faf28fe89538792a",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/physics_races.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405198,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031255,
     "ast_hash": "446444f2a495b17e46e79e420b240bc5",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/physics_tunnel.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405207,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031264,
     "ast_hash": "f840c2c2fe7d0e4cd92e310a84d6b3d1",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/quark_black_hole.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405214,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031276,
     "ast_hash": "d7e3db1c2b54413f1934765959767c3e",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/quark_earth_stops.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405221,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031286,
     "ast_hash": "9804d8fccd5ff3213332233058106ef9",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/quark_flat_earth.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405233,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031586,
     "ast_hash": "132e6a4498704fa6ad33bd31821826c5",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/quark_giant_earth.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.740524,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.703162,
     "ast_hash": "011c612f0ca322c84a3578c2fcfebb12",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/quark_jupiter.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.740525,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031639,
     "ast_hash": "e5e34df092ce57ffddfada14da5399d7",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/quark_loop.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405272,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.703168,
     "ast_hash": "799187128423a32a136885417cf47999",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/quark_oobleck.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.740528,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031693,
     "ast_hash": "20cccd55ee440e95294f0d98f4a39306",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/quark_penny.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405288,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031705,
     "ast_hash": "9ffb2684dce14c40bcbc29e7c8723243",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/quark_planet_jump.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405298,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031715,
     "ast_hash": "05d6ebdea849e1c279a80769c6b1ed60",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/quark_spiral.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405307,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031732,
     "ast_hash": "cd62b222338f91d0bce62ae0c2d672be",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/quark_sun_vanished.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405314,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031744,
     "ast_hash": "cb3e96bc015ede47adce85e9f2c66920",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/quark_volcano.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405322,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031753,
     "ast_hash": "275c7614fe6811c24a27a6057421e088",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/sat_fill_quiz.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405334,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031798,
     "ast_hash": "7bddbdca5d2f5c81dbdb4835252c107e",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/sat_loops_ranking.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405345,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031813,
     "ast_hash": "ef26f8890821fe4b0cef0a70be9409d9",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/sat_nature_patterns.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405355,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031827,
     "ast_hash": "d71a72c8d02a6f4260d195899c2fb4b2",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/size_biggest_animals.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405367,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.703184,
     "ast_hash": "5777054d524c5bc0599621e264e9f86d",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/size_earths_in_sun.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.740538,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.703185,
     "ast_hash": "483aaf0eda8c108fd28ad034ab8f124d",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/size_moon_cover.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405386,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031865,
     "ast_hash": "bccb883a9bc668dcedf10df94ec43f4f",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/size_smallest.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405396,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.703188,
     "ast_hash": "86087c8107baa53adcf1ae240e5b2604",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/size_tallest_buildings.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405407,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031891,
     "ast_hash": "d7619e5de923da3f006b16846c003468",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/space_biggest_stars.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405415,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031906,
     "ast_hash": "578ee464353d73180f43bcad264441cb",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/space_coldest.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405427,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031918,
     "ast_hash": "30618b4284283c773b1f3ad93ad029c1",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/space_extreme_planets.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405436,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.703193,
     "ast_hash": "e15908246a14f33919e64a35cc3cf34a",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/space_hottest.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405446,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.703194,
     "ast_hash": "ae4dc3d53c068153421c90607e5018ac",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/space_moon_closer.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405453,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031949,
     "ast_hash": "0750025569ef7d2accb612f8646efecd",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/space_which_bigger.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.740546,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.703196,
     "ast_hash": "d0565b28e51b4a9caaa56e388edf7bec",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_aco.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405474,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031975,
     "ast_hash": "ae0be13c571d0fdd097931ecb6f9f034",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_burj.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405484,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032187,
     "ast_hash": "3e6d7b4c9e93df6ea320c250b940ff59",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_chernobyl.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.740549,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032306,
     "ast_hash": "19b312e88d7d77d908e22237a37e2506",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_chocolate.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.74055,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032363,
     "ast_hash": "fce49de10168aadb0bc23ac54d540950",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_cola.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405512,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032375,
     "ast_hash": "97b8173a1718a137a5658d50c2a5e32f",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_gude.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405536,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032585,
     "ast_hash": "9d091490f554c9af857fab2ce338953d",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_lapis.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405555,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032661,
     "ast_hash": "738beea47c26bd91529b49a13c5d03f1",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_lego.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405565,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032673,
     "ast_hash": "0281fa5565c4eb01b74b2abbc038600f",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_muralha.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405572,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032778,
     "ast_hash": "4f57a65600f5b2afbff07544c9177066",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_papel.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405581,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.703287,
     "ast_hash": "83e112793afe8e4ee9ff1b797c3fad80",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_titanic.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405612,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.703308,
     "ast_hash": "042f70bbad6af9ec7861bab656a44f75",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_vidro.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.740562,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7033129,
     "ast_hash": "d0fc4a4f45cd9f6a9dcf55311d08b33c",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_abs.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405627,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.703318,
     "ast_hash": "9b0df709f527c3a96135d4c2557013cb",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_ames.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405636,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7033203,
     "ast_hash": "c8e45b0db8e98b30ac03b8ba882b0441",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_asteroide.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405648,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7033215,
     "ast_hash": "fde9ffeaff726ea01c8a268faef33a7a",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_batida.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405658,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7033224,
     "ast_hash": "a0cb0d0072a777d06b709976a377a461",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_descarga.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405667,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.703326,
     "ast_hash": "64b1c8c188b7030eaee63f51723b46c7",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_domino.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405674,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7033272,
     "ast_hash": "3ac19f808b078b21907900243ed9e3d8",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_elevador.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405684,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7033284,
     "ast_hash": "b258ac5bab873fd8377b16af91c8a401",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_foguete.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.740569,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7033336,
     "ast_hash": "1777e8fd76c906e09ff4353220eac099",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_helicoptero.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405698,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.703336,
     "ast_hash": "3382f6b267b231074df44e8791eaac4c",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_motor.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405708,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7033393,
     "ast_hash": "bc53fe11fa7f9260ff9b39af907353a1",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_pendulos.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.740572,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7033432,
     "ast_hash": "0dbb9bbae9316263f805103d86713272",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_raio.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405727,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7033482,
     "ast_hash": "e668dddfc5783ad6944ce2d8d68fbce0",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_submarino.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405736,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7033503,
     "ast_hash": "67b7becbe6b44dd5675ae9ce5c9dd310",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_terremoto.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405744,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7033532,
     "ast_hash": "a8dd5502cf65b89462f1540c77281e3c",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_trem.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405753,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7033544,
     "ast_hash": "9a8bd478b525cfcd64eb0055372be6b5",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_tsunami.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.740576,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7033553,
     "ast_hash": "3c0de760aa9a20ea74db70e0fcb63eae",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_turbina.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405767,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.703359,
     "ast_hash": "86fa5e1dadad30079a1db6061c18d3fd",
     "semantic_hash": ""
   },
   "shorts/pipeline/geo.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405775,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7033625,
     "ast_hash": "b7f1cbcd88925bfa9c3364ca4c82d86f",
     "semantic_hash": ""
   },
   "shorts/pipeline/illusions.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405787,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7033637,
     "ast_hash": "25dac9e6a6160ad22471afc746bc058d",
     "semantic_hash": ""
   },
   "shorts/pipeline/mecanismos.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405794,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.703365,
     "ast_hash": "a17abf21eb7432a9824383773bec830b",
     "semantic_hash": ""
   },
   "shorts/pipeline/personagem.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.74058,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.703366,
     "ast_hash": "8f0565f43fe980dd88794e9d6f560888",
     "semantic_hash": ""
   },
   "shorts/pipeline/physics.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405813,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7033677,
     "ast_hash": "b4086d484f0e4391d76399958df02aef",
     "semantic_hash": ""
   },
   "shorts/pipeline/previa.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405822,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7033687,
     "ast_hash": "bd85d4ed29f5367efa84aad75c288972",
     "semantic_hash": ""
   },
   "shorts/pipeline/quiz.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405832,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.70337,
     "ast_hash": "091bb0e76441b47e56b4ae46e31bf57f",
     "semantic_hash": ""
   },
   "shorts/pipeline/satisfying.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.740584,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7033715,
     "ast_hash": "70de34d4cf90c05b86cc299f6d786ac5",
     "semantic_hash": ""
   },
   "shorts/pipeline/space.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405846,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7033727,
     "ast_hash": "52c933ac3611c8762dc86d1fe0505b50",
     "semantic_hash": ""
   },
   "shorts/pipeline/teste3d.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405858,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7033741,
     "ast_hash": "278e8b6bf23cb31904635297fdb2944f",
     "semantic_hash": ""
   },
   "shorts/pipeline/tres.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.740587,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.703381,
     "ast_hash": "576b865312b04462fe915578d835d72a",
     "semantic_hash": ""
   },
   "shorts/upload.py": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.740588,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7033825,
     "ast_hash": "eaadb473e4682f689510cb9530a75c79",
     "semantic_hash": ""
   },
   ".claude/CLAUDE.md": {
-    "mtime": 1795596493.677818,
-    "seen": 1795596938.7405891,
+    "mtime": 1798188485.8348184,
+    "seen": 1798189708.703384,
     "ast_hash": "9b31786b637be3c13978bec4c2330752",
     "semantic_hash": ""
   },
   ".claude/skills/anuncios/SKILL.md": {
-    "mtime": 1795596493.6785064,
-    "seen": 1795596938.74059,
+    "mtime": 1798188485.8364882,
+    "seen": 1798189708.703385,
     "ast_hash": "5bca009d36e07f754798ad7bae2e2dcf",
     "semantic_hash": ""
   },
   ".claude/skills/editar-video/SKILL.md": {
-    "mtime": 1795596493.6785064,
-    "seen": 1795596938.7405908,
+    "mtime": 1798188485.8364882,
+    "seen": 1798189708.7033865,
     "ast_hash": "6dd3ee3599dc7c4ce23cbcd35becf590",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1795596493.6789124,
-    "seen": 1795596938.7405915,
+    "mtime": 1798188485.837004,
+    "seen": 1798189708.7033882,
     "ast_hash": "dfe5fa7939121e96d61b54077cc9ab84",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1795596493.6789124,
-    "seen": 1795596938.7405927,
+    "mtime": 1798188485.837004,
+    "seen": 1798189708.7033892,
     "ast_hash": "d37fe0a910690c3bf0ba1d13009597ef",
     "semantic_hash": ""
   },
   "anuncios/FORMATOS.md": {
-    "mtime": 1795596493.6789124,
-    "seen": 1795596938.7405941,
+    "mtime": 1798188485.837004,
+    "seen": 1798189708.7033908,
     "ast_hash": "c7c62e8812e73ea2cb6663e45a056719",
     "semantic_hash": ""
   },
   "docs/index.html": {
-    "mtime": 1795596493.6793404,
-    "seen": 1795596938.7405949,
+    "mtime": 1798188485.8375163,
+    "seen": 1798189708.703392,
     "ast_hash": "060356a5e3cf0bec2d28e28c3b372d28",
     "semantic_hash": ""
   },
   "docs/privacy.html": {
-    "mtime": 1795596493.6794062,
-    "seen": 1795596938.7405958,
+    "mtime": 1798188485.8375878,
+    "seen": 1798189708.7033932,
     "ast_hash": "973240baffb5ebec0edae24b9fc1975d",
     "semantic_hash": ""
   },
   "edicao/ESTILO.md": {
-    "mtime": 1796567620.1155832,
-    "seen": 1796633611.488408,
+    "mtime": 1798188485.8375878,
+    "seen": 1798189708.7033947,
     "ast_hash": "f4053eb227b247109e803cf1282ff796",
     "semantic_hash": ""
   },
   "edicao/README.md": {
-    "mtime": 1795596493.6795425,
-    "seen": 1795596938.740598,
+    "mtime": 1798188485.8377688,
+    "seen": 1798189708.703396,
     "ast_hash": "f4feb6b22efce43b1fe37051d99123f2",
     "semantic_hash": ""
   },
   "shorts/ESTRATEGIA.md": {
-    "mtime": 1795596493.6837137,
-    "seen": 1795596938.7405992,
+    "mtime": 1798188485.8574824,
+    "seen": 1798189708.7033973,
     "ast_hash": "62e720c6a813a4fc72122b96ebbce115",
     "semantic_hash": ""
   },
   "shorts/GTA6.md": {
-    "mtime": 1795596493.6894386,
-    "seen": 1795596938.7405999,
+    "mtime": 1798188485.8613675,
+    "seen": 1798189708.703399,
     "ast_hash": "9684c1519b34fec859df7443f863e764",
     "semantic_hash": ""
   },
   "shorts/PLANO.md": {
-    "mtime": 1795596493.6894386,
-    "seen": 1795596938.740601,
+    "mtime": 1798188485.8613675,
+    "seen": 1798189708.7034,
     "ast_hash": "e8d372909f81db5e497ab169a4748848",
     "semantic_hash": ""
   },
   "shorts/ROTINA.md": {
-    "mtime": 1798019257.328107,
-    "seen": 1798019267.4972537,
+    "mtime": 1798188485.8613675,
+    "seen": 1798189708.7034018,
     "ast_hash": "99c6def0a7f113b97004de7270e2c6a6",
     "semantic_hash": ""
   },
   "shorts/TOPICOS.md": {
-    "mtime": 1798103225.6847908,
-    "seen": 1798103236.326386,
-    "ast_hash": "bd96bdd21c2507f0ca43fc1271196424",
+    "mtime": 1798189703.9653986,
+    "seen": 1798189708.7034032,
+    "ast_hash": "ee1a9a1dad01441601e1150f7b8fd68b",
     "semantic_hash": ""
   },
   "shorts/gta6/permissoes.md": {
-    "mtime": 1795596493.6917062,
-    "seen": 1795596938.7406049,
+    "mtime": 1798188485.8677735,
+    "seen": 1798189708.7034063,
     "ast_hash": "7b5990c14549cfdfca54ca189128a6d8",
     "semantic_hash": ""
   },
   "shorts/historico.md": {
-    "mtime": 1798103225.6866918,
-    "seen": 1798103236.3263898,
-    "ast_hash": "4aca96465c7a4988bd2bf13bd937b1d2",
+    "mtime": 1798189703.9495268,
+    "seen": 1798189708.7034073,
+    "ast_hash": "ff4f35122bc276f7c458c907e145b94f",
     "semantic_hash": ""
   },
   "shorts/pipeline/README.md": {
-    "mtime": 1795596494.3091557,
-    "seen": 1795596938.7406068,
+    "mtime": 1798188486.3826077,
+    "seen": 1798189708.7034087,
     "ast_hash": "70538a6db2de405c31dd61094908020c",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-10-26.md": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7406077,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7034097,
     "ast_hash": "8d6e3da19690568a1299461c57a5cc79",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-10-27.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.7406087,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034106,
     "ast_hash": "920648437e2413ead4962844e6e590d6",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-10-28.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.7406096,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034123,
     "ast_hash": "b770482a0e654d4cfea83d0778615409",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-10-29.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.7406106,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034135,
     "ast_hash": "956d063f23cfd20e952e92f04fb9874d",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-10-30.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.7406113,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034144,
     "ast_hash": "74abea103dafd6d8fb919365026e8724",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-10-31.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.7406123,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.703416,
     "ast_hash": "7fdcc41f3f7a685eb0e327640d97807b",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-01.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.7406135,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034173,
     "ast_hash": "3271306326cb9847ada54fe38b3472da",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-02.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.7406147,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034183,
     "ast_hash": "4c94684a9821ff7da821e0410865625d",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-04.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.7406156,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.70342,
     "ast_hash": "e93f3588039f502ace262d84bcaf532c",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-05.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.7406168,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.703421,
     "ast_hash": "06a7d79c5ad093380324b7389ffa43cb",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-06.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.7406175,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034223,
     "ast_hash": "3ff0f39e92a535abd8ce8f337976e9d3",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-07.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.7406185,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034235,
     "ast_hash": "3641a988f34bf7d76078664822d6fa8f",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-08.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.7406194,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034247,
     "ast_hash": "62be8f1c63e46f581903a6fa37bdcc65",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-11.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.7406204,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034261,
     "ast_hash": "c993f1ead1b75868d196bd83ddf159ea",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-12.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.740621,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.703427,
     "ast_hash": "e26ca81dc4fe5f9144faa64f4bf9d338",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-13.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.7406218,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034283,
     "ast_hash": "4e48a259a6ae94c51972b9b8370ca782",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-14.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.7406225,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034297,
     "ast_hash": "25d1b8a446550894c519d0d6b59ec310",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-15.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.7406235,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034307,
     "ast_hash": "7f73a7d5b267c7dbabc3c8fcf42067c8",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-16.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.7406242,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034318,
     "ast_hash": "167677e4cfbe740a36084012c2ff82a3",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-17.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.7406251,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034333,
     "ast_hash": "b4d9a19831ae46e2abd721cfaaaaf9bb",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-18.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.740626,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034347,
     "ast_hash": "aeb61eb3a9ead0cdb7408548ec1aa6d8",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-19.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.740627,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034361,
     "ast_hash": "a0f84fdd0ba8b2114cbbfb057021961b",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-20.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.7406278,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034373,
     "ast_hash": "0b63693fdca9e0e56a2553b7902812bd",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-21.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.7406285,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034385,
     "ast_hash": "d11aabf78f6c7af4642fcfca2ec77646",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-22.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.7406294,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.70344,
     "ast_hash": "4f026db64d2b06fda4c976eb85cb4a30",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-23.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.7406304,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034414,
     "ast_hash": "ef308194dc259b92e698080972517e27",
     "semantic_hash": ""
   },
   "shorts/cartoon/package.json": {
-    "mtime": 1795596493.689729,
-    "seen": 1795596938.7404609,
+    "mtime": 1798188485.8620162,
+    "seen": 1798189708.7029676,
     "ast_hash": "3316b976075c2071eea88a039e1c5099",
     "semantic_hash": ""
   },
   "shorts/cartoon/scripts/render.mjs": {
-    "mtime": 1795596493.689729,
-    "seen": 1795596938.7404628,
+    "mtime": 1798188485.8620162,
+    "seen": 1798189708.7029693,
     "ast_hash": "22944144829f3680efb76e98a41ee0d1",
     "semantic_hash": ""
   },
   "shorts/cartoon/scripts/stills.mjs": {
-    "mtime": 1795596493.6902146,
-    "seen": 1795596938.7404652,
+    "mtime": 1798188485.8626232,
+    "seen": 1798189708.7029712,
     "ast_hash": "ccd32a966b5f61daa94aa7bbf858ab61",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/Root.tsx": {
-    "mtime": 1798016125.3365984,
-    "seen": 1798019267.496946,
+    "mtime": 1798188485.8626232,
+    "seen": 1798189708.7029727,
     "ast_hash": "923051158cb79458a99a5ec284b1418a",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/index.ts": {
-    "mtime": 1795596493.6902623,
-    "seen": 1795596938.7404687,
+    "mtime": 1798188485.862688,
+    "seen": 1798189708.7029738,
     "ast_hash": "43d7445a2c4b3ad60de8389366f83bc2",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/bridge/Bridge.tsx": {
-    "mtime": 1795596493.690283,
-    "seen": 1795596938.7404697,
+    "mtime": 1798188485.8627398,
+    "seen": 1798189708.7029753,
     "ast_hash": "30ae6fb07e8c5f0645bc90b1e530b5e9",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/bridge/build.ts": {
-    "mtime": 1795596493.6903553,
-    "seen": 1795596938.740471,
+    "mtime": 1798188485.8628058,
+    "seen": 1798189708.7029767,
     "ast_hash": "e4bc17560c71fa50229e87313767b93d",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/bridge/cardshade.ts": {
-    "mtime": 1795596493.6903553,
-    "seen": 1795596938.7404726,
+    "mtime": 1798188485.8628058,
+    "seen": 1798189708.7029786,
     "ast_hash": "67f34907558dea57540d3aae712cbc7c",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/bridge/cast.ts": {
-    "mtime": 1795596493.6903553,
-    "seen": 1795596938.7404737,
+    "mtime": 1798188485.8628058,
+    "seen": 1798189708.7029803,
     "ast_hash": "85511370389c1595ae20f575fbb0c562",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/bridge/grade.ts": {
-    "mtime": 1795596493.6903553,
-    "seen": 1795596938.7404752,
+    "mtime": 1798188485.8628058,
+    "seen": 1798189708.7029817,
     "ast_hash": "02e3f7e9c7fd49e2fdce0b1ad2d13799",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/bridge/ink.ts": {
-    "mtime": 1795596493.6903553,
-    "seen": 1795596938.7404764,
+    "mtime": 1798188485.8628058,
+    "seen": 1798189708.7029834,
     "ast_hash": "4094eb732370b118e21406a8ba281bb2",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/bridge/lensblur.ts": {
-    "mtime": 1795596493.6903553,
-    "seen": 1795596938.7404778,
+    "mtime": 1798188485.8628058,
+    "seen": 1798189708.7029853,
     "ast_hash": "cd2910be8cb78070355ac907183ae4b0",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/bridge/lights.ts": {
-    "mtime": 1795596493.6903553,
-    "seen": 1795596938.740479,
+    "mtime": 1798188485.8628058,
+    "seen": 1798189708.7029865,
     "ast_hash": "9b63c4ebe4a39b434fb0c2026b5964d4",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/bridge/paint.ts": {
-    "mtime": 1795596493.6903553,
-    "seen": 1795596938.74048,
+    "mtime": 1798188485.8628058,
+    "seen": 1798189708.7029881,
     "ast_hash": "b497b5128fae1d3afd113fb24cd66112",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/bridge/shade.ts": {
-    "mtime": 1795596493.6903553,
-    "seen": 1795596938.7404819,
+    "mtime": 1798188485.8628058,
+    "seen": 1798189708.7029896,
     "ast_hash": "84dfa610f5010eea30f85419b124a978",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/bridge/story.ts": {
-    "mtime": 1795596493.6903553,
-    "seen": 1795596938.7404833,
+    "mtime": 1798188485.8628058,
+    "seen": 1798189708.7029908,
     "ast_hash": "553694548e3a1231d32d2540431db758",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/bridge/toon.ts": {
-    "mtime": 1795596493.6903553,
-    "seen": 1795596938.7404842,
+    "mtime": 1798188485.8628058,
+    "seen": 1798189708.7029922,
     "ast_hash": "9a0894343c126de5c8632ada03180ace",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/bridge/world.ts": {
-    "mtime": 1795596493.6903553,
-    "seen": 1795596938.7404854,
+    "mtime": 1798188485.8628058,
+    "seen": 1798189708.7029932,
     "ast_hash": "d063798f5e21fb9cc670fe4efcc3a5ff",
     "semantic_hash": ""
   },
   "shorts/cartoon/README.md": {
-    "mtime": 1795596493.689729,
-    "seen": 1795596938.740604,
+    "mtime": 1798188485.8620162,
+    "seen": 1798189708.703405,
     "ast_hash": "ced817e12a9454d485a63a9f78cdf621",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/quark_lava.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405264,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031662,
     "ast_hash": "3b6631216e5ab84d8b15c7f79fa0198b",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_pneu.py": {
-    "mtime": 1795596494.3103313,
-    "seen": 1795596938.7405589,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032964,
     "ast_hash": "563bf2fb4d02cd4ad74b30257fd84cb5",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-24.md": {
-    "mtime": 1795596494.313742,
-    "seen": 1795596938.740631,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034426,
     "ast_hash": "d044b748bc723790f687b2688a9e4111",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_fosforo.py": {
-    "mtime": 1795596747.501538,
-    "seen": 1795596938.7405522,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032487,
     "ast_hash": "0cd7a6602eac943b5a53c8c418aad69a",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_jeans.py": {
-    "mtime": 1795596834.7242687,
-    "seen": 1795596938.7405546,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032628,
     "ast_hash": "17c333615947180316555e0ed44203d1",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_sorvete.py": {
-    "mtime": 1795596663.0494194,
-    "seen": 1795596938.7405598,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7033026,
     "ast_hash": "9f7f7755ff1a5dbaf9d72717d541a126",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-25.md": {
-    "mtime": 1795596935.7905667,
-    "seen": 1795596938.740632,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.703444,
     "ast_hash": "d2a906e0c64fb3d3d29727db48eea73f",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_cafe.py": {
-    "mtime": 1795683176.7795312,
-    "seen": 1795683297.9028711,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032208,
     "ast_hash": "798094cc8dfb79a51176472cf60e9405",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_queijo.py": {
-    "mtime": 1795683017.7115943,
-    "seen": 1795683297.9029016,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032988,
     "ast_hash": "45139c16601f1926d175476f6e6c56ce",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_sabao.py": {
-    "mtime": 1795683098.699385,
-    "seen": 1795683297.902904,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7033014,
     "ast_hash": "022fe5d0ed0118760c9e9ca3496370f4",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-26.md": {
-    "mtime": 1795683291.266221,
-    "seen": 1795683297.903028,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.703445,
     "ast_hash": "6468e5dedc02f417349b090d58f177a8",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_massa.py": {
-    "mtime": 1795769479.947818,
-    "seen": 1795769675.5565176,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.703274,
     "ast_hash": "680043003b9f897d0dfd20d06608a67a",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_pao.py": {
-    "mtime": 1795769394.4063401,
-    "seen": 1795769675.5565207,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032852,
     "ast_hash": "0fe4a5cfd6ce976dfbe9244c0437354d",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_pasta_dente.py": {
-    "mtime": 1795769571.0770817,
-    "seen": 1795769675.5565221,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032893,
     "ast_hash": "070a760b13f9974fbfd4fdf3e6e4e466",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-27.md": {
-    "mtime": 1795769669.6554818,
-    "seen": 1795769675.5566547,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034466,
     "ast_hash": "ac4bf26957241d6a48374a2aafc1dac3",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_chips.py": {
-    "mtime": 1795855924.1417546,
-    "seen": 1795856076.0749035,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032337,
     "ast_hash": "d2349710c2577664d7fb769fc631e2bb",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_cookie.py": {
-    "mtime": 1795855885.1537523,
-    "seen": 1795856076.0749083,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.703239,
     "ast_hash": "b23801511d7b91fff2044fc8f397a6c5",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_pizza.py": {
-    "mtime": 1795855801.0671086,
-    "seen": 1795856076.0749214,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032952,
     "ast_hash": "f0273615046de31642ee8ce865df215e",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-28.md": {
-    "mtime": 1795856069.8623438,
-    "seen": 1795856076.0750253,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034478,
     "ast_hash": "15a4bd41468e0c629f2263be9b6e3e52",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_algodao.py": {
-    "mtime": 1795942213.8087177,
-    "seen": 1795942567.7484114,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7032013,
     "ast_hash": "c9bfae169aa51f485794cef30cb9af16",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_marsh.py": {
-    "mtime": 1795942274.4429255,
-    "seen": 1795942567.7484288,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032728,
     "ast_hash": "97d30ce690e435560d042faf6fdb1471",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_mel.py": {
-    "mtime": 1795942316.297504,
-    "seen": 1795942567.748432,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.703276,
     "ast_hash": "f60ec98c23c8f7cc754b082a7a600800",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-29.md": {
-    "mtime": 1795942561.2581592,
-    "seen": 1795942567.7486513,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034488,
     "ast_hash": "ac024ab47784584fd4415b39aaee1198",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_amendoim.py": {
-    "mtime": 1796028724.3238337,
-    "seen": 1796028914.0519338,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7032046,
     "ast_hash": "3e02db92c7c763418531da18b597d70c",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_donut.py": {
-    "mtime": 1796028823.4728994,
-    "seen": 1796028914.0519457,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032418,
     "ast_hash": "ce278fb246d72f23acccb2b4374a6f89",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_luzes.py": {
-    "mtime": 1796028633.1290376,
-    "seen": 1796028914.0519533,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.70327,
     "ast_hash": "d34c57433307247999a5c3f265c082b3",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-11-30.md": {
-    "mtime": 1796028908.6758375,
-    "seen": 1796028914.052068,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034502,
     "ast_hash": "272395a96a4ece95a26e458e7483bbaf",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_bengala.py": {
-    "mtime": 1796115103.2320178,
-    "seen": 1796115228.8064349,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7032146,
     "ast_hash": "ccb2a8391e0c7f3a30ed5096e808e66c",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_enfeite.py": {
-    "mtime": 1796115024.7360392,
-    "seen": 1796115228.8064487,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.703246,
     "ast_hash": "62f39959349911e20241793fde313fcc",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_gelo.py": {
-    "mtime": 1796114952.315082,
-    "seen": 1796115228.8064516,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032535,
     "ast_hash": "5bd8b7f46e78113f2909a96f4748d507",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-01.md": {
-    "mtime": 1796115223.3013647,
-    "seen": 1796115228.8065772,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034514,
     "ast_hash": "54a645986494932e3399c85aee4a952d",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_chiclete.py": {
-    "mtime": 1796201553.3607004,
-    "seen": 1796201636.3894587,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.703232,
     "ast_hash": "19150d106f535989bd6d6cf94540d70c",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_choc_quente.py": {
-    "mtime": 1796201426.9573777,
-    "seen": 1796201636.3894625,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.703235,
     "ast_hash": "6dc467d21b14a45aff67a87b0f5bd886",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_pirulito.py": {
-    "mtime": 1796201498.7497342,
-    "seen": 1796201636.3895133,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.703294,
     "ast_hash": "d1efaf02e168417904b7e617f843a942",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-02.md": {
-    "mtime": 1796201630.4527745,
-    "seen": 1796201636.3896244,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034526,
     "ast_hash": "0441c84b7c5f48f5c9627cdd3b283e55",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_bubbletea.py": {
-    "mtime": 1796287940.895332,
-    "seen": 1796287997.2333639,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7032175,
     "ast_hash": "897500778befbf1287f34890e304f490",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_casquinha.py": {
-    "mtime": 1796287772.1554189,
-    "seen": 1796287997.2333684,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032256,
     "ast_hash": "81a9ba56f9a68c430d16b01968265bfc",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_hotdog.py": {
-    "mtime": 1796287898.786848,
-    "seen": 1796287997.233381,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032602,
     "ast_hash": "25d3c1134bd6c46241f62310635470f0",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-03.md": {
-    "mtime": 1796288021.810625,
-    "seen": 1796374423.820794,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034538,
     "ast_hash": "4de204b68921f84897b5ad66b1810d8f",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_fritas.py": {
-    "mtime": 1796374234.3404694,
-    "seen": 1796374423.8206868,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032497,
     "ast_hash": "8cc3afffdd4bf99f886cf476df923261",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_lamen.py": {
-    "mtime": 1796374234.3401732,
-    "seen": 1796374423.8206928,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032638,
     "ast_hash": "4ce44171ead24c4fcbdd5512786f2b20",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_pipoca.py": {
-    "mtime": 1796374363.8106077,
-    "seen": 1796374423.820705,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032926,
     "ast_hash": "8f188bc351a3e3803cfc345557b43532",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-04.md": {
-    "mtime": 1796374418.9681299,
-    "seen": 1796374423.8207948,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.703455,
     "ast_hash": "9a7bf69e29b137b9666ed9bb92f50967",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_giz.py": {
-    "mtime": 1796460633.348367,
-    "seen": 1796460799.7494698,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032566,
     "ast_hash": "3122d8b22d11b5eeb34544416ac37c17",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_picles.py": {
-    "mtime": 1796460734.681343,
-    "seen": 1796460799.7494874,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032905,
     "ast_hash": "425d28c6c8a48705d1593b039e87164d",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_sushi.py": {
-    "mtime": 1796460522.233939,
-    "seen": 1796460799.749496,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7033057,
     "ast_hash": "7526b52691643f4a8723bd3fa44dda03",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-05.md": {
-    "mtime": 1796460793.7480044,
-    "seen": 1796460799.7495902,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.703456,
     "ast_hash": "ba8c5aaafb090af2c8d382ac6f5590d0",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_nutella.py": {
-    "mtime": 1796547096.2647688,
-    "seen": 1796547233.5274467,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032804,
     "ast_hash": "11caf0c84aa686c995ce40c7d4debc5f",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_refri.py": {
-    "mtime": 1796547096.2655985,
-    "seen": 1796547233.5274572,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032998,
     "ast_hash": "f4164f54c30b0eb109067ddfaf179825",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_sorvete2.py": {
-    "mtime": 1796547172.8912303,
-    "seen": 1796547233.5274603,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7033043,
     "ast_hash": "f3e9c2e225b7de8178a10b479e483d9b",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-06.md": {
-    "mtime": 1796547227.1527314,
-    "seen": 1796547233.527543,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034574,
     "ast_hash": "f3dae942ffbd8dcc18af42f5597d992d",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_gengibre.py": {
-    "mtime": 1796633446.8665245,
-    "seen": 1796633611.488315,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.703255,
     "ast_hash": "450c3e2b21bc7d2fb3500a6691c8e755",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_oreo.py": {
-    "mtime": 1796633429.5303643,
-    "seen": 1796633611.4883368,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032814,
     "ast_hash": "17260ae94e870510ac4b1dd7b987d53d",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_pimenta.py": {
-    "mtime": 1796633538.4723527,
-    "seen": 1796633611.4883444,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032917,
     "ast_hash": "668c00345f1d3818ffbc51f90551b324",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-07.md": {
-    "mtime": 1796633605.1069834,
-    "seen": 1796633611.4884756,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.703463,
     "ast_hash": "7123efbfe6722d5d1292de2f05a6a74c",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_canela.py": {
-    "mtime": 1796719806.39876,
-    "seen": 1796719992.2904375,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032223,
     "ast_hash": "f90026461933a5fc5184393b1d190af5",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_iogurte.py": {
-    "mtime": 1796719828.2797086,
-    "seen": 1796719992.2904613,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032614,
     "ast_hash": "6805a54dc45f8d48a3d3eb28fe274eec",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_manteiga.py": {
-    "mtime": 1796719918.5201592,
-    "seen": 1796719992.2904685,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032712,
     "ast_hash": "06d966bc19aa77cb6755fe88b815b246",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-08.md": {
-    "mtime": 1796719985.4319062,
-    "seen": 1796719992.2906072,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034643,
     "ast_hash": "42e81f40e2663fe335a3c7717d8e8799",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_acucar.py": {
-    "mtime": 1796806327.9860618,
-    "seen": 1796806401.5392346,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031991,
     "ast_hash": "bf3a200f149f1df132e302c9c9d93399",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_algodao2.py": {
-    "mtime": 1796806246.7310913,
-    "seen": 1796806401.5392387,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7032025,
     "ast_hash": "1ac7d8125f50740c2886413849dd870b",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_cha.py": {
-    "mtime": 1796806327.9864457,
-    "seen": 1796806401.539252,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.703227,
     "ast_hash": "e830d6afca88cfe58bf20fc97219b564",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-09.md": {
-    "mtime": 1796806394.454073,
-    "seen": 1796806401.539398,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034655,
     "ast_hash": "5f946eecb960bdffa4b01656fcccd86a",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_arroz.py": {
-    "mtime": 1796892615.364803,
-    "seen": 1796892695.9139528,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7032063,
     "ast_hash": "e3381c7c74e0027857339c2d00b4e79b",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_leite.py": {
-    "mtime": 1796892615.364612,
-    "seen": 1796892695.9140117,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032685,
     "ast_hash": "e51343e6e261cfe57b2e380f22a436f4",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_ovo.py": {
-    "mtime": 1796892586.5637772,
-    "seen": 1796892695.9140286,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032826,
     "ast_hash": "543be6359cd6a10b533db64ebd8a8baf",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-10.md": {
-    "mtime": 1796892690.763766,
-    "seen": 1796892695.914246,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034667,
     "ast_hash": "7345051fa4cfa6938f972cab49297daf",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_azeite.py": {
-    "mtime": 1796979080.7576241,
-    "seen": 1796979171.33473,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7032099,
     "ast_hash": "19bb00b26b815c5c5cde7fb582b51203",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_geleia.py": {
-    "mtime": 1796979043.228252,
-    "seen": 1796979171.3347766,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032523,
     "ast_hash": "781f2c41d14c749ea9ef936e3b3db063",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_tofu.py": {
-    "mtime": 1796979043.2278843,
-    "seen": 1796979171.3348322,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.703309,
     "ast_hash": "eb1dca6aed4ed77ca7bdaee93ab4e8a2",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-11.md": {
-    "mtime": 1796979162.6820116,
-    "seen": 1796979171.334995,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034678,
     "ast_hash": "bf824d6966daa29b5b2cf15e5a4d4254",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_baunilha.py": {
-    "mtime": 1797065547.7418203,
-    "seen": 1797065605.6699903,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.703213,
     "ast_hash": "4025838bba4b52fd9d63499c3683f725",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_doces.py": {
-    "mtime": 1797065416.0772343,
-    "seen": 1797065605.6700103,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032402,
     "ast_hash": "2b57b6315f1bad5e005d741c9e90b88d",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_nuggets.py": {
-    "mtime": 1797065446.7028866,
-    "seen": 1797065605.670037,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.703279,
     "ast_hash": "369c17c1cb4880a60c0175dec3aad236",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-12.md": {
-    "mtime": 1797065598.630857,
-    "seen": 1797065605.670153,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.703469,
     "ast_hash": "7f9e729a774016ed5fe58d9358df67f1",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_balao.py": {
-    "mtime": 1797151875.3335204,
-    "seen": 1797151985.5654786,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7032115,
     "ast_hash": "bd49f1559ad11202e38357cc0333d30a",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_elastico.py": {
-    "mtime": 1797151875.3340166,
-    "seen": 1797151985.565503,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.703243,
     "ast_hash": "8a88cbe8a676491700e59b4a76c89a68",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_meia.py": {
-    "mtime": 1797151875.334664,
-    "seen": 1797151985.5655262,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.703275,
     "ast_hash": "fe443cbc4a357a0fa13188084669fb38",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-13.md": {
-    "mtime": 1797151977.0416598,
-    "seen": 1797151985.5656981,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.70347,
     "ast_hash": "a8f60386f763243c9aeac17dec842579",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_garrafa.py": {
-    "mtime": 1797238351.6172311,
-    "seen": 1797238404.870581,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.703251,
     "ast_hash": "fe8ab54c1f57b2d9affb8dbe6f708358",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_lampada.py": {
-    "mtime": 1797238198.3824465,
-    "seen": 1797238404.8705928,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032647,
     "ast_hash": "2296f40c697a63bc1726e79745fd9c4f",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_papel_hig.py": {
-    "mtime": 1797238174.1304455,
-    "seen": 1797238404.8706112,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.703288,
     "ast_hash": "4e7e34d7aa1da72f6d0dab10ca6c641c",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-14.md": {
-    "mtime": 1797238398.392879,
-    "seen": 1797238404.8707232,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034712,
     "ast_hash": "73012d71c754e8eb20b29bde0d2ceae1",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_botao.py": {
-    "mtime": 1797324786.7436018,
-    "seen": 1797324891.9694088,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7032158,
     "ast_hash": "928bfe5e7aa59c8706cabdf9bde6db79",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_panqueca.py": {
-    "mtime": 1797324786.7446563,
-    "seen": 1797324891.969474,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.703284,
     "ast_hash": "b1c10b54ac9e895cff1575d927c61b80",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_vela.py": {
-    "mtime": 1797324786.7442513,
-    "seen": 1797324891.9695,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7033117,
     "ast_hash": "b3204296c4afcdfa5904feecb97c35f2",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-15.md": {
-    "mtime": 1797324882.765856,
-    "seen": 1797324891.9696226,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034724,
     "ast_hash": "aec9352f587e98c9daa426d6c665fd2e",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_arvore.py": {
-    "mtime": 1797411074.9001896,
-    "seen": 1797411229.5060585,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7032084,
     "ast_hash": "4385dbe08b9e7ebb93461536423f6041",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_embrulho.py": {
-    "mtime": 1797411163.7464063,
-    "seen": 1797411229.5061269,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032442,
     "ast_hash": "729f4484c9ec00af0b17860449942dfa",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_globo.py": {
-    "mtime": 1797411074.901305,
-    "seen": 1797411229.506153,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032576,
     "ast_hash": "12a2fb53caf37fabdf38e91b50ffe96a",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-16.md": {
-    "mtime": 1797411221.3834665,
-    "seen": 1797411229.5065756,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034733,
     "ast_hash": "4499eef5d612f3bbcbaa85dba213ab48",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_cheesecake.py": {
-    "mtime": 1797497569.5587463,
-    "seen": 1797497918.9659226,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.703229,
     "ast_hash": "21e89dab265a5a13a2b539c090abd130",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_escova.py": {
-    "mtime": 1797497846.1279182,
-    "seen": 1797497918.9659407,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032473,
     "ast_hash": "4acece63284583fd1caef30abd700949",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_tenis.py": {
-    "mtime": 1797497555.8216724,
-    "seen": 1797497918.965998,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7033067,
     "ast_hash": "2b5765ace4cf8aae5ae5aefaf7d60ad7",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-17.md": {
-    "mtime": 1797497912.2097309,
-    "seen": 1797497918.9661481,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034748,
     "ast_hash": "481cf4448f2b142c7bf047209d6f380d",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_caneta.py": {
-    "mtime": 1797583871.289307,
-    "seen": 1797583975.8865783,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032242,
     "ast_hash": "9790cc65eff18559cd904af43ee01509",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_pretzel.py": {
-    "mtime": 1797583871.2899303,
-    "seen": 1797583975.886667,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7032979,
     "ast_hash": "7a0698b3dc6134d48ea5bc433e73c6a7",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/story_urso.py": {
-    "mtime": 1797583871.2897215,
-    "seen": 1797583975.886682,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7033103,
     "ast_hash": "71c74a57e035104296eca9370349df60",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-18.md": {
-    "mtime": 1797606832.7931535,
-    "seen": 1797606838.8612435,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.703476,
     "ast_hash": "66d235bf0c7c4ebd97590a377924ede9",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/porta.js": {
-    "mtime": 1797606415.4729836,
-    "seen": 1797606838.8609922,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7030952,
     "ast_hash": "0ea6e0ce422197f216f7031debe36796",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_porta.py": {
-    "mtime": 1797606722.5902333,
-    "seen": 1797606838.8611596,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.703346,
     "ast_hash": "7588a9120ab109418429cab60683aff7",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/ponte.js": {
-    "mtime": 1797670350.3236492,
-    "seen": 1797670592.782923,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7030933,
     "ast_hash": "975ea75b4d5723ba87f5161241f902ef",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/rank_buracos.py": {
-    "mtime": 1797670540.4186096,
-    "seen": 1797670592.7829676,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031767,
     "ast_hash": "c7cd8c81fed833f715d2b029292fe32f",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_ponte.py": {
-    "mtime": 1797670350.3239863,
-    "seen": 1797670592.7831287,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7033443,
     "ast_hash": "ff3ddea26dd201bcaaee8cf954592fb1",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-19.md": {
-    "mtime": 1797670584.8707721,
-    "seen": 1797670592.7832272,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034771,
     "ast_hash": "d6630aa52b21f22f718c0b71289369de",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/represa.js": {
-    "mtime": 1797757664.0550516,
-    "seen": 1797757985.2837036,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7030993,
     "ast_hash": "56d7d5cf54aee7de73d69f8fa9cd86f5",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/tunel.js": {
-    "mtime": 1797756741.7181394,
-    "seen": 1797757985.2837098,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7031066,
     "ast_hash": "784d9735af09d62570552b52663df72d",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/rank_pontes.py": {
-    "mtime": 1797757900.8428617,
-    "seen": 1797757985.2837527,
+    "mtime": 1798188486.3853822,
+    "seen": 1798189708.7031782,
     "ast_hash": "f3188594eac65b6c1c54b2887c42c9b0",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_represa.py": {
-    "mtime": 1797757647.6391037,
-    "seen": 1797757985.2839224,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7033494,
     "ast_hash": "ed24da5d03ce4eae6dab7848af48fa9b",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_tunel.py": {
-    "mtime": 1797757344.561943,
-    "seen": 1797757985.2839284,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.703358,
     "ast_hash": "062e7446ae5973020f95c58b96add0ce",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-20.md": {
-    "mtime": 1797757977.0549476,
-    "seen": 1797757985.2840328,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034783,
     "ast_hash": "50ef23b60d686804db3e08e73db8799e",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/wobbly/Wobbly.tsx": {
-    "mtime": 1797789859.8363838,
-    "seen": 1797823986.593043,
+    "mtime": 1798188485.8657568,
+    "seen": 1798189708.703037,
     "ast_hash": "37c181526bfa9fcabaa6ff19b2b5fb55",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/wobbly/build.ts": {
-    "mtime": 1797787608.4273567,
-    "seen": 1797823986.5930443,
+    "mtime": 1798188485.8668091,
+    "seen": 1798189708.7030382,
     "ast_hash": "e4bc17560c71fa50229e87313767b93d",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/wobbly/cardshade.ts": {
-    "mtime": 1797787608.4274766,
-    "seen": 1797823986.5930452,
+    "mtime": 1798188485.8668091,
+    "seen": 1798189708.7030392,
     "ast_hash": "67f34907558dea57540d3aae712cbc7c",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/wobbly/cast.ts": {
-    "mtime": 1797787822.7876863,
-    "seen": 1797823986.5930464,
+    "mtime": 1798188485.8668091,
+    "seen": 1798189708.7030406,
     "ast_hash": "4a9594898878f7e5c111f790e31f9249",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/wobbly/grade.ts": {
-    "mtime": 1797787608.4276612,
-    "seen": 1797823986.5930476,
+    "mtime": 1798188485.8668091,
+    "seen": 1798189708.7030416,
     "ast_hash": "02e3f7e9c7fd49e2fdce0b1ad2d13799",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/wobbly/ink.ts": {
-    "mtime": 1797787608.427764,
-    "seen": 1797823986.5930486,
+    "mtime": 1798188485.8668091,
+    "seen": 1798189708.7030427,
     "ast_hash": "4094eb732370b118e21406a8ba281bb2",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/wobbly/lensblur.ts": {
-    "mtime": 1797787608.4278486,
-    "seen": 1797823986.5930498,
+    "mtime": 1798188485.8668091,
+    "seen": 1798189708.7030442,
     "ast_hash": "cd2910be8cb78070355ac907183ae4b0",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/wobbly/lights.ts": {
-    "mtime": 1797787608.4279718,
-    "seen": 1797823986.5930505,
+    "mtime": 1798188485.8668091,
+    "seen": 1798189708.7030451,
     "ast_hash": "9b63c4ebe4a39b434fb0c2026b5964d4",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/wobbly/paint.ts": {
-    "mtime": 1797787608.4279926,
-    "seen": 1797823986.5930517,
+    "mtime": 1798188485.8668091,
+    "seen": 1798189708.7030466,
     "ast_hash": "b497b5128fae1d3afd113fb24cd66112",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/wobbly/shade.ts": {
-    "mtime": 1797787608.4280822,
-    "seen": 1797823986.593053,
+    "mtime": 1798188485.8668091,
+    "seen": 1798189708.7030482,
     "ast_hash": "84dfa610f5010eea30f85419b124a978",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/wobbly/story.ts": {
-    "mtime": 1797787711.9756007,
-    "seen": 1797823986.5930543,
+    "mtime": 1798188485.8668091,
+    "seen": 1798189708.7030492,
     "ast_hash": "70e676c1b93eebe10dd30967c945b678",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/wobbly/timing.json": {
-    "mtime": 1797787631.0206969,
-    "seen": 1797823986.5930555,
+    "mtime": 1798188485.8668091,
+    "seen": 1798189708.7030501,
     "ast_hash": "ec2796b52f93ae5dbfdbb4e03f84d7fa",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/wobbly/toon.ts": {
-    "mtime": 1797787608.4281507,
-    "seen": 1797823986.5930567,
+    "mtime": 1798188485.8668091,
+    "seen": 1798189708.7030518,
     "ast_hash": "9a0894343c126de5c8632ada03180ace",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/wobbly/world.ts": {
-    "mtime": 1797787948.9846323,
-    "seen": 1797823986.5930574,
+    "mtime": 1798188485.8668091,
+    "seen": 1798189708.703053,
     "ast_hash": "d8072c904b1a2e8090e9489f2ae2cc33",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/cambio.js": {
-    "mtime": 1797823793.551882,
-    "seen": 1797823986.5930712,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.703072,
     "ast_hash": "d74d49e2317885925364c73fa7cbb7a0",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/freio.js": {
-    "mtime": 1797823553.9611535,
-    "seen": 1797823986.5930762,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.703082,
     "ast_hash": "81b62129ebe2fab3963cc0bcc8d4f530",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/toon_wobbly.py": {
-    "mtime": 1797787604.9915967,
-    "seen": 1797823986.5932395,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7033167,
     "ast_hash": "d4587f82101f06b7004b520e53ee47df",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_cambio.py": {
-    "mtime": 1797823821.1803882,
-    "seen": 1797823986.5932443,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7033236,
     "ast_hash": "8cb5ee877e8a75152738e15ded0ef9b3",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_freio.py": {
-    "mtime": 1797823625.5839765,
-    "seen": 1797823986.5932496,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7033346,
     "ast_hash": "4389e9470b37dbab4037567912b466bf",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-21.md": {
-    "mtime": 1797843898.5723357,
-    "seen": 1797844129.2782965,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034795,
     "ast_hash": "897e472a74c5fd065ab06ad6ad2ede4f",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/onibus/Onibus.tsx": {
-    "mtime": 1797824222.2033503,
-    "seen": 1797826348.88517,
+    "mtime": 1798188485.864567,
+    "seen": 1798189708.7030172,
     "ast_hash": "75a6c38923566f88d3b3b8933f0dc374",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/onibus/build.ts": {
-    "mtime": 1797824026.8125424,
-    "seen": 1797826348.8851717,
+    "mtime": 1798188485.8657568,
+    "seen": 1798189708.703019,
     "ast_hash": "e4bc17560c71fa50229e87313767b93d",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/onibus/cardshade.ts": {
-    "mtime": 1797824026.8126683,
-    "seen": 1797826348.885173,
+    "mtime": 1798188485.8657568,
+    "seen": 1798189708.7030208,
     "ast_hash": "67f34907558dea57540d3aae712cbc7c",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/onibus/cast.ts": {
-    "mtime": 1797824422.8464346,
-    "seen": 1797826348.885174,
+    "mtime": 1798188485.8657568,
+    "seen": 1798189708.703022,
     "ast_hash": "1978e2641d8ea33a4650f3022f4be22d",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/onibus/grade.ts": {
-    "mtime": 1797824026.8126986,
-    "seen": 1797826348.885175,
+    "mtime": 1798188485.8657568,
+    "seen": 1798189708.7030234,
     "ast_hash": "02e3f7e9c7fd49e2fdce0b1ad2d13799",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/onibus/ink.ts": {
-    "mtime": 1797824026.8127155,
-    "seen": 1797826348.8851762,
+    "mtime": 1798188485.8657568,
+    "seen": 1798189708.7030246,
     "ast_hash": "4094eb732370b118e21406a8ba281bb2",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/onibus/lensblur.ts": {
-    "mtime": 1797824026.8127325,
-    "seen": 1797826348.8851774,
+    "mtime": 1798188485.8657568,
+    "seen": 1798189708.7030258,
     "ast_hash": "cd2910be8cb78070355ac907183ae4b0",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/onibus/lights.ts": {
-    "mtime": 1797824026.8127441,
-    "seen": 1797826348.8851783,
+    "mtime": 1798188485.8657568,
+    "seen": 1798189708.7030272,
     "ast_hash": "9b63c4ebe4a39b434fb0c2026b5964d4",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/onibus/paint.ts": {
-    "mtime": 1797824026.812758,
-    "seen": 1797826348.885179,
+    "mtime": 1798188485.8657568,
+    "seen": 1798189708.703029,
     "ast_hash": "b497b5128fae1d3afd113fb24cd66112",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/onibus/shade.ts": {
-    "mtime": 1797824026.8128846,
-    "seen": 1797826348.88518,
+    "mtime": 1798188485.8657568,
+    "seen": 1798189708.7030306,
     "ast_hash": "84dfa610f5010eea30f85419b124a978",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/onibus/story.ts": {
-    "mtime": 1797824422.8468282,
-    "seen": 1797826348.885181,
+    "mtime": 1798188485.8657568,
+    "seen": 1798189708.7030318,
     "ast_hash": "23e137d78997491ac0d665d13e1b36cb",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/onibus/timing.json": {
-    "mtime": 1797824036.8336074,
-    "seen": 1797826348.8851817,
+    "mtime": 1798188485.8657568,
+    "seen": 1798189708.7030327,
     "ast_hash": "c1363fbf4f7b44f843fbdedfcdd8faa1",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/onibus/toon.ts": {
-    "mtime": 1797824026.8129213,
-    "seen": 1797826348.8851824,
+    "mtime": 1798188485.8657568,
+    "seen": 1798189708.7030342,
     "ast_hash": "9a0894343c126de5c8632ada03180ace",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/onibus/world.ts": {
-    "mtime": 1797824345.101668,
-    "seen": 1797826348.8851833,
+    "mtime": 1798188485.8657568,
+    "seen": 1798189708.703035,
     "ast_hash": "74ad8ee8831713219072b6fd3f61dfa8",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/toon_onibus.py": {
-    "mtime": 1797824026.807858,
-    "seen": 1797826348.885391,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.7033155,
     "ast_hash": "e90acb46c24f304e903207b4034a71cc",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/embreagem.js": {
-    "mtime": 1797843138.0940816,
-    "seen": 1797844129.277499,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.703077,
     "ast_hash": "e6487483a4a4a8effdd2e0d19df4ea9d",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/estrada.js": {
-    "mtime": 1797843376.6853893,
-    "seen": 1797844129.2775035,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7030785,
     "ast_hash": "6a478a189a4686d208b9e011ceac6139",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/portaavioes.js": {
-    "mtime": 1797843585.213256,
-    "seen": 1797844129.2775254,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7030966,
     "ast_hash": "9b5d3d48cdde3238f6777b462c8c976d",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_embreagem.py": {
-    "mtime": 1797843138.0944016,
-    "seen": 1797844129.2779984,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7033296,
     "ast_hash": "8e01392444d028147f7dd3f0c1e31655",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_estrada.py": {
-    "mtime": 1797843388.9209874,
-    "seen": 1797844129.2780108,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7033308,
     "ast_hash": "b03f8ae21d884053059aef76e2aa49da",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_portaavioes.py": {
-    "mtime": 1797843871.8536353,
-    "seen": 1797844129.2780757,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.703347,
     "ast_hash": "a8ce4127033afc6e4d64837f98733c8f",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/carroagua.js": {
-    "mtime": 1797929688.7650282,
-    "seen": 1797929926.74981,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7030733,
     "ast_hash": "163af5efdaa77496d343a9df9161f1fc",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/navio.js": {
-    "mtime": 1797929479.4828944,
-    "seen": 1797929926.749827,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7030907,
     "ast_hash": "493275dfdfd0307d2840c65423ded1f3",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_carroagua.py": {
-    "mtime": 1797929688.7654138,
-    "seen": 1797929926.7500563,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.703325,
     "ast_hash": "e370479d8b71401aa82f68a258e22632",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_navio.py": {
-    "mtime": 1797929479.483146,
-    "seen": 1797929926.7500706,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.703342,
     "ast_hash": "c97e612c769013334d99f98f9da27fce",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-22.md": {
-    "mtime": 1797929917.914705,
-    "seen": 1797929926.7502089,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034805,
     "ast_hash": "dd60796f0ec7f689b9baa1b61b2fac25",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/gelo/Gelo.tsx": {
-    "mtime": 1798015948.3599427,
-    "seen": 1798019267.4969656,
+    "mtime": 1798188485.8628058,
+    "seen": 1798189708.702995,
     "ast_hash": "2d0416e9ce2b93f43915602b153dc985",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/gelo/build.ts": {
-    "mtime": 1798015948.3564289,
-    "seen": 1798019267.4969666,
+    "mtime": 1798188485.864567,
+    "seen": 1798189708.7029967,
     "ast_hash": "e4bc17560c71fa50229e87313767b93d",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/gelo/cardshade.ts": {
-    "mtime": 1798015948.3564522,
-    "seen": 1798019267.4969678,
+    "mtime": 1798188485.864567,
+    "seen": 1798189708.7029986,
     "ast_hash": "67f34907558dea57540d3aae712cbc7c",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/gelo/cast.ts": {
-    "mtime": 1798018328.3903599,
-    "seen": 1798019267.4969685,
+    "mtime": 1798188485.864567,
+    "seen": 1798189708.703,
     "ast_hash": "4b68392d10040ebfe1c093b90d78f7cc",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/gelo/grade.ts": {
-    "mtime": 1798015948.3564646,
-    "seen": 1798019267.4969695,
+    "mtime": 1798188485.864567,
+    "seen": 1798189708.7030013,
     "ast_hash": "02e3f7e9c7fd49e2fdce0b1ad2d13799",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/gelo/ink.ts": {
-    "mtime": 1798015948.3564878,
-    "seen": 1798019267.496971,
+    "mtime": 1798188485.864567,
+    "seen": 1798189708.7030032,
     "ast_hash": "4094eb732370b118e21406a8ba281bb2",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/gelo/lensblur.ts": {
-    "mtime": 1798015948.356502,
-    "seen": 1798019267.4969723,
+    "mtime": 1798188485.864567,
+    "seen": 1798189708.703005,
     "ast_hash": "cd2910be8cb78070355ac907183ae4b0",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/gelo/lights.ts": {
-    "mtime": 1798015948.3565114,
-    "seen": 1798019267.4969733,
+    "mtime": 1798188485.864567,
+    "seen": 1798189708.7030067,
     "ast_hash": "9b63c4ebe4a39b434fb0c2026b5964d4",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/gelo/paint.ts": {
-    "mtime": 1798015948.356522,
-    "seen": 1798019267.4969747,
+    "mtime": 1798188485.864567,
+    "seen": 1798189708.703008,
     "ast_hash": "b497b5128fae1d3afd113fb24cd66112",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/gelo/shade.ts": {
-    "mtime": 1798015948.3565419,
-    "seen": 1798019267.496976,
+    "mtime": 1798188485.864567,
+    "seen": 1798189708.7030096,
     "ast_hash": "84dfa610f5010eea30f85419b124a978",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/gelo/story.ts": {
-    "mtime": 1798018288.5889258,
-    "seen": 1798019267.4969769,
+    "mtime": 1798188485.864567,
+    "seen": 1798189708.703011,
     "ast_hash": "a32b49429e2c9cbc1664060d062ad4e8",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/gelo/timing.json": {
-    "mtime": 1798015981.0479515,
-    "seen": 1798019267.4969776,
+    "mtime": 1798188485.864567,
+    "seen": 1798189708.7030125,
     "ast_hash": "ca425dc3b1cb6e808bc3061a770bf86f",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/gelo/toon.ts": {
-    "mtime": 1798016054.5688214,
-    "seen": 1798019267.496979,
+    "mtime": 1798188485.864567,
+    "seen": 1798189708.703014,
     "ast_hash": "60fbafe7904ee32baa8c7362290cc042",
     "semantic_hash": ""
   },
   "shorts/cartoon/src/videos/gelo/world.ts": {
-    "mtime": 1798016293.4759498,
-    "seen": 1798019267.4969802,
+    "mtime": 1798188485.864567,
+    "seen": 1798189708.7030153,
     "ast_hash": "11c45abd7b9113db55d36b5c87848e7b",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/airbag.js": {
-    "mtime": 1798016418.7299006,
-    "seen": 1798019267.4970279,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7030606,
     "ast_hash": "c0da9c168e2cf9850119e13082ca6fc9",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/ferrovia.js": {
-    "mtime": 1798015882.7200024,
-    "seen": 1798019267.4970412,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7030797,
     "ast_hash": "6733ac70fd347bb851085e7f0217b382",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/toon_gelo.py": {
-    "mtime": 1798015962.5111969,
-    "seen": 1798019267.4971974,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.703314,
     "ast_hash": "0d5ce40f763555a9b692b75ca591fe94",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_airbag.py": {
-    "mtime": 1798016418.7301178,
-    "seen": 1798019267.4972014,
+    "mtime": 1798188486.3854823,
+    "seen": 1798189708.703319,
     "ast_hash": "1982c4094307587b03a691c9e9cca82f",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_ferrovia.py": {
-    "mtime": 1798015882.7208152,
-    "seen": 1798019267.497213,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7033324,
     "ast_hash": "7d1641b4479d5131adb2e2bd9cf37c7d",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-23.md": {
-    "mtime": 1798016562.5534415,
-    "seen": 1798019267.4973106,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.703482,
     "ast_hash": "0e10db86ecf71f3b3c981fbe16aed065",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/luzes.js": {
-    "mtime": 1798102303.5226371,
-    "seen": 1798103236.3260665,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7030845,
     "ast_hash": "31d62b6d75f204661732898df621f11a",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/moto.js": {
-    "mtime": 1798102439.754645,
-    "seen": 1798103236.3260689,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7030861,
     "ast_hash": "376444919aa4199f9340bb5268e2520a",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/motor4.js": {
-    "mtime": 1798102210.8523314,
-    "seen": 1798103236.326072,
+    "mtime": 1798188486.3829906,
+    "seen": 1798189708.7030892,
     "ast_hash": "3ebffa38848a9cf12b6e15af517bb032",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_luzes.py": {
-    "mtime": 1798102381.6666281,
-    "seen": 1798103236.3263338,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7033372,
     "ast_hash": "002fa0dd0c2cc2eaebe6eb921d3fc3e1",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_moto.py": {
-    "mtime": 1798102996.8096936,
-    "seen": 1798103236.326335,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7033381,
     "ast_hash": "0e15528b9977e05ca9edf405b8cfd01c",
     "semantic_hash": ""
   },
   "shorts/pipeline/episodes/tres_motor4.py": {
-    "mtime": 1798102253.637204,
-    "seen": 1798103236.3263378,
+    "mtime": 1798188486.3894823,
+    "seen": 1798189708.7033408,
     "ast_hash": "c8f42c59d5fe5e6efb5fd74910f0e9c2",
     "semantic_hash": ""
   },
   "shorts/tendencias/2026-12-24.md": {
-    "mtime": 1798103225.6920514,
-    "seen": 1798103236.3265002,
+    "mtime": 1798188486.3936753,
+    "seen": 1798189708.7034829,
     "ast_hash": "a847f78af02899b1a9d724d08ec89841",
     "semantic_hash": ""
   },
+  "shorts/pipeline/cenas3d/asa.js": {
+    "mtime": 1798188797.3141217,
+    "seen": 1798189708.7030647,
+    "ast_hash": "8147a6418c3c2c7712f681d6877b5d66",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/suspensao.js": {
+    "mtime": 1798189283.3475826,
+    "seen": 1798189708.7031014,
+    "ast_hash": "f5dd631b8bfb6b6cb9f47243c5ec97fc",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/tuneis.js": {
+    "mtime": 1798189297.779314,
+    "seen": 1798189708.7031052,
+    "ast_hash": "e4c624949942b014729fc4223801e77c",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_suspensao.py": {
+    "mtime": 1798189453.5699008,
+    "seen": 1798189708.7033515,
+    "ast_hash": "3a3aa5c853db84bd1ab264fd96db94ec",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_tuneis.py": {
+    "mtime": 1798189406.2115421,
+    "seen": 1798189708.7033567,
+    "ast_hash": "aced095e36d2c5971ddf6942cfe2e2ba",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_voo.py": {
+    "mtime": 1798188821.6976113,
+    "seen": 1798189708.70336,
+    "ast_hash": "e624f0705a7dc3722b361ef87687e9dc",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/fluxo_asa.py": {
+    "mtime": 1798188676.5492623,
+    "seen": 1798189708.7033613,
+    "ast_hash": "4dca4d43f575de7f8de51d99b43c5433",
+    "semantic_hash": ""
+  },
+  "shorts/tendencias/2026-12-25.md": {
+    "mtime": 1798189703.9696157,
+    "seen": 1798189708.7034838,
+    "ast_hash": "270dd80f0f08bf9e6c3601bd5866e1ac",
+    "semantic_hash": ""
+  },
   "shorts/cartoon/package-lock.json": {
-    "mtime": 1797782710.400871,
-    "seen": 1797823986.593349,
+    "mtime": 1798188485.8620162,
+    "seen": 1798189708.7034853,
     "ast_hash": "4eedce5f532147e21f43d2d7046a3c68",
     "semantic_hash": ""
   }
