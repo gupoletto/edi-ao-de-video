@@ -228,9 +228,9 @@
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/helicoptero.js": {
-    "mtime": 1798188486.3829906,
-    "seen": 1798189708.7030833,
-    "ast_hash": "8520d020a2ecc13147924770cde349ab",
+    "mtime": 1798275221.9448686,
+    "seen": 1798275960.1226826,
+    "ast_hash": "1126ae131ef6eec1339268e227f2c517",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/motor.js": {
@@ -852,15 +852,15 @@
     "semantic_hash": ""
   },
   "shorts/ROTINA.md": {
-    "mtime": 1798188485.8613675,
-    "seen": 1798189708.7034018,
-    "ast_hash": "99c6def0a7f113b97004de7270e2c6a6",
+    "mtime": 1798275955.4458003,
+    "seen": 1798275960.1229181,
+    "ast_hash": "9c0827ec11a7f236e017163f88d6369c",
     "semantic_hash": ""
   },
   "shorts/TOPICOS.md": {
-    "mtime": 1798189703.9653986,
-    "seen": 1798189708.7034032,
-    "ast_hash": "ee1a9a1dad01441601e1150f7b8fd68b",
+    "mtime": 1798275798.8536289,
+    "seen": 1798275960.122919,
+    "ast_hash": "885ea1e95cef03757e1a769629b6e977",
     "semantic_hash": ""
   },
   "shorts/gta6/permissoes.md": {
@@ -870,9 +870,9 @@
     "semantic_hash": ""
   },
   "shorts/historico.md": {
-    "mtime": 1798189703.9495268,
-    "seen": 1798189708.7034073,
-    "ast_hash": "ff4f35122bc276f7c458c907e145b94f",
+    "mtime": 1798275818.4568417,
+    "seen": 1798275960.1229222,
+    "ast_hash": "9c29e3dcbc56dda5b9d192d10e711e1e",
     "semantic_hash": ""
   },
   "shorts/pipeline/README.md": {
@@ -2301,6 +2301,42 @@
     "mtime": 1798189703.9696157,
     "seen": 1798189708.7034838,
     "ast_hash": "270dd80f0f08bf9e6c3601bd5866e1ac",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/diferencial.js": {
+    "mtime": 1798275528.3184655,
+    "seen": 1798275960.1226711,
+    "ast_hash": "4880dd344924fb03294e6f7cb9fb5969",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/guindaste.js": {
+    "mtime": 1798275742.7740562,
+    "seen": 1798275960.1226814,
+    "ast_hash": "569c3b50932b2fcabac78c128d24ff47",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_diferencial.py": {
+    "mtime": 1798275519.8318965,
+    "seen": 1798275960.1228583,
+    "ast_hash": "d93578596df8a48c48d83b8f1d290dd1",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_guindaste.py": {
+    "mtime": 1798275742.7737405,
+    "seen": 1798275960.1228666,
+    "ast_hash": "c7f948a855a2f52403266fff8b28b85f",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_helivoo.py": {
+    "mtime": 1798275245.8749967,
+    "seen": 1798275960.1228688,
+    "ast_hash": "1f77ce66da28e1559151c130d1e3e3df",
+    "semantic_hash": ""
+  },
+  "shorts/tendencias/2026-12-26.md": {
+    "mtime": 1798275818.4568417,
+    "seen": 1798275960.122983,
+    "ast_hash": "2509d3695a20da7b02862e8d8499b253",
     "semantic_hash": ""
   },
   "shorts/cartoon/package-lock.json": {

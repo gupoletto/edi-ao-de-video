@@ -1,8 +1,44 @@
 # Top 10 tópicos em alta + agenda da semana
 
 > Arquivo vivo: a rotina diária o atualiza (ranking completo todo domingo; troca no meio da semana se um tópico despencar).
-> Última atualização: **21/12/2026** (top 10 + cronograma 3D/cartoon, abaixo). Anterior: **20/12/2026** (revisão semanal). Anterior: **18/12/2026** (virada para 3D, agenda 19–25/12). Anterior: **13/12/2026** (agenda 14–20/12). Anterior: **06/12/2026** (agenda 07–13/12). Anterior: **22/11/2026** (agenda storytelling 23–29/11). Anterior: **15/11/2026** (ranking remedido e agenda 16–22/11). Anterior: **08/11/2026**: ranking remedido e agenda de 09–15/11 (fim do teste de 2/dia; comparação em
+> Última atualização: **27/12/2026** (revisão semanal: top 10 + cronograma 28/12–02/01). Anterior: **21/12/2026** (top 10 + cronograma 3D/cartoon). Anterior: **20/12/2026** (revisão semanal). Anterior: **18/12/2026** (virada para 3D, agenda 19–25/12). Anterior: **13/12/2026** (agenda 14–20/12). Anterior: **06/12/2026** (agenda 07–13/12). Anterior: **22/11/2026** (agenda storytelling 23–29/11). Anterior: **15/11/2026** (ranking remedido e agenda 16–22/11). Anterior: **08/11/2026**: ranking remedido e agenda de 09–15/11 (fim do teste de 2/dia; comparação em
 > `tendencias/2026-11-08.md`). Nicho estreitado em 31/10.
+
+## TOP 10 e CRONOGRAMA 28/12/2026–02/01/2027 (revisão semanal de 27/12)
+
+Semana 19–26/12 (metricas.py): **3D mediana 365 views** (15 vídeos), cartoon 320 (2), ranking 27 (2). Melhores:
+trilhos 739, ponte no rio 622, Wobbly 603, embreagem 549, porta do avião 533, carro na água 441, câmbio 430,
+moto 404 em 9 h. Fracos: luzes de Natal 20, Feira de Gelo 38, airbag 84. **Só 3D**, 3 por dia; cartoon só se uma
+história real muito forte aparecer.
+Retenção (--retencao): o vazamento mais comum é **aos 5–6 s, no corte do gancho para o 2º plano** (−14 a −32 pts).
+Correção desde 27/12: gancho curto (≤ 4 s) e **um único movimento de câmera contínuo**, sem corte seco nos primeiros
+8 s; o plano mais forte (o mecanismo aparecendo) cai entre 4 e 7 s.
+
+**Top 10 (mediana da busca, 30 dias, medido em 26/12):**
+
+| # | Tópico | Mediana | Ângulo |
+|---:|---|---:|---|
+| 1 | how do helicopters fly | 684k | ✅ 27/12 (pás = asas, passo coletivo, disco inclinado, rotor de cauda) |
+| 2 | how do tower cranes work | 176k | ✅ 27/12 (gaiola de escalada: ele cresce sozinho) |
+| 3 | how do hydraulics work | 168k | escavadeira: o braço levanta toneladas com óleo empurrado por cilindros |
+| 4 | how does a jet engine work | 165k | suga, comprime, explode, sopra (o de 05/11 já tem 50 dias; ângulo novo) |
+| 5 | how are skyscrapers built | 84k | fundação funda + núcleo de concreto que sobe antes do resto |
+| 6 | how does a differential work | 82k | ✅ 27/12 |
+| 7 | how does car steering work | 82k | pinhão e cremalheira; a roda de dentro vira mais (Ackermann) |
+| 8 | how does a nuclear reactor work | 46k | só ferve água: o calor da fissão gira uma turbina a vapor |
+| 9 | how do trains turn | 28k | rodas cônicas, sem diferencial: o trem se auto-centra |
+| 10 | what happens if a plane engine fails | 25k | bimotor voa com um só; o leme compensa |
+
+Reservas: elevators 23k, submarines 22k, turbo 18k. Fracos (não fazer): rockets land 3k, refrigerator 2k.
+
+| Dia | Vídeo 1 | Vídeo 2 (nobre) | Vídeo 3 |
+|---|---|---|---|
+| seg 28/12 | 3D hidráulica/escavadeira (17Z) | 3D motor a jato (20Z) | 3D direção do carro (29/12 00Z) |
+| ter 29/12 | 3D arranha-céu (17Z) | 3D como o trem faz curva (20Z) | 3D what if: motor do avião falha (30/12 00Z) |
+| qua 30/12 | remedir a fila (mais 5 candidatos) | — | — |
+| qui 31/12 | 1 vídeo sazonal de Ano-Novo se a busca passar de 50 mil (ex.: como fogos de artifício funcionam) | | |
+| sex 01/01 – sáb 02/01 | fila remedida na quarta | | |
+| dom 03/01 | revisão semanal | | |
 
 ## TOP 10 e CRONOGRAMA 21–27/12/2026 (refeito em 21/12, autonomia total dada pelo usuário)
 
@@ -37,7 +73,7 @@ Famílias em alta nos Shorts (mediana 30 dias): "what happens if animation" 3,7 
 | qui 24/12 | ✅ 3D trilhos sobre pedras (17:00Z, 437 mil) | ✅ cartoon Feira de Gelo do Tâmisa 1814 (20:00Z) | ✅ 3D airbag (25/12 00:00Z) |
 | sex 25/12 | ✅ 3D motor 4 cilindros (17:00Z, 915 mil) | ✅ 3D luzes de Natal: o shunt (20:00Z, Natal) | ✅ 3D moto: contra-esterço (26/12 00:00Z, 287 mil) |
 | sáb 26/12 | ✅ 3D suspensão (15:00Z, 157 mil) | ✅ 3D como o avião voa (19:00Z, 954 mil) | ✅ 3D tatuzão/túneis (27/12 00:00Z, 76 mil) |
-| dom 27/12 | revisão semanal + 3 vídeos do formato que liderar |
+| dom 27/12 | ✅ 3D diferencial (15:00Z, 82 mil) | ✅ 3D como o helicóptero voa (19:00Z, 684 mil) | ✅ 3D guindaste que cresce sozinho (28/12 00:00Z, 176 mil) |
 
 **22/12:** o cartoon Wobbly fez 379 views em 12 h (melhor início do canal) e os 3D de mecanismo em estúdio (freio 62, câmbio 92) começaram fracos. A partir de 24/12, tentar **1 cartoon por dia** no horário nobre (história real nova) e, nos 3D, preferir what if/megaobra com cenário.
 

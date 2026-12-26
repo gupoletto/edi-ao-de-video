@@ -36,6 +36,9 @@ como as coisas funcionam, copiando do nosso jeito o que está bombando, meta de 
    - degradê escuro no topo (`topo_escuro`) para o cabeçalho ler sobre céu claro;
    - cartões 2D acima do objeto (y de 420 a 700);
    - confira os quadros com `teste3d.py` e a zona segura antes de publicar.
+3b. **Retenção (revisão de 27/12):** o maior vazamento dos 3D era aos 5–6 s, no corte do gancho para o 2º plano.
+   Gancho de ≤ 4–5 s e **câmera contínua** (keyframes relativos ao objeto, sem corte seco nos primeiros 8 s); o plano
+   mais forte entra entre 4 e 7 s. Referências: `episodes/tres_diferencial.py` (um plano só) e `tres_helivoo.py`.
 4. **Título:** "What Happens If …? (3D)" ou "How Do They Build …? (3D)", com emoji. Duração de 20 a 28 s.
 5. **Tempo:** cada 3D renderiza em cerca de 2,5 min (SwiftShader). Para refazer só a parte 2D:
    `TRES_PASTA=/tmp/tres_xxxx python3 episodes/<ep>.py <saída>`.

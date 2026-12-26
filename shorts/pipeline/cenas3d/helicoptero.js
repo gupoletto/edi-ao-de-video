@@ -4,6 +4,9 @@
 // motor 0..1 (1 = ligado), eixoMotor (rad, eixo do lado do motor), roda 0..1 (1 = roda-livre desacoplada),
 // passo (rad, ângulo das pás), fluxo (-1 = ar descendo / +1 = ar subindo / 0 = nada), raiox 0..1, fumaça (s desde a
 // pane, <0 = não), poeira (s desde o toque, <0 = não), luzAlerta 0..1.
+// Opcionais (vídeo "como voa", 27/12): yaw (rad), inclina (rad, inclinação do disco; < 0 = para frente), sust 0..1
+// (seta de sustentação, inclina com o disco), giroRotor 0..1 / giroCorpo 0..1 (setas curvas: rotor anti-horário,
+// corpo horário), ventoCauda 0..1 (ar soprado pelo rotor de cauda).
 import * as A from 'http://cena.local/ambiente.js';
 
 const R = 5.5;   // raio do rotor principal (m)
@@ -110,14 +113,52 @@ window.montar = (THREE, cena, camera, r) => {
   S.poeira = new T.Points(pg, new T.PointsMaterial({color: 0xc9b48a, size: 0.35, transparent: true, opacity: 0.7, depthWrite: false}));
   S.poeira.frustumCulled = false; cena.add(S.poeira);
   S.pIni = []; for (let i = 0; i < nP; i++) S.pIni.push([A.aleat(), A.aleat(), A.aleat()]);
+  // ---------- extras do vídeo "como voa" ----------
+  const amar = new T.MeshStandardMaterial({color: 0xffd23c, emissive: 0xffb000, emissiveIntensity: 0.5, transparent: true, opacity: 0.95});
+  S.sust = new T.Group(); S.rotor.add(S.sust);
+  const hs = new T.Mesh(new T.CylinderGeometry(0.22, 0.22, 4.2, 14), amar); hs.position.y = 2.4; S.sust.add(hs);
+  const ps = new T.Mesh(new T.ConeGeometry(0.6, 1.3, 18), amar); ps.position.y = 5.1; S.sust.add(ps);
+  S.sust.visible = false;
+  const seta = (raio, cor, horario) => {   // seta curva deitada (270°)
+    const g = new T.Group(), m = new T.MeshStandardMaterial({color: cor, emissive: cor, emissiveIntensity: 0.45, transparent: true, opacity: 0.95});
+    const arco = new T.Mesh(new T.TorusGeometry(raio, 0.14, 10, 60, Math.PI * 1.5), m); g.add(arco);
+    const ponta = new T.Mesh(new T.ConeGeometry(0.38, 0.9, 14), m);
+    const a = horario ? 0 : Math.PI * 1.5;
+    ponta.position.set(raio * Math.cos(a), raio * Math.sin(a), 0); ponta.rotation.z = a + (horario ? Math.PI : 0); g.add(ponta);
+    g.rotation.x = -Math.PI / 2; g.visible = false; return g;
+  };
+  S.giroR = seta(R * 0.75, 0x47b6ff, false); S.giroR.position.set(-0.3, 4.9, 0); S.heli.add(S.giroR);
+  S.giroC = seta(4.4, 0xff4a3a, true); S.giroC.position.set(-1.2, 0.9, 0); S.heli.add(S.giroC);
+  const nV = 50; S.nV = nV;
+  S.vcMat = new T.MeshBasicMaterial({color: 0x9fd8ff, transparent: true, opacity: 0.9, depthWrite: false});
+  S.vc = new T.InstancedMesh(new T.ConeGeometry(0.1, 0.42, 8), S.vcMat, nV); S.vc.frustumCulled = false; S.heli.add(S.vc);
+  S.vcIni = []; for (let i = 0; i < nV; i++) S.vcIni.push([A.aleat(), A.aleat(), A.aleat()]);
+  S.vc.visible = false;
   window._S = S; window._cam = camera;
 };
 
 window.posar = (e) => {
   const S = window._S, cam = window._cam, T = S.T;
   S.heli.position.set(...e.pos);
-  S.heli.rotation.set(0, 0, e.pitch);
+  S.heli.rotation.order = 'YXZ'; S.heli.rotation.set(0, e.yaw || 0, e.pitch);
+  S.rotor.rotation.order = 'ZYX'; S.rotor.rotation.z = e.inclina || 0;
   S.rotor.rotation.y = e.rotor;
+  S.sust.visible = (e.sust || 0) > 0.02; S.sust.scale.set(1, Math.max(0.02, e.sust || 0), 1);
+  S.sust.rotation.y = -e.rotor;   // não gira com as pás
+  S.giroR.visible = (e.giroRotor || 0) > 0.02; S.giroR.scale.setScalar(Math.max(0.02, e.giroRotor || 0));
+  S.giroC.visible = (e.giroCorpo || 0) > 0.02; S.giroC.scale.setScalar(Math.max(0.02, e.giroCorpo || 0));
+  const vc = e.ventoCauda || 0;
+  S.vc.visible = vc > 0.02;
+  if (S.vc.visible) {
+    S.q.setFromAxisAngle(new T.Vector3(1, 0, 0), -Math.PI / 2);   // cone aponta para -z
+    for (let i = 0; i < S.nV; i++) {
+      const [a, b, c] = S.vcIni[i], ang = a * Math.PI * 2, rr = 0.75 * Math.sqrt(b);
+      const fase = (e.t * 1.6 + c) % 1, k = Math.sin(Math.PI * fase) * vc;
+      S.v.set(-7.6 + Math.cos(ang) * rr, 3.1 + Math.sin(ang) * rr, 0.1 - 4.5 * fase);
+      S.esc.set(k, k, k); S.m4.compose(S.v, S.q, S.esc); S.vc.setMatrixAt(i, S.m4);
+    }
+    S.vc.instanceMatrix.needsUpdate = true;
+  }
   S.pas.forEach(p => { p.rotation.x = e.passo; });
   S.cauda.rotation.z = e.cauda;
   // raio-x
