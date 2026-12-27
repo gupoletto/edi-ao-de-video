@@ -5,6 +5,9 @@
 //   fan / lp / hp (ângulos dos eixos), corte 0..1 (metade da carenagem some), fogo 0..1,
 //   ate (x local até onde o fluxo já chegou, de +3.6 a -4), bypass 0..1, nucleo 0..1, destaque ("fan" | "comp" |
 //   "comb" | "turb" | ""), pulso 0..1.
+// Opcionais (vídeo "como o motor a jato liga", 28/12): solo 0/1 (no pátio: pista, trem de pouso, terminal, sem
+//   nuvens), apu 0..1 (APU na cauda acesa + calor saindo), ar 0..1 (ar sangrado da APU correndo pelo duto até o
+//   motor), arFase (fase do fluxo no duto), faisca 0..1 (ignitores).
 const MOTOR = [3.4, -2.55, 6.6];   // centro do motor do lado da câmera (mundo)
 const ESC = 1.25;                    // escala do motor (unidades locais -> mundo)
 
@@ -210,6 +213,37 @@ window.montar = (THREE, cena, camera, r) => {
   S.part = [];
   for (let i = 0; i < N; i++) S.part.push({nucleo: aleat() < 0.32, fase: aleat(), ang: aleat() * Math.PI * 2, rr: aleat()});
 
+  // ---------- extras: pátio, trem de pouso, APU e duto de ar (só com e.solo) ----------
+  S.solo = new T.Group(); S.solo.visible = false; cena.add(S.solo);
+  const YCH = -5.0;
+  const pista = new T.Mesh(new T.PlaneGeometry(1600, 1600), new T.MeshStandardMaterial({color: 0x6d7178, roughness: 0.95}));
+  pista.rotation.x = -Math.PI / 2; pista.position.y = YCH; S.solo.add(pista);
+  const amareloL = new T.MeshBasicMaterial({color: 0xf2c94c});
+  for (let i = 0; i < 30; i++) { const l = new T.Mesh(new T.PlaneGeometry(4, 0.25), amareloL); l.rotation.x = -Math.PI / 2; l.position.set(-60 + i * 6, YCH + 0.01, 0); S.solo.add(l); }
+  const term = new T.Mesh(new T.BoxGeometry(260, 16, 30), new T.MeshStandardMaterial({color: 0xd9dde2, roughness: 0.6})); term.position.set(0, YCH + 8, -75); S.solo.add(term);
+  const vt = new T.Mesh(new T.BoxGeometry(260, 6, 0.3), new T.MeshStandardMaterial({color: 0x34506c, roughness: 0.15, metalness: 0.4})); vt.position.set(0, YCH + 9, -59.8); S.solo.add(vt);
+  S.trem = new T.Group(); S.aviao.add(S.trem); S.trem.visible = false;
+  const pneu = new T.MeshStandardMaterial({color: 0x1d1f23, roughness: 0.8});
+  const perna = (x, z, h) => {
+    const p = new T.Mesh(new T.CylinderGeometry(0.12, 0.12, h, 10), cinza); p.position.set(x, -1.6 - h / 2, z); S.trem.add(p);
+    for (const dz of [-0.35, 0.35]) { const w = new T.Mesh(new T.CylinderGeometry(0.55, 0.55, 0.4, 20), pneu); w.rotation.x = Math.PI / 2; w.position.set(x, YCH + 0.55, z + dz); S.trem.add(w); }
+  };
+  perna(12.5, 0, -1.6 - (YCH + 0.55)); perna(-1.5, 3.0, -1.6 - (YCH + 0.55)); perna(-1.5, -3.0, -1.6 - (YCH + 0.55));
+  // APU: brilho na cauda e calor saindo
+  S.apuMat = new T.MeshBasicMaterial({color: 0xff8a2a, transparent: true, opacity: 0, depthWrite: false, blending: T.AdditiveBlending});
+  S.apuGlow = new T.Mesh(new T.SphereGeometry(1.3, 24, 16), S.apuMat); S.apuGlow.scale.set(1.0, 0.5, 0.5); S.apuGlow.position.set(-15.6, 0.3, 0); S.aviao.add(S.apuGlow);
+  const nC = 60; S.nC = nC; S.cPos = new Float32Array(nC * 3);
+  const cg = new T.BufferGeometry(); cg.setAttribute('position', new T.BufferAttribute(S.cPos, 3));
+  S.calor = new T.Points(cg, new T.PointsMaterial({color: 0xffc58a, size: 0.35, transparent: true, opacity: 0.6, depthWrite: false})); S.calor.frustumCulled = false; S.aviao.add(S.calor);
+  // duto de ar sangrado: cauda -> barriga -> asa -> pilone -> motor
+  const caminho = [[-14.6, 0.2, 1.0], [-12, -0.7, 1.75], [-6, -1.0, 1.98], [-1.5, -1.05, 2.1], [1.2, -1.05, 4.0], [MOTOR[0] + 0.4, MOTOR[1] + 1.25, MOTOR[2]], [MOTOR[0] - 0.2, MOTOR[1] + 0.2, MOTOR[2]]].map(p => new T.Vector3(...p));
+  S.curva = new T.CatmullRomCurve3(caminho);
+  S.dutoMat = new T.MeshBasicMaterial({color: 0x47b6ff, transparent: true, opacity: 0, depthWrite: false});
+  S.duto = new T.Mesh(new T.TubeGeometry(S.curva, 200, 0.2, 12, false), S.dutoMat); S.aviao.add(S.duto);
+  const nD = 140; S.nD = nD; S.dPos = new Float32Array(nD * 3);
+  const dg = new T.BufferGeometry(); dg.setAttribute('position', new T.BufferAttribute(S.dPos, 3));
+  S.arDuto = new T.Points(dg, new T.PointsMaterial({color: 0xffffff, size: 0.3, transparent: true, opacity: 0.95, depthWrite: false})); S.arDuto.frustumCulled = false; S.aviao.add(S.arDuto);
+  S.vtmp = new T.Vector3();
   window._S = S; window._cam = camera;
 };
 
@@ -248,7 +282,25 @@ window.posar = (e) => {
     n.position.x = x;
   }
   S.aviao.rotation.x = e.rolagem;
-  S.aviao.position.y = 0.25 * Math.sin(e.t * 0.7);
+  S.aviao.position.y = e.solo ? 0 : 0.25 * Math.sin(e.t * 0.7);
+  S.solo.visible = !!e.solo; S.trem.visible = !!e.solo;
+  for (const n of S.nuvens) n.visible = !e.solo;
+  const apu = e.apu || 0, ar = e.ar || 0;
+  S.apuMat.opacity = 0.5 * apu * (0.8 + 0.2 * Math.sin(e.t * 9));
+  for (let i = 0; i < S.nC; i++) {
+    const f = ((i * 0.618) + e.t * 1.2) % 1, a = i * 2.399;
+    S.cPos[i * 3] = apu > 0.05 ? -16.2 - f * 4 : 0; S.cPos[i * 3 + 1] = apu > 0.05 ? 0.4 + Math.sin(a) * f * 0.6 + f * 0.5 : 1e4;
+    S.cPos[i * 3 + 2] = Math.cos(a) * f * 0.6;
+  }
+  S.calor.geometry.attributes.position.needsUpdate = true;
+  S.dutoMat.opacity = 0.75 * ar;
+  for (let i = 0; i < S.nD; i++) {
+    const u = ((i / S.nD) + (e.arFase || 0)) % 1;
+    if (ar < 0.05 || u > ar * 1.02) { S.dPos[i * 3 + 1] = 1e4; continue; }
+    S.curva.getPointAt(u, S.vtmp);
+    S.dPos[i * 3] = S.vtmp.x; S.dPos[i * 3 + 1] = S.vtmp.y + ((i * 37) % 10 - 5) * 0.012; S.dPos[i * 3 + 2] = S.vtmp.z + ((i * 53) % 10 - 5) * 0.012;
+  }
+  S.arDuto.geometry.attributes.position.needsUpdate = true;
   // corte: a constante sobe de "longe" até o centro do motor
   const zc = MOTOR[2] + (1 - e.corte) * 8;
   S.cortes[0].constant = zc; S.cortes[1].constant = e.corte > 0.01 ? MOTOR[2] + 0.02 : 1e4;

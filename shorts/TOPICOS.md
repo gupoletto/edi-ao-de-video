@@ -33,7 +33,7 @@ Reservas: elevators 23k, submarines 22k, turbo 18k. Fracos (não fazer): rockets
 
 | Dia | Vídeo 1 | Vídeo 2 (nobre) | Vídeo 3 |
 |---|---|---|---|
-| seg 28/12 | 3D hidráulica/escavadeira (17Z) | 3D motor a jato (20Z) | 3D direção do carro (29/12 00Z) |
+| seg 28/12 | ✅ 3D hidráulica/escavadeira (17Z, 168 mil) | ✅ 3D como o motor a jato liga (20Z, 91 mil; ângulo novo) | ✅ 3D direção do carro (29/12 00Z, 82 mil) |
 | ter 29/12 | 3D arranha-céu (17Z) | 3D como o trem faz curva (20Z) | 3D what if: motor do avião falha (30/12 00Z) |
 | qua 30/12 | remedir a fila (mais 5 candidatos) | — | — |
 | qui 31/12 | 1 vídeo sazonal de Ano-Novo se a busca passar de 50 mil (ex.: como fogos de artifício funcionam) | | |

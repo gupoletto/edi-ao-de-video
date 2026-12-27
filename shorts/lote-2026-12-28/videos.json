@@ -1,0 +1,31 @@
+{
+  "videos": [
+    {
+      "file": "tres_escavadeira.mp4",
+      "title": "How Excavators Lift Tons With Just Oil 🏗️ (Hydraulics Explained in 3D)",
+      "description": "This excavator arm can lift several tons, and the only thing pushing it is oil. A pump forces oil into a cylinder. Oil can't be squeezed, so the piston has to slide out. Here's the trick: push a thin piston, and one four times wider pushes back sixteen times harder, because the same pressure acts on sixteen times the area. Three cylinders work the boom, the arm and the bucket, and the operator just moves two joysticks.\nWould you try driving one? 👇\n\nhow do hydraulics work, how excavators work, hydraulic cylinder, pascal's law, heavy machinery, construction, 3d animation\n\nAnimation: Fun Stuff · Voiceover: AI voice.\n\n#shorts #excavator #3danimation #engineering",
+      "tags": ["how do hydraulics work", "how excavators work", "hydraulic cylinder", "pascal's law", "excavator", "heavy machinery", "construction", "3d animation"],
+      "categoryId": "28",
+      "publishAt": "2026-12-28T17:00:00Z",
+      "containsSyntheticMedia": false
+    },
+    {
+      "file": "tres_jatoliga.mp4",
+      "title": "How Does a Jet Engine Start? ✈️ (It Needs a Second Engine) (3D)",
+      "description": "A jet engine can't start itself. It needs help from a tiny second engine. Hidden in the tail is the APU, a little jet engine that blasts compressed air through a pipe to the main engine. That air spins a starter, which turns the engine's core faster and faster, with no fuel yet. At about a quarter speed, fuel sprays in and the igniters spark: light-off! Then the engine spins itself up to idle, the starter lets go, and the APU can rest.\nEver noticed the little engine in the tail? 👇\n\nhow does a jet engine start, APU, auxiliary power unit, jet engine starter, airplane engine start, aviation, 3d animation\n\nAnimation: Fun Stuff · Voiceover: AI voice.\n\n#shorts #aviation #3danimation #howitworks",
+      "tags": ["how does a jet engine start", "jet engine start", "APU", "auxiliary power unit", "jet engine", "airplane engine", "aviation", "3d animation"],
+      "categoryId": "28",
+      "publishAt": "2026-12-28T20:00:00Z",
+      "containsSyntheticMedia": false
+    },
+    {
+      "file": "tres_direcao.mp4",
+      "title": "How Car Steering Works (Why Your Front Wheels Turn Differently) 🚗 (3D)",
+      "description": "You turn a small wheel, and the whole front of your car follows. So what's in between? The steering column spins a small gear, the pinion, against a toothed bar called the rack. Spinning turns into sliding: the rack moves sideways, and tie rods push and pull the wheels. Here's the clever part: the inside wheel turns more, because it rides a tighter circle. Angled steering arms do that automatically, so your tires roll instead of scrubbing.\nEver noticed your front wheels turn differently? 👇\n\nhow does car steering work, rack and pinion, ackermann steering, tie rods, how cars turn, car mechanics, 3d animation\n\nAnimation: Fun Stuff · Voiceover: AI voice.\n\n#shorts #cars #3danimation #howitworks",
+      "tags": ["how does car steering work", "rack and pinion", "ackermann steering", "tie rods", "steering system", "how cars turn", "car mechanics", "3d animation"],
+      "categoryId": "28",
+      "publishAt": "2026-12-29T00:00:00Z",
+      "containsSyntheticMedia": false
+    }
+  ]
+}

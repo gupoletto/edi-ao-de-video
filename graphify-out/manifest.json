@@ -270,9 +270,9 @@
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/turbina.js": {
-    "mtime": 1798188486.3829906,
-    "seen": 1798189708.7031076,
-    "ast_hash": "69100f777010733fdbcc0bc699f53a5e",
+    "mtime": 1798361862.5435555,
+    "seen": 1798362313.4364343,
+    "ast_hash": "fc0a5df33e2a9fb56cf61cdd482a6697",
     "semantic_hash": ""
   },
   "shorts/pipeline/core.py": {
@@ -858,9 +858,9 @@
     "semantic_hash": ""
   },
   "shorts/TOPICOS.md": {
-    "mtime": 1798275798.8536289,
-    "seen": 1798275960.122919,
-    "ast_hash": "885ea1e95cef03757e1a769629b6e977",
+    "mtime": 1798362156.1735563,
+    "seen": 1798362313.436686,
+    "ast_hash": "98f3781c247eb12535ccc38246ceaf62",
     "semantic_hash": ""
   },
   "shorts/gta6/permissoes.md": {
@@ -870,9 +870,9 @@
     "semantic_hash": ""
   },
   "shorts/historico.md": {
-    "mtime": 1798275818.4568417,
-    "seen": 1798275960.1229222,
-    "ast_hash": "9c29e3dcbc56dda5b9d192d10e711e1e",
+    "mtime": 1798362156.153487,
+    "seen": 1798362313.4366899,
+    "ast_hash": "b265f286c516ec27200ebecfc3723fc6",
     "semantic_hash": ""
   },
   "shorts/pipeline/README.md": {
@@ -2337,6 +2337,42 @@
     "mtime": 1798275818.4568417,
     "seen": 1798275960.122983,
     "ast_hash": "2509d3695a20da7b02862e8d8499b253",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/direcao.js": {
+    "mtime": 1798361991.141477,
+    "seen": 1798362313.4363966,
+    "ast_hash": "19d7d54b82da7c640e4a3d9cecbdce61",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/escavadeira.js": {
+    "mtime": 1798361662.0645826,
+    "seen": 1798362313.4364028,
+    "ast_hash": "2ca90e7a7764aa0554cca002ab919be3",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_direcao.py": {
+    "mtime": 1798362111.6095042,
+    "seen": 1798362313.4366136,
+    "ast_hash": "f692ec751bed89d81553e2517e84eb84",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_escavadeira.py": {
+    "mtime": 1798361681.5082376,
+    "seen": 1798362313.436619,
+    "ast_hash": "047db3e68635f4284b4d42af4769072f",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_jatoliga.py": {
+    "mtime": 1798361898.937573,
+    "seen": 1798362313.4366286,
+    "ast_hash": "6448842f67c469260ed997ae49bd1929",
+    "semantic_hash": ""
+  },
+  "shorts/tendencias/2026-12-27.md": {
+    "mtime": 1798362156.1777475,
+    "seen": 1798362313.4367888,
+    "ast_hash": "bc51cc0ec84298988da1f0e7ff3c5dae",
     "semantic_hash": ""
   },
   "shorts/cartoon/package-lock.json": {
