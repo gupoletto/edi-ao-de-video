@@ -174,9 +174,9 @@
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/ambiente.js": {
-    "mtime": 1798188486.3829906,
-    "seen": 1798189708.703062,
-    "ast_hash": "289004551abfc72822bf737f51372258",
+    "mtime": 1798447927.3257365,
+    "seen": 1798448884.2997458,
+    "ast_hash": "359721348b056dbc6d5d900291152e9c",
     "semantic_hash": ""
   },
   "shorts/pipeline/cenas3d/ames.js": {
@@ -852,15 +852,15 @@
     "semantic_hash": ""
   },
   "shorts/ROTINA.md": {
-    "mtime": 1798275955.4458003,
-    "seen": 1798275960.1229181,
-    "ast_hash": "9c0827ec11a7f236e017163f88d6369c",
+    "mtime": 1798448333.2624652,
+    "seen": 1798448884.3000212,
+    "ast_hash": "ff78dc1be46d5f226954f54acab1d2d4",
     "semantic_hash": ""
   },
   "shorts/TOPICOS.md": {
-    "mtime": 1798362156.1735563,
-    "seen": 1798362313.436686,
-    "ast_hash": "98f3781c247eb12535ccc38246ceaf62",
+    "mtime": 1798448333.019877,
+    "seen": 1798448884.3000224,
+    "ast_hash": "7d86519550984c6a34b5497233db156f",
     "semantic_hash": ""
   },
   "shorts/gta6/permissoes.md": {
@@ -870,9 +870,9 @@
     "semantic_hash": ""
   },
   "shorts/historico.md": {
-    "mtime": 1798362156.153487,
-    "seen": 1798362313.4366899,
-    "ast_hash": "b265f286c516ec27200ebecfc3723fc6",
+    "mtime": 1798448333.0057511,
+    "seen": 1798448884.3000247,
+    "ast_hash": "37b9ec1b08dc215ad3ab5465e99700c7",
     "semantic_hash": ""
   },
   "shorts/pipeline/README.md": {
@@ -2373,6 +2373,54 @@
     "mtime": 1798362156.1777475,
     "seen": 1798362313.4367888,
     "ast_hash": "bc51cc0ec84298988da1f0e7ff3c5dae",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/reator.js": {
+    "mtime": 1798448051.9908485,
+    "seen": 1798448884.2997746,
+    "ast_hash": "8b79a0a7ac9a1967da8a2a6c2efc7789",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/torre.js": {
+    "mtime": 1798448051.9951062,
+    "seen": 1798448884.29978,
+    "ast_hash": "e1e72b94aba1017f0b50e07b4ad3ca77",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/trem_cone.js": {
+    "mtime": 1798448286.2015438,
+    "seen": 1798448884.2997808,
+    "ast_hash": "db1686fb8a99ba6af525ee403bf0eb18",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_bola.py": {
+    "mtime": 1798448250.7549736,
+    "seen": 1798448884.2999563,
+    "ast_hash": "38713f862161dd0401f454b444c0c73d",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_reator.py": {
+    "mtime": 1798448094.3794043,
+    "seen": 1798448884.2999856,
+    "ast_hash": "54a8ac1e408aca24d376ce3b0d1679c8",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_tremcone.py": {
+    "mtime": 1798448332.9814494,
+    "seen": 1798448884.2999914,
+    "ast_hash": "be2b17e5b8741cff19f771a22eb77cc9",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/plano.py": {
+    "mtime": 1798447799.9776113,
+    "seen": 1798448884.300002,
+    "ast_hash": "e2ea22010d4144015a31b831b8e1ab07",
+    "semantic_hash": ""
+  },
+  "shorts/tendencias/2026-12-28.md": {
+    "mtime": 1798448333.0057511,
+    "seen": 1798448884.3000798,
+    "ast_hash": "ee84c61ad37adec74b8d4a74cdcad2f4",
     "semantic_hash": ""
   },
   "shorts/cartoon/package-lock.json": {
