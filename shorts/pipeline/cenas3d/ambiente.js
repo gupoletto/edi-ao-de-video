@@ -133,3 +133,28 @@ export function morros(T, cena, {n = 14, dist = 380, cor = 0x7fa86a} = {}) {
     cena.add(m);
   }
 }
+
+export function reflexos(T, r, cena, {forca = 0.6, ceuC = 0xbfd6f2, chaoC = 0x3a3d44, luzC = 0xffffff} = {}) {
+  // mapa de reflexo simples (caixa com painéis de luz): sem ele os metais (metalness alto) saem quase pretos
+  const s = new T.Scene();
+  const cx = (w, h, d, x, y, z, cor, k = 1) => {
+    const m = new T.Mesh(new T.BoxGeometry(w, h, d), new T.MeshBasicMaterial({color: new T.Color(cor).multiplyScalar(k), side: T.DoubleSide}));
+    m.position.set(x, y, z); s.add(m);
+  };
+  cx(20, 0.1, 20, 0, -5, 0, chaoC); cx(20, 0.1, 20, 0, 8, 0, ceuC);
+  for (const [x, z, w, d] of [[-10, 0, 0.1, 20], [10, 0, 0.1, 20], [0, -10, 20, 0.1], [0, 10, 20, 0.1]]) cx(w, 14, d, x, 1, z, ceuC, 0.55);
+  cx(6, 0.1, 3, -2, 7.5, 3, luzC, 9); cx(0.1, 5, 3, 9.5, 2, 4, luzC, 5); cx(3, 5, 0.1, -5, 2, 9.5, luzC, 4);
+  const g = new T.PMREMGenerator(r);
+  cena.environment = g.fromScene(s, 0.04).texture;
+  cena.environmentIntensity = forca;
+  g.dispose();
+}
+
+export function brilho(T, cor, tam) {   // halo aditivo (sprite radial)
+  const c = document.createElement('canvas'); c.width = c.height = 128;
+  const x = c.getContext('2d'), g = x.createRadialGradient(64, 64, 0, 64, 64, 64);
+  g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(0.35, 'rgba(255,255,255,0.35)'); g.addColorStop(1, 'rgba(255,255,255,0)');
+  x.fillStyle = g; x.fillRect(0, 0, 128, 128);
+  const m = new T.SpriteMaterial({map: new T.CanvasTexture(c), color: cor, transparent: true, depthWrite: false, blending: T.AdditiveBlending});
+  const sp = new T.Sprite(m); sp.scale.setScalar(tam); return sp;
+}

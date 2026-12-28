@@ -39,6 +39,10 @@ como as coisas funcionam, copiando do nosso jeito o que está bombando, meta de 
 3b. **Retenção (revisão de 27/12):** o maior vazamento dos 3D era aos 5–6 s, no corte do gancho para o 2º plano.
    Gancho de ≤ 4–5 s e **câmera contínua** (keyframes relativos ao objeto, sem corte seco nos primeiros 8 s); o plano
    mais forte entra entre 4 e 7 s. Referências: `episodes/tres_diferencial.py` (um plano só) e `tres_helivoo.py`.
+3c. **Virada no título e no gancho (28/12):** os campeões contam algo que contraria o senso comum ("para virar à direita
+   você esterça à esquerda", 931). "How Does X Work?" puro fica em 36–265. Escreva a virada antes do roteiro.
+3d. **Código:** use `pipeline/plano.py` (`Plano`, `camera`, `ease`) e, nas cenas, `A.reflexos` e `A.brilho`.
+   Referências: `episodes/tres_reator.py`, `tres_tremcone.py`, `tres_bola.py`.
 4. **Título:** "What Happens If …? (3D)" ou "How Do They Build …? (3D)", com emoji. Duração de 20 a 28 s.
 5. **Tempo:** cada 3D renderiza em cerca de 2,5 min (SwiftShader). Para refazer só a parte 2D:
    `TRES_PASTA=/tmp/tres_xxxx python3 episodes/<ep>.py <saída>`.

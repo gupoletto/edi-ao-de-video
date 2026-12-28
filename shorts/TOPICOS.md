@@ -29,12 +29,14 @@ Correção desde 27/12: gancho curto (≤ 4 s) e **um único movimento de câmer
 | 9 | how do trains turn | 28k | rodas cônicas, sem diferencial: o trem se auto-centra |
 | 10 | what happens if a plane engine fails | 25k | bimotor voa com um só; o leme compensa |
 
+**Regra de 28/12:** título e gancho sempre com a **virada** do mecanismo (moto 931 e trilhos 743 contra 36–265 dos "How X works").
+
 Reservas: elevators 23k, submarines 22k, turbo 18k. Fracos (não fazer): rockets land 3k, refrigerator 2k.
 
 | Dia | Vídeo 1 | Vídeo 2 (nobre) | Vídeo 3 |
 |---|---|---|---|
 | seg 28/12 | ✅ 3D hidráulica/escavadeira (17Z, 168 mil) | ✅ 3D como o motor a jato liga (20Z, 91 mil; ângulo novo) | ✅ 3D direção do carro (29/12 00Z, 82 mil) |
-| ter 29/12 | 3D arranha-céu (17Z) | 3D como o trem faz curva (20Z) | 3D what if: motor do avião falha (30/12 00Z) |
+| ter 29/12 | ✅ 3D rodas do trem em cone (17Z, 47 mil) | ✅ 3D bola de 700 t no arranha-céu (20Z; outlier 1,9 mi) | ✅ 3D reator nuclear só ferve água (30/12 00Z, 46 mil; no lugar de "motor do avião falha", que caiu para 5 mil) |
 | qua 30/12 | remedir a fila (mais 5 candidatos) | — | — |
 | qui 31/12 | 1 vídeo sazonal de Ano-Novo se a busca passar de 50 mil (ex.: como fogos de artifício funcionam) | | |
 | sex 01/01 – sáb 02/01 | fila remedida na quarta | | |
