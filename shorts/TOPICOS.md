@@ -1,7 +1,7 @@
 # Top 10 tópicos em alta + agenda da semana
 
 > Arquivo vivo: a rotina diária o atualiza (ranking completo todo domingo; troca no meio da semana se um tópico despencar).
-> Última atualização: **27/12/2026** (revisão semanal: top 10 + cronograma 28/12–02/01). Anterior: **21/12/2026** (top 10 + cronograma 3D/cartoon). Anterior: **20/12/2026** (revisão semanal). Anterior: **18/12/2026** (virada para 3D, agenda 19–25/12). Anterior: **13/12/2026** (agenda 14–20/12). Anterior: **06/12/2026** (agenda 07–13/12). Anterior: **22/11/2026** (agenda storytelling 23–29/11). Anterior: **15/11/2026** (ranking remedido e agenda 16–22/11). Anterior: **08/11/2026**: ranking remedido e agenda de 09–15/11 (fim do teste de 2/dia; comparação em
+> Última atualização: **29/12/2026** (fila remedida, agenda até 01/01). Anterior: **27/12/2026** (revisão semanal: top 10 + cronograma 28/12–02/01). Anterior: **21/12/2026** (top 10 + cronograma 3D/cartoon). Anterior: **20/12/2026** (revisão semanal). Anterior: **18/12/2026** (virada para 3D, agenda 19–25/12). Anterior: **13/12/2026** (agenda 14–20/12). Anterior: **06/12/2026** (agenda 07–13/12). Anterior: **22/11/2026** (agenda storytelling 23–29/11). Anterior: **15/11/2026** (ranking remedido e agenda 16–22/11). Anterior: **08/11/2026**: ranking remedido e agenda de 09–15/11 (fim do teste de 2/dia; comparação em
 > `tendencias/2026-11-08.md`). Nicho estreitado em 31/10.
 
 ## TOP 10 e CRONOGRAMA 28/12/2026–02/01/2027 (revisão semanal de 27/12)
@@ -31,15 +31,17 @@ Correção desde 27/12: gancho curto (≤ 4 s) e **um único movimento de câmer
 
 **Regra de 28/12:** título e gancho sempre com a **virada** do mecanismo (moto 931 e trilhos 743 contra 36–265 dos "How X works").
 
+Remedição de 29/12: costura 306k, desvio de trem 124k, turbo 41k, combustível 31k, janela 23k; **fogos 1,5k (sem especial de Ano-Novo)**.
 Reservas: elevators 23k, submarines 22k, turbo 18k. Fracos (não fazer): rockets land 3k, refrigerator 2k.
 
 | Dia | Vídeo 1 | Vídeo 2 (nobre) | Vídeo 3 |
 |---|---|---|---|
 | seg 28/12 | ✅ 3D hidráulica/escavadeira (17Z, 168 mil) | ✅ 3D como o motor a jato liga (20Z, 91 mil; ângulo novo) | ✅ 3D direção do carro (29/12 00Z, 82 mil) |
 | ter 29/12 | ✅ 3D rodas do trem em cone (17Z, 47 mil) | ✅ 3D bola de 700 t no arranha-céu (20Z; outlier 1,9 mi) | ✅ 3D reator nuclear só ferve água (30/12 00Z, 46 mil; no lugar de "motor do avião falha", que caiu para 5 mil) |
-| qua 30/12 | remedir a fila (mais 5 candidatos) | — | — |
-| qui 31/12 | 1 vídeo sazonal de Ano-Novo se a busca passar de 50 mil (ex.: como fogos de artifício funcionam) | | |
-| sex 01/01 – sáb 02/01 | fila remedida na quarta | | |
+| qua 30/12 | ✅ 3D máquina de costura (17Z, 306 mil) | ✅ 3D avião jogando combustível fora (20Z, topo 10,8 mi) | ✅ 3D desvio de trem (31/12 00Z, 124 mil) |
+| qui 31/12 | 3D furinho da janela do avião (23 mil, topo 723 mil) | 3D por que o turbo faz "stu-tu-tu" (41 mil, outlier de comentários) | 3D assento ejetor (13 mil) ou escada rolante (topo 1,2 mi) |
+| sex 01/01 | 3D zíper (topo 1,4 mi) | 3D aviação com virada (medir no dia) | 3D elevador (23 mil) |
+| sáb 02/01 | fila remedida no dia | | |
 | dom 03/01 | revisão semanal | | |
 
 ## TOP 10 e CRONOGRAMA 21–27/12/2026 (refeito em 21/12, autonomia total dada pelo usuário)

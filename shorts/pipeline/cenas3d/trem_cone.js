@@ -14,13 +14,7 @@ const TAB = [];
 function pose(s) { const u = Math.min(TAB.length - 1.001, Math.max(0, (s - S0) / DS)), i = Math.floor(u), f = u - i, a = TAB[i], b = TAB[i + 1]; return [a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f, a[2] + (b[2] - a[2]) * f]; }
 const mundo = (s, x, y, z) => { const [px, pz, p] = pose(s); return [px + x * Math.cos(p) + z * Math.sin(p), y, pz - x * Math.sin(p) + z * Math.cos(p)]; };
 
-function varrer(T, perfil, s0, s1, passo, mat) {   // perfil fechado [[z, y]...] ao longo do caminho
-  const n = Math.ceil((s1 - s0) / passo), m = perfil.length, pos = [], idx = [];
-  for (let i = 0; i <= n; i++) for (const [z, y] of perfil) pos.push(...mundo(s0 + (s1 - s0) * i / n, 0, y, z));
-  for (let i = 0; i < n; i++) for (let j = 0; j < m; j++) { const a = i * m + j, b = i * m + (j + 1) % m; idx.push(a, b, a + m, b, b + m, a + m); }
-  let g = new T.BufferGeometry(); g.setAttribute('position', new T.Float32BufferAttribute(pos, 3)); g.setIndex(idx); g = g.toNonIndexed(); g.computeVertexNormals();
-  const o = new T.Mesh(g, mat); o.userData = {s0, s1, n, m}; mat.side = T.DoubleSide; return o;
-}
+const varrer = (T, ...a) => A.varrer(T, mundo, ...a);
 
 window.montar = (THREE, cena, camera, r) => {
   const T = THREE;
@@ -69,24 +63,10 @@ window.montar = (THREE, cena, camera, r) => {
   S.fa = new T.Points(fg, new T.PointsMaterial({color: 0xffc860, size: 0.022, transparent: true, depthWrite: false, blending: T.AdditiveBlending})); S.fa.frustumCulled = false; S.rod.add(S.fa); S.fb = A.brilho(T, 0xffa030, 0.45); S.fb.position.set(0, 0.0, ZT - 0.05); S.rod.add(S.fb);
   // ---------- trem ----------
   S.mt = []; const mm = (cor, o2 = {}) => { const m = std(cor, {transparent: true, ...o2}); S.mt.push([m, m.opacity]); return m; };
-  const verm = mm(0xd62f2a, {metalness: 0.35, roughness: 0.25}), cinza = mm(0xe9edf1, {metalness: 0.4, roughness: 0.3}), vid = mm(0x16202e, {metalness: 0.7, roughness: 0.08}), preto = mm(0x23272e, {roughness: 0.8}), farol = mm(0xfff4cf, {emissive: 0xfff0b8, emissiveIntensity: 2});
-  const secao = (k) => { const s = new T.Shape(), w = 1.42 * k, y0 = 0.75, y1 = 0.75 + 2.75 * k, q = 0.42 * k; s.moveTo(-w, y0); s.lineTo(w, y0); s.lineTo(w, y1 - q); s.quadraticCurveTo(w, y1, w - q, y1); s.lineTo(-w + q, y1); s.quadraticCurveTo(-w, y1, -w, y1 - q); s.closePath(); return s; };
+  const pecas = A.vagoes(T, mm);
   S.vag = [];
   for (let c = 0; c < 9; c++) {
-    const g = new T.Group(); cena.add(g); const L = 13.2, cab = c === 0;
-    const corpo = new T.Mesh(new T.ExtrudeGeometry(secao(1), {depth: cab ? L - 3.2 : L, bevelEnabled: false, curveSegments: 10}), cinza); corpo.rotation.y = Math.PI / 2; corpo.position.x = -L / 2; g.add(corpo);
-    if (cab) {   // frente aerodinâmica: casca contínua entre seções cada vez menores
-      const N = 40, q = secao(1).getSpacedPoints(140), m = q.length, pos = [], idx = [];
-      for (let i = 0; i <= N; i++) { const u = i / N, k = Math.max(0.03, Math.pow(1 - Math.pow(u, 2.3), 0.5)), x = L / 2 - 3.2 + 3.4 * u; for (const v of q) pos.push(x, 0.75 + (v.y - 0.75) * (0.42 + 0.58 * k) * (u > 0.999 ? 0.9 : 1) - 0.0 + 0.12 * (1 - k), v.x * (0.25 + 0.75 * k)); }
-      for (let i = 0; i < N; i++) for (let j = 0; j < m - 1; j++) { const c0 = i * m + j; idx.push(c0, c0 + m, c0 + 1, c0 + 1, c0 + m, c0 + m + 1); }
-      const cor = []; for (let i = 0; i <= N; i++) for (let j = 0; j < m; j++) { const y = pos[(i * m + j) * 3 + 1], z = Math.abs(pos[(i * m + j) * 3 + 2]), u = i / N, vd = u > 0.3 && u < 0.9 && y > 2.25 && z < 1.12; cor.push(...(vd ? [0.012, 0.02, 0.035] : y < 1.05 ? [0.75, 0.78, 0.8] : [0.66, 0.03, 0.025])); }
-      const cen = pos.length / 3; pos.push(L / 2 + 0.24, 1.35, 0); for (let j = 0; j < m - 1; j++) idx.push(N * m + j, cen, N * m + j + 1);
-      const g3 = new T.BufferGeometry(); g3.setAttribute('position', new T.Float32BufferAttribute(pos, 3)); cor.push(0.66, 0.03, 0.025); g3.setAttribute('color', new T.Float32BufferAttribute(cor, 3)); g3.setIndex(idx); g3.computeVertexNormals(); g.add(new T.Mesh(g3, mm(0xffffff, {vertexColors: true, side: T.DoubleSide, metalness: 0.35, roughness: 0.2})));
-      for (const z of [-0.72, 0.72]) { const f = new T.Mesh(new T.SphereGeometry(0.17, 16, 12), farol); f.position.set(L / 2 - 0.42, 1.3, z); g.add(f); } }
-    for (const z of [-1.43, 1.43]) { const w = new T.Mesh(new T.BoxGeometry(cab ? L - 4.4 : L - 0.8, 0.85, 0.03), vid); w.position.set(cab ? -1.7 : 0, 2.35, z); g.add(w); const f = new T.Mesh(new T.BoxGeometry(cab ? L - 3.2 : L, 0.42, 0.035), verm); f.position.set(cab ? -1.6 : 0, 1.35, z); g.add(f); }
-    if (!cab) { const fo = new T.Mesh(new T.BoxGeometry(0.5, 2.4, 2.5), preto); fo.position.set(L / 2 + 0.2, 2.0, 0); g.add(fo); }
-    for (const x of cab ? [-4.3] : [-4.3, 4.3]) { const q = new T.Mesh(new T.BoxGeometry(3.2, 0.45, 2.3), preto); q.position.set(x, 0.62, 0); g.add(q); for (const dx of [-1.1, 1.1]) for (const z of [-0.78, 0.78]) { const rd = new T.Mesh(new T.CylinderGeometry(0.46, 0.46, 0.13, 24), preto); rd.rotation.x = Math.PI / 2; rd.position.set(x + dx, 0.46, z); g.add(rd); } }
-    if (cab) { const q = new T.Mesh(new T.BoxGeometry(3.2, 0.4, 2.3), preto); q.position.set(3.2, 0.95, 0); g.add(q); }
+    const g = pecas(c === 0); cena.add(g); const cab = c === 0;
     S.vag.push({g, off: 4.2 - 13.8 * c - (c ? 0 : 0) - 6.6 + (cab ? 0 : 0)});
   }
 };
