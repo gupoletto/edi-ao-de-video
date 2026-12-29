@@ -26,7 +26,7 @@ BASE = 6.15        # altura do centro da fuselagem com o trem no chão
 
 def peso(t, T):
     """Toneladas americanas mostradas (mil lb / 2): 387 -> 277."""
-    return 387 - 110 * ease((t - T[2] - 2.6) / (T[4] - T[2] - 3.0))
+    return 387 - 110 * ease((t - T[3]) / (T[4] - T[3] - 1.4))
 
 
 def estado(t, T, segs):
