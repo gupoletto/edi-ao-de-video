@@ -68,3 +68,41 @@ class Plano:
     def preparo(self, segs, total):
         self.segs = segs
         self.filme.renderizar(segs, total)
+
+
+def projetar(cam, alvo, fov, p, w=1080, h=1920):
+    """Ponto 3D -> pixel do vídeo (mesma câmera do three.js), para etiquetas 2D presas a um objeto."""
+    import math
+
+    def sub(a, b):
+        return [x - y for x, y in zip(a, b)]
+
+    def norm(a):
+        n = math.sqrt(sum(x * x for x in a)) or 1.0
+        return [x / n for x in a]
+
+    def cruz(a, b):
+        return [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]]
+    f = norm(sub(alvo, cam))
+    r = norm(cruz(f, [0, 1, 0]))
+    u = cruz(r, f)
+    d = sub(p, cam)
+    x, y, z = (sum(a * b for a, b in zip(d, e)) for e in (r, u, f))
+    k = (h / 2) / math.tan(math.radians(fov) / 2)
+    return w / 2 + k * x / max(1e-3, z), h / 2 - k * y / max(1e-3, z)
+
+
+def etiqueta(ctx, texto, x, y, cor=(1, 1, 1), alfa=1.0, tam=36):
+    """Etiqueta com fundo escuro centrada em (x, y), presa à área segura dos Shorts (100 a 950 px)."""
+    if alfa <= 0.01:
+        return
+    ctx.select_font_face("Poppins ExtraBold", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_NORMAL)
+    ctx.set_font_size(tam)
+    w = ctx.text_extents(texto).x_advance
+    x = min(950 - w / 2 - 14, max(100 + w / 2 + 14, x))
+    ctx.set_source_rgba(0.03, 0.05, 0.10, 0.78 * alfa)
+    ctx.rectangle(x - w / 2 - 14, y - tam * 0.75, w + 28, tam * 1.5)
+    ctx.fill()
+    ctx.set_source_rgba(*cor, alfa)
+    ctx.move_to(x - w / 2, y + tam * 0.36)
+    ctx.show_text(texto)

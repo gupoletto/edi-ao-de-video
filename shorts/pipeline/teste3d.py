@@ -31,6 +31,11 @@ for j, t in enumerate(ts):
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, core.W, core.H); c = cairo.Context(surf)
     im.save(f'{S}/q.png'); fundo = cairo.ImageSurface.create_from_png(f'{S}/q.png')
     c.set_source_surface(fundo); c.paint()
+    extra = getattr(getattr(ep, 'P', None), 'extra', None)   # camada 2D dos episódios com plano.Plano
+    if extra:
+        import plano
+        ep.P.segs = segs
+        extra(c, t, plano.tempos(segs))
     core.draw_header(c, s.header); core.draw_captions(c, s, t - s.t0)
     surf.write_to_png(f'{S}/q.png')
     im = Image.alpha_composite(Image.open(f'{S}/q.png').convert('RGBA'), z).convert('RGB')
