@@ -20,11 +20,12 @@ from plano import Plano, camera, ease  # noqa: E402
 
 DT = 1 / 240
 _S = {}
+VOZ = 1.75      # s de narração por cima do som
 
 
 def _stututu():
-    """Som do refluxo: rajadas de ar cada vez mais lentas e fracas."""
-    n = int(1.5 * SR)
+    """Som do refluxo: rajadas de ar cada vez mais lentas; baixas sob a voz (até VOZ s), fortes depois dela."""
+    n = int(3.1 * SR)
     t = np.arange(n) / SR
     ruido = np.random.default_rng(4).standard_normal(n)
     esp = np.fft.rfft(ruido)
@@ -32,9 +33,10 @@ def _stututu():
     esp *= np.exp(-((f - 1100) / 900) ** 2) + 0.35 * np.exp(-((f - 320) / 160) ** 2)
     ar = np.fft.irfft(esp, n)
     ar /= np.abs(ar).max()
-    fase = np.cumsum(17 - 6 * t / 1.5) / SR
+    fase = 15 * t - 1.3 * t * t
     rajada = np.maximum(0, np.cos(2 * np.pi * fase)) ** 2.2
-    return (0.42 * ar * rajada * np.exp(-t * 1.5)).astype(np.float32)
+    vol = np.where(t < VOZ, 0.16, 0.62 * np.exp(-np.maximum(0, t - VOZ) * 0.9)) * np.clip((n / SR - t) / 0.15, 0, 1)
+    return (ar * rajada * vol).astype(np.float32)
 
 
 core.SFX["stututu"] = _stututu
@@ -62,8 +64,8 @@ def fases(t, T, solta):
             if v < 0:
                 vem += 0.42 * r * DT
             else:                       # refluxo: o ar vai e volta em solavancos (mesmo ritmo do som)
-                f = 17 * v - 2.0 * v * v
-                vem += (-0.30 * np.exp(-v * 1.4) * (1 + 1.9 * np.cos(2 * np.pi * f)) + 0.16 * ease((v - 1.4) / 0.8)) * DT
+                f = 15 * v - 1.3 * v * v
+                vem += (-0.24 * np.exp(-v * 0.35) * (1 + 1.9 * np.cos(2 * np.pi * f)) * (1 - ease((v - 2.9) / 0.4)) + 0.16 * ease((v - 3.0) / 0.5)) * DT
             man += (11.0 if x < solta else 11.0 - 5.0 * ease((x - solta) / 0.8)) * DT
         _S[k] = tab
     tab = _S[k]
@@ -72,10 +74,10 @@ def fases(t, T, solta):
 
 def estado(t, T, segs):
     s4 = segs[4]
-    solta = T[4] + s4.starts[1] - 0.15
+    solta = T[4] + s4.starts[1]
     a, vai, vem, man = fases(t, T, solta)
     v = t - solta
-    treme = 0.10 * np.exp(-max(0.0, v) * 1.6) * np.sin(2 * np.pi * 17 * v) if v > 0 else 0.0
+    treme = 0.08 * np.exp(-max(0.0, v) * 0.7) * np.sin(2 * np.pi * (15 * v - 1.3 * v * v)) if v > 0 else 0.0
     K = [(0.0, [-8.2, 1.6, 8.0], [-3.9, 0.0, 0.0]),
          (T[1] - 0.4, [-6.6, 2.0, 13.0], [-3.6, -0.1, 0.0]),
          (T[1] + 1.2, [-4.8, 9.0, 27.0], [-3.7, 7.2, 0.0]),
@@ -93,7 +95,7 @@ def estado(t, T, segs):
             "vem": float(vem), "man": float(man), "quente": 1.0 - (0.65 * ease(v / 0.6) if v > 0 else 0.0),
             "ar": 0.25 + 0.75 * ease((t - T[2] - 1.0) / 1.2),
             "forca": 0.12 + 0.88 * ease((t - T[3] - 1.7) / 1.2) - (0.8 * ease(v / 0.4) if v > 0 else 0.0),
-            "refluxo": (1.0 if v > 0 else 0.0) * float(np.exp(-max(0.0, v - 1.2) * 2)),
+            "refluxo": (1.0 if v > 0 else 0.0) * float(np.exp(-max(0.0, v - 2.9) * 6)),
             "brT": 1 - ease((t - T[2]) / 0.6),
             "brE": ease((t - T[2] - 0.1) / 0.4) * (1 - ease((t - T[2] - 2.2) / 0.6)),
             "brC": ease((t - T[2] - 1.6) / 0.6) * (1 - ease((t - T[3] - 0.6) / 0.6))}
@@ -109,7 +111,7 @@ P.seg(["That wheel shares a shaft with a second one,", "which sucks in fresh air
 P.seg(["More air burns more fuel, so every bang gets bigger.", "A small engine pulls like a big one."],
       {"big": "BIGGER BANG", "big_size": 88, "sub": "MORE AIR + MORE FUEL", "color": YELLOW}, tail=0.2)
 P.seg(["And when you let off the gas?", "The trapped air slams back through the wheel."],
-      {"big": "THAT SOUND", "sub": "AIR FLUTTERING BACK", "color": GREEN}, tail=1.1, sfx=[(1, 1.1, "stututu")])
+      {"big": "THAT SOUND", "sub": "AIR FLUTTERING BACK", "color": GREEN}, tail=1.35, sfx=[(1, 0.0, "stututu")])
 P.pergunta("Turbo, or no turbo?", "TURBO?")
 SEGMENTS, FILME = P.segs, P.filme
 
