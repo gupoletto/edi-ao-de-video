@@ -858,9 +858,9 @@
     "semantic_hash": ""
   },
   "shorts/TOPICOS.md": {
-    "mtime": 1798621138.8033056,
-    "seen": 1798621150.286784,
-    "ast_hash": "d3bf1de7f57e8546bcd9441d8b37af06",
+    "mtime": 1798707520.810783,
+    "seen": 1798707533.950864,
+    "ast_hash": "2aae1a154d87745b39dd026c9b9beef4",
     "semantic_hash": ""
   },
   "shorts/gta6/permissoes.md": {
@@ -2505,6 +2505,48 @@
     "mtime": 1798621138.8034236,
     "seen": 1798621150.2868536,
     "ast_hash": "b62fd986bb23513baa0f7bd26e76e52c",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/ancora.js": {
+    "mtime": 1798707515.7092977,
+    "seen": 1798707533.9504967,
+    "ast_hash": "79117848dcaaccc8c6f78c3ff87cb2cb",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/cadeado.js": {
+    "mtime": 1798707164.0529783,
+    "seen": 1798707533.9505112,
+    "ast_hash": "9443c54988eb8797175421adfb434909",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/rat.js": {
+    "mtime": 1798707307.0813901,
+    "seen": 1798707533.9505599,
+    "ast_hash": "717887097a637714e1317baf6ab20af2",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_ancora.py": {
+    "mtime": 1798707515.7096505,
+    "seen": 1798707533.9507616,
+    "ast_hash": "9f4b8c00467073c4b45e20b634ea92c7",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_cadeado.py": {
+    "mtime": 1798707164.0534503,
+    "seen": 1798707533.9507668,
+    "ast_hash": "54da81b3b553b500187a7c7767136f92",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_rat.py": {
+    "mtime": 1798707422.5851371,
+    "seen": 1798707533.95081,
+    "ast_hash": "0664de655fa43f0faec776bbf3ea614b",
+    "semantic_hash": ""
+  },
+  "shorts/tendencias/2026-12-31.md": {
+    "mtime": 1798707520.8110788,
+    "seen": 1798707533.9509487,
+    "ast_hash": "bb82fd5cf8780a044fb67d15a3ad2264",
     "semantic_hash": ""
   },
   "shorts/cartoon/package-lock.json": {
