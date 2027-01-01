@@ -858,9 +858,9 @@
     "semantic_hash": ""
   },
   "shorts/TOPICOS.md": {
-    "mtime": 1798707520.810783,
-    "seen": 1798707533.950864,
-    "ast_hash": "2aae1a154d87745b39dd026c9b9beef4",
+    "mtime": 1798793812.6542654,
+    "seen": 1798793826.5979073,
+    "ast_hash": "9a7c89ff1567fd7e845b7083ba35c1f0",
     "semantic_hash": ""
   },
   "shorts/gta6/permissoes.md": {
@@ -2547,6 +2547,48 @@
     "mtime": 1798707520.8110788,
     "seen": 1798707533.9509487,
     "ast_hash": "bb82fd5cf8780a044fb67d15a3ad2264",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/moeda.js": {
+    "mtime": 1798793432.4685128,
+    "seen": 1798793826.5976782,
+    "ast_hash": "af9a34e9b0050131aefd5fdc7873827b",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/pasta.js": {
+    "mtime": 1798793575.358194,
+    "seen": 1798793826.597684,
+    "ast_hash": "41a33c1438cf3fb4a785738008b09508",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/pista.js": {
+    "mtime": 1798793810.2521737,
+    "seen": 1798793826.597686,
+    "ast_hash": "b3954ae6f865ac04aed656bc2a5eec84",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_moeda.py": {
+    "mtime": 1798793572.0530937,
+    "seen": 1798793826.5978568,
+    "ast_hash": "52e60f42f97265847638adf62c43c2da",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_pasta.py": {
+    "mtime": 1798793672.06977,
+    "seen": 1798793826.597862,
+    "ast_hash": "d683a43a1969b4ea9cd0191460ba2d47",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_pista.py": {
+    "mtime": 1798793767.0863903,
+    "seen": 1798793826.5978637,
+    "ast_hash": "49bfceee207a44a6c06ba5ed29cf4f5b",
+    "semantic_hash": ""
+  },
+  "shorts/tendencias/2027-01-01.md": {
+    "mtime": 1798793812.654538,
+    "seen": 1798793826.5979679,
+    "ast_hash": "949c4124ffde1df6eca3357bbe513ff1",
     "semantic_hash": ""
   },
   "shorts/cartoon/package-lock.json": {

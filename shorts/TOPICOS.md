@@ -1,7 +1,7 @@
 # Top 10 tópicos em alta + agenda da semana
 
 > Arquivo vivo: a rotina diária o atualiza (ranking completo todo domingo; troca no meio da semana se um tópico despencar).
-> Última atualização: **31/12/2026** (sexta 01/01 produzida; sábado definido; elevador sai, já feito em 03/11). Anterior: **30/12/2026**. Anterior: **29/12/2026** (fila remedida, agenda até 01/01). Anterior: **27/12/2026** (revisão semanal: top 10 + cronograma 28/12–02/01). Anterior: **21/12/2026** (top 10 + cronograma 3D/cartoon). Anterior: **20/12/2026** (revisão semanal). Anterior: **18/12/2026** (virada para 3D, agenda 19–25/12). Anterior: **13/12/2026** (agenda 14–20/12). Anterior: **06/12/2026** (agenda 07–13/12). Anterior: **22/11/2026** (agenda storytelling 23–29/11). Anterior: **15/11/2026** (ranking remedido e agenda 16–22/11). Anterior: **08/11/2026**: ranking remedido e agenda de 09–15/11 (fim do teste de 2/dia; comparação em
+> Última atualização: **01/01/2027** (sábado 02/01 produzido; **objeto do dia a dia com virada** vira prioridade: escada rolante 1.181 em 16 h). Anterior: **31/12/2026** (sexta 01/01 produzida; sábado definido; elevador sai, já feito em 03/11). Anterior: **30/12/2026**. Anterior: **29/12/2026** (fila remedida, agenda até 01/01). Anterior: **27/12/2026** (revisão semanal: top 10 + cronograma 28/12–02/01). Anterior: **21/12/2026** (top 10 + cronograma 3D/cartoon). Anterior: **20/12/2026** (revisão semanal). Anterior: **18/12/2026** (virada para 3D, agenda 19–25/12). Anterior: **13/12/2026** (agenda 14–20/12). Anterior: **06/12/2026** (agenda 07–13/12). Anterior: **22/11/2026** (agenda storytelling 23–29/11). Anterior: **15/11/2026** (ranking remedido e agenda 16–22/11). Anterior: **08/11/2026**: ranking remedido e agenda de 09–15/11 (fim do teste de 2/dia; comparação em
 > `tendencias/2026-11-08.md`). Nicho estreitado em 31/10.
 
 ## TOP 10 e CRONOGRAMA 28/12/2026–02/01/2027 (revisão semanal de 27/12)
@@ -29,6 +29,11 @@ Correção desde 27/12: gancho curto (≤ 4 s) e **um único movimento de câmer
 | 9 | how do trains turn | 28k | rodas cônicas, sem diferencial: o trem se auto-centra |
 | 10 | what happens if a plane engine fails | 25k | bimotor voa com um só; o leme compensa |
 
+**Regra de 01/01:** priorize **objeto do dia a dia + virada** ("aquela coisa que você vê sempre não é o que parece"), junto com
+aviação com surpresa. Fila medida em 01/01 (mediana / topo): caneta cheia que para de escrever 25k / 6,5 mi · tampa de bueiro
+redonda 28k / 1,6 mi · trem de pouso 50k / 564k · prensa/macaco hidráulico 194k / 1,2 mi · fumaça do pneu no pouso 22k / 664k ·
+zíper 12k / 1,6 mi · quebra-gelo 9k / 898k. Fracos: barreira do som 3k, oxigênio em submarino 3k, ponte levadiça 2k.
+
 **Regra de 28/12:** título e gancho sempre com a **virada** do mecanismo (moto 931 e trilhos 743 contra 36–265 dos "How X works").
 
 Remedição de 29/12: costura 306k, desvio de trem 124k, turbo 41k, combustível 31k, janela 23k; **fogos 1,5k (sem especial de Ano-Novo)**.
@@ -41,7 +46,7 @@ Reservas: elevators 23k, submarines 22k, turbo 18k. Fracos (não fazer): rockets
 | qua 30/12 | ✅ 3D máquina de costura (17Z, 306 mil) | ✅ 3D avião jogando combustível fora (20Z, topo 10,8 mi) | ✅ 3D desvio de trem (31/12 00Z, 124 mil) |
 | qui 31/12 | ✅ 3D escovinhas da escada rolante (17Z; topo 1,2 mi) | ✅ 3D furinho da janela do avião (20Z, 26 mil) | ✅ 3D turbo movido a "lixo" + stu-tu-tu (01/01 00Z, 41 mil) |
 | sex 01/01 | ✅ 3D âncora: quem segura é a corrente (17Z, 58 mil) | ✅ 3D hélice de emergência/RAT (20Z, 65 mil) | ✅ 3D chave e cadeado de pinos (02/01 00Z, 32 mil) |
-| sáb 02/01 | 3D fumaça do pneu no pouso (23 mil, topo 663 mil) | 3D trem de pouso: onde as rodas se escondem (47 mil) ou por que a asa dobra (topo 278 mil) | 3D zíper (11 mil, topo 1,5 mi) |
+| sáb 02/01 | ✅ 3D pasta de dente listrada (15Z, 30 mil, topo 11,8 mi) | ✅ 3D máquina de vendas × moeda falsa (19Z, 29 mil, topo 3,4 mi) | ✅ 3D pista que quebra de propósito/EMAS (03/01 00Z, 40 mil, topo 1,1 mi) |
 | dom 03/01 | revisão semanal | | |
 
 ## TOP 10 e CRONOGRAMA 21–27/12/2026 (refeito em 21/12, autonomia total dada pelo usuário)
