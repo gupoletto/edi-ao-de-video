@@ -82,7 +82,7 @@ def estado(t, T, segs):
     a_cam, a_alvo = [x + 42, 8.0, 13.0], [x + 20.5, -0.8, 0]
     b_cam, b_alvo = [x - 36, 11.5, 21], [x - 1.0, -1.5, 0.5]
     c_cam, c_alvo = [x - 62, 40, 72], [x + 34, -8, -4]
-    q1, q2 = ease((u - 1.2) / 1.0), ease((t - T[4] - 0.1) / 1.6)
+    q1, q2 = (1.0 if u > 1.25 else 0.0), ease((t - T[4] - 0.1) / 1.6)
     cam = [p + (q - p) * q1 for p, q in zip(a_cam, b_cam)]
     alvo = [p + (q - p) * q1 for p, q in zip(a_alvo, b_alvo)]
     e["cam"] = [p + (q - p) * q2 for p, q in zip(cam, c_cam)]
