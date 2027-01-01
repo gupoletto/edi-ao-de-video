@@ -1,7 +1,7 @@
 # Graph Report - edi-ao-de-video  (2027-01-01)
 
 ## Corpus Check
-- 430 files · ~587,192 words
+- 430 files · ~587,364 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 5 file(s) not represented in the graph (top: (none) 5)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `730b7807`
+- Built from commit: `e9f81aea`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -1192,7 +1192,7 @@ Nodes (5): estado(), preparo(), seg(), solta(), tela()
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `three` connect `bridge/world.ts` to `bridge/cast.ts`, `gelo/world.ts`, `wobbly/cast.ts`, `wobbly/build.ts`, `Bridge.tsx`, `wobbly/world.ts`, `bridge/build.ts`, `gelo/lensblur.ts`, `bridge/paint.ts`, `gelo/cardshade.ts`, `bridge/lensblur.ts`, `wobbly/paint.ts`, `Wobbly.tsx`, `bridge/grade.ts`, `gelo/grade.ts`, `postprocessing`, `onibus/cast.ts`, `onibus/world.ts`, `gelo/cast.ts`, `onibus/build.ts`, `onibus/paint.ts`, `gelo/build.ts`, `Gelo.tsx`, `gelo/paint.ts`, `Onibus.tsx`?**
-  _High betweenness centrality (0.101) - this node is a cross-community bridge._
+  _High betweenness centrality (0.081) - this node is a cross-community bridge._
 - **Should `cairo` be split into smaller, more focused modules?**
   _Cohesion score 0.08548479632816983 - nodes in this community are weakly interconnected._
 - **Why does `text_center()` connect `text_center` to `anel_destaque`, `contador`, `pill`, `ramp`, `text_center`, `quark_oobleck.py`, `Pose`, `story_titanic.py`, `estouro`, `size_biggest_animals.py`, `tres_elevador.py`, `quark_jupiter.py`, `illusions_impossible.py`, `personagem.py`, `os`, `quark_sun_vanished.py`, `story_burj.py`, `tres_porta.py`, `story_muralha.py`, `quark_flat_earth.py`, `story_doces.py`, `illusions_eye_tricks.py`, `tres_batida.py`, `tres_trem.py`, `story_chips.py`, `quark_penny.py`, `story_vidro.py`, `tres_terremoto.py`, `story_oreo.py`, `quark_earth_stops.py`, `tres_abs.py`, `round_rect`, `countdown`, `quark_loop.py`, `core.py`, `text_center`, `story_chernobyl.py`, `earth_fastest_winds.py`, `story_gude.py`, `earth_which_deeper.py`, `texto_pop`, `panel`, `story_pizza.py`, `sombra_chao`, `story_chocolate.py`, `ball`, `space_coldest.py`, `tres_helicoptero.py`, `tres_freio.py`, `story_garrafa.py`, `quark_planet_jump.py`, `physics_tunnel.py`, `esfera`, `story_baunilha.py`, `story_embrulho.py`, `tres_asteroide.py`, `math`, `sat_nature_patterns.py`, `physics_fastest_made.py`, `tres_foguete.py`, `tres_domino.py`, `quark_black_hole.py`, `fundo_vivo`, `size_tallest_buildings.py`, `story_hotdog.py`, `bloco_3d`, `fumaca`, `story_panqueca.py`, `tres_pendulos.py`?**
@@ -1200,7 +1200,7 @@ _Questions this graph is uniquely positioned to answer:_
 - **Should `numpy` be split into smaller, more focused modules?**
   _Cohesion score 0.1346938775510204 - nodes in this community are weakly interconnected._
 - **Why does `fundo_vivo()` connect `fundo_vivo` to `cairo`, `anel_destaque`, `contador`, `estouro`, `personagem.py`, `story_doces.py`, `story_chips.py`, `story_oreo.py`, `core.py`, `texto_pop`, `story_pizza.py`, `sombra_chao`, `tremor`, `story_elastico.py`, `story_garrafa.py`, `esfera`, `story_baunilha.py`, `story_embrulho.py`, `story_sabao.py`, `story_urso.py`, `math`, `d_torra`, `story_hotdog.py`, `bloco_3d`, `fumaca`, `story_panqueca.py`?**
-  _High betweenness centrality (0.019) - this node is a cross-community bridge._
+  _High betweenness centrality (0.022) - this node is a cross-community bridge._
 - **Should `anel_destaque` be split into smaller, more focused modules?**
   _Cohesion score 0.09885057471264368 - nodes in this community are weakly interconnected._
 - **Should `transicoes.py` be split into smaller, more focused modules?**
