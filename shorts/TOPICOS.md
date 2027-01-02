@@ -1,7 +1,7 @@
 # Top 10 tópicos em alta + agenda da semana
 
 > Arquivo vivo: a rotina diária o atualiza (ranking completo todo domingo; troca no meio da semana se um tópico despencar).
-> Última atualização: **01/01/2027** (sábado 02/01 produzido; **objeto do dia a dia com virada** vira prioridade: escada rolante 1.181 em 16 h). Anterior: **31/12/2026** (sexta 01/01 produzida; sábado definido; elevador sai, já feito em 03/11). Anterior: **30/12/2026**. Anterior: **29/12/2026** (fila remedida, agenda até 01/01). Anterior: **27/12/2026** (revisão semanal: top 10 + cronograma 28/12–02/01). Anterior: **21/12/2026** (top 10 + cronograma 3D/cartoon). Anterior: **20/12/2026** (revisão semanal). Anterior: **18/12/2026** (virada para 3D, agenda 19–25/12). Anterior: **13/12/2026** (agenda 14–20/12). Anterior: **06/12/2026** (agenda 07–13/12). Anterior: **22/11/2026** (agenda storytelling 23–29/11). Anterior: **15/11/2026** (ranking remedido e agenda 16–22/11). Anterior: **08/11/2026**: ranking remedido e agenda de 09–15/11 (fim do teste de 2/dia; comparação em
+> Última atualização: **02/01/2027** (domingo 03/01 produzido; revisão semanal no domingo). Anterior: **01/01/2027** (sábado 02/01 produzido; **objeto do dia a dia com virada** vira prioridade: escada rolante 1.181 em 16 h). Anterior: **31/12/2026** (sexta 01/01 produzida; sábado definido; elevador sai, já feito em 03/11). Anterior: **30/12/2026**. Anterior: **29/12/2026** (fila remedida, agenda até 01/01). Anterior: **27/12/2026** (revisão semanal: top 10 + cronograma 28/12–02/01). Anterior: **21/12/2026** (top 10 + cronograma 3D/cartoon). Anterior: **20/12/2026** (revisão semanal). Anterior: **18/12/2026** (virada para 3D, agenda 19–25/12). Anterior: **13/12/2026** (agenda 14–20/12). Anterior: **06/12/2026** (agenda 07–13/12). Anterior: **22/11/2026** (agenda storytelling 23–29/11). Anterior: **15/11/2026** (ranking remedido e agenda 16–22/11). Anterior: **08/11/2026**: ranking remedido e agenda de 09–15/11 (fim do teste de 2/dia; comparação em
 > `tendencias/2026-11-08.md`). Nicho estreitado em 31/10.
 
 ## TOP 10 e CRONOGRAMA 28/12/2026–02/01/2027 (revisão semanal de 27/12)
@@ -47,7 +47,8 @@ Reservas: elevators 23k, submarines 22k, turbo 18k. Fracos (não fazer): rockets
 | qui 31/12 | ✅ 3D escovinhas da escada rolante (17Z; topo 1,2 mi) | ✅ 3D furinho da janela do avião (20Z, 26 mil) | ✅ 3D turbo movido a "lixo" + stu-tu-tu (01/01 00Z, 41 mil) |
 | sex 01/01 | ✅ 3D âncora: quem segura é a corrente (17Z, 58 mil) | ✅ 3D hélice de emergência/RAT (20Z, 65 mil) | ✅ 3D chave e cadeado de pinos (02/01 00Z, 32 mil) |
 | sáb 02/01 | ✅ 3D pasta de dente listrada (15Z, 30 mil, topo 11,8 mi) | ✅ 3D máquina de vendas × moeda falsa (19Z, 29 mil, topo 3,4 mi) | ✅ 3D pista que quebra de propósito/EMAS (03/01 00Z, 40 mil, topo 1,1 mi) |
-| dom 03/01 | revisão semanal | | |
+| dom 03/01 | ✅ 3D lata de refrigerante: o psst (15Z, 25 mil, topo 34 mi) | ✅ 3D sprinkler: os filmes mentem (19Z, 22 mil, topo 928 mil) | ✅ 3D caneta cheia que não escreve (04/01 00Z, 30 mil, topo 6,6 mi) |
+| seg 04/01 | 3D aviação com virada: fumaça do pneu no pouso (19 mil) ou luzes apagadas no pouso (topo 1,2 mi) | 3D trena que não dobra (24 mil, topo 3,2 mi) | 3D bomba de gasolina que para sozinha (18 mil, topo 1,0 mi) ou grampeador (topo 849 mil) |
 
 ## TOP 10 e CRONOGRAMA 21–27/12/2026 (refeito em 21/12, autonomia total dada pelo usuário)
 

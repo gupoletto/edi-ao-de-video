@@ -756,9 +756,9 @@
     "semantic_hash": ""
   },
   "shorts/pipeline/teste3d.py": {
-    "mtime": 1798620724.2936676,
-    "seen": 1798621150.2867658,
-    "ast_hash": "d5d7611adb61d11b793e91a749be004b",
+    "mtime": 1798880002.5015152,
+    "seen": 1798880336.0106337,
+    "ast_hash": "bf34aa7a7ad80ae107051c69799f59a5",
     "semantic_hash": ""
   },
   "shorts/pipeline/tres.py": {
@@ -858,9 +858,9 @@
     "semantic_hash": ""
   },
   "shorts/TOPICOS.md": {
-    "mtime": 1798793812.6542654,
-    "seen": 1798793826.5979073,
-    "ast_hash": "9a7c89ff1567fd7e845b7083ba35c1f0",
+    "mtime": 1798880330.0596423,
+    "seen": 1798880336.0106573,
+    "ast_hash": "a3a7c0cffaed021299eed8850d97df3c",
     "semantic_hash": ""
   },
   "shorts/gta6/permissoes.md": {
@@ -2589,6 +2589,48 @@
     "mtime": 1798793812.654538,
     "seen": 1798793826.5979679,
     "ast_hash": "949c4124ffde1df6eca3357bbe513ff1",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/caneta.js": {
+    "mtime": 1798880330.0339966,
+    "seen": 1798880336.010346,
+    "ast_hash": "fa092aa494c458447416a236bcfea918",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/lata.js": {
+    "mtime": 1798880002.5007358,
+    "seen": 1798880336.0103683,
+    "ast_hash": "7af51da2c35fc531ea1a9307625a3612",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/cenas3d/sprinkler.js": {
+    "mtime": 1798880236.8929536,
+    "seen": 1798880336.010392,
+    "ast_hash": "3c7ea2ab08bbbb1fe9650c1535509e4d",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_caneta.py": {
+    "mtime": 1798880330.0342119,
+    "seen": 1798880336.0105665,
+    "ast_hash": "f17b675c38c73f6b91deabef26e320f9",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_lata.py": {
+    "mtime": 1798880089.1059031,
+    "seen": 1798880336.0105891,
+    "ast_hash": "5c56423f5ab9e62fcc670af7dc4ffd2a",
+    "semantic_hash": ""
+  },
+  "shorts/pipeline/episodes/tres_sprinkler.py": {
+    "mtime": 1798880143.5736208,
+    "seen": 1798880336.0106082,
+    "ast_hash": "7a7d661bcd02fea3bd1414716e883a63",
+    "semantic_hash": ""
+  },
+  "shorts/tendencias/2027-01-02.md": {
+    "mtime": 1798880330.0597522,
+    "seen": 1798880336.0107415,
+    "ast_hash": "28c0926767aae2ce2329af329f30f446",
     "semantic_hash": ""
   },
   "shorts/cartoon/package-lock.json": {

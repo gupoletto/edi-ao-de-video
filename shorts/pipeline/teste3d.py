@@ -10,6 +10,16 @@ import core
 from PIL import Image
 ep = importlib.import_module("episodes." + sys.argv[1])
 ts = [float(x) for x in sys.argv[2:]]
+# erro de sintaxe na cena: mostra a linha na hora, em vez de esperar o navegador desistir
+import re, shutil, subprocess, tempfile
+_cena = re.search(r'["\']([\w]+\.js)["\']', open(ep.__file__).read())
+if _cena:
+    with tempfile.TemporaryDirectory() as _d:
+        _m = os.path.join(_d, "cena.mjs")
+        shutil.copy(os.path.join(os.path.dirname(os.path.abspath(__file__)), "cenas3d", _cena.group(1)), _m)
+        _r = subprocess.run(["node", "--check", _m], capture_output=True, text=True)
+        if _r.returncode:
+            sys.exit("ERRO DE SINTAXE em " + _cena.group(1) + ":\n" + _r.stderr[-900:])
 segs = [s.build() for s in ep.SEGMENTS]
 t0 = 0
 for s in segs:
